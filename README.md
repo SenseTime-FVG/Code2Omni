@@ -123,4 +123,28 @@ skills/code2omni/
 
 Run `node skills/code2omni/scripts/regression.mjs` from the repository root to verify timing and mixing.
 
+## Contributors
+
+<table>
+  <tr>
+    <td align="center" width="140">
+      <a href="https://github.com/Lucy-0207"><img src="https://avatars.githubusercontent.com/u/122145680?v=4&amp;s=192" width="96" height="96" alt="Lucy-0207"/></a><br/>
+      <a href="https://github.com/Lucy-0207">Lucy-0207</a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://github.com/JeffLu123456"><img src="https://avatars.githubusercontent.com/u/91300594?v=4&amp;s=192" width="96" height="96" alt="JeffLu123456"/></a><br/>
+      <a href="https://github.com/JeffLu123456">JeffLu123456</a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://github.com/guohewei"><img src="https://avatars.githubusercontent.com/u/76649774?v=4&amp;s=192" width="96" height="96" alt="guohewei"/></a><br/>
+      <a href="https://github.com/guohewei">guohewei</a>
+    </td>
+    <td align="center" width="140">
+      <a href="https://github.com/tongwwt"><img src="https://avatars.githubusercontent.com/u/69008673?v=4&amp;s=192" width="96" height="96" alt="tongwwt"/></a><br/>
+      <a href="https://github.com/tongwwt">tongwwt</a>
+    </td>
+  </tr>
+</table>
+
+
 [Project page](https://lucy-0207.github.io/Code2Omni/index.en.html) · [More examples and sources](skills/code2omni/assets/examples/showcase/README.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY.md)
