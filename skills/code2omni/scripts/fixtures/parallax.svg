@@ -1,0 +1,511 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:omni="urn:code2omni:1" viewBox="0 0 1280 720">
+  <!-- 导演提纲 | 秋日海湾的彩绘木玩具。透过深青色车窗看树掠过红白灯塔，在一秒的旅程后停住，比较两条刻线，再让车出发。电钢琴随近树起落。 -->
+  <title>为什么车窗外近处的树掠过得更快？</title>
+  <metadata>
+    <omni:timeline dur="9s">
+      <omni:note id="tone1" begin="ride.begin" instrument="bass" midi="41" dur="1s" gain="0.28" pan="0"/>
+      <omni:note id="tone2" begin="ride.begin" instrument="rhodes" midi="57" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone3" begin="ride.begin+0.04s" instrument="rhodes" midi="60" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone4" begin="ride.begin+0.08s" instrument="rhodes" midi="64" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone5" begin="ride.begin+0.12s" instrument="rhodes" midi="67" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone6" begin="ride.begin+1.6s" instrument="bass" midi="43" dur="1s" gain="0.28" pan="0"/>
+      <omni:note id="tone7" begin="ride.begin+1.6s" instrument="rhodes" midi="59" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone8" begin="ride.begin+1.64s" instrument="rhodes" midi="62" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone9" begin="ride.begin+1.68s" instrument="rhodes" midi="65" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone10" begin="ride.begin+1.72s" instrument="rhodes" midi="69" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone11" begin="measure.begin" instrument="bass" midi="36" dur="1s" gain="0.28" pan="0"/>
+      <omni:note id="tone12" begin="measure.begin" instrument="rhodes" midi="55" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone13" begin="measure.begin+0.04s" instrument="rhodes" midi="60" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone14" begin="measure.begin+0.08s" instrument="rhodes" midi="64" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone15" begin="measure.begin+0.12s" instrument="rhodes" midi="71" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone16" begin="still.begin" instrument="bass" midi="38" dur="1s" gain="0.28" pan="0"/>
+      <omni:note id="tone17" begin="still.begin" instrument="rhodes" midi="57" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone18" begin="still.begin+0.04s" instrument="rhodes" midi="60" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone19" begin="still.begin+0.08s" instrument="rhodes" midi="65" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone20" begin="still.begin+0.12s" instrument="rhodes" midi="69" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone21" begin="resume.begin" instrument="bass" midi="43" dur="1s" gain="0.28" pan="0"/>
+      <omni:note id="tone22" begin="resume.begin" instrument="rhodes" midi="55" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone23" begin="resume.begin+0.04s" instrument="rhodes" midi="59" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone24" begin="resume.begin+0.08s" instrument="rhodes" midi="65" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone25" begin="resume.begin+0.12s" instrument="rhodes" midi="69" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone26" begin="resume.begin+1.6s" instrument="bass" midi="36" dur="1s" gain="0.28" pan="0"/>
+      <omni:note id="tone27" begin="resume.begin+1.6s" instrument="rhodes" midi="55" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone28" begin="resume.begin+1.64s" instrument="rhodes" midi="60" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone29" begin="resume.begin+1.68s" instrument="rhodes" midi="64" dur="1.11s" gain="0.175" pan="-0.28"/>
+      <omni:note id="tone30" begin="resume.begin+1.72s" instrument="rhodes" midi="67" dur="1.11s" gain="0.175" pan="0.28"/>
+      <omni:note id="tone31" begin="ride.begin+0.08s" instrument="piano" midi="72" dur="0.55s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone32" begin="ride.begin+0.4s" instrument="piano" midi="74" dur="0.54s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone33" begin="ride.begin+0.8s" instrument="piano" midi="76" dur="0.66s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone34" begin="ride.begin+1.4s" instrument="piano" midi="79" dur="0.5s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone35" begin="ride.begin+1.6s" instrument="piano" midi="81" dur="0.76s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone36" begin="ride.begin+2.2s" instrument="piano" midi="79" dur="0.57s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone37" begin="ride.begin+2.6s" instrument="piano" midi="74" dur="0.48s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone38" begin="ride.begin+2.8s" instrument="piano" midi="76" dur="0.53s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone39" begin="measure.begin" instrument="piano" midi="79" dur="0.83s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone40" begin="measure.begin+0.25s" instrument="piano" midi="76" dur="0.42s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone41" begin="measure.begin+0.5s" instrument="piano" midi="72" dur="0.44s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone42" begin="measure.begin+0.75s" instrument="piano" midi="67" dur="0.42s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone43" begin="still.begin" instrument="piano" midi="69" dur="0.95s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone44" begin="still.begin+0.8s" instrument="piano" midi="72" dur="0.74s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone45" begin="still.begin+1.2s" instrument="piano" midi="76" dur="0.64s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone46" begin="still.begin+1.6s" instrument="piano" midi="79" dur="0.59s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone47" begin="resume.begin" instrument="piano" midi="81" dur="0.65s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone48" begin="resume.begin+0.4s" instrument="piano" midi="79" dur="0.69s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone49" begin="resume.begin+1s" instrument="piano" midi="74" dur="0.52s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone50" begin="resume.begin+1.2s" instrument="piano" midi="71" dur="0.47s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone51" begin="resume.begin+1.6s" instrument="piano" midi="72" dur="1.35s" gain="0.46" pan="-0.04"/>
+      <omni:note id="tone52" begin="ride.begin" instrument="pluck" midi="60" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone53" begin="ride.begin+0.4s" instrument="pluck" midi="67" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone54" begin="ride.begin+0.8s" instrument="pluck" midi="64" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone55" begin="ride.begin+1.2s" instrument="pluck" midi="67" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone56" begin="ride.begin+1.6s" instrument="pluck" midi="62" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone57" begin="ride.begin+2s" instrument="pluck" midi="67" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone58" begin="ride.begin+2.4s" instrument="pluck" midi="65" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone59" begin="ride.begin+2.8s" instrument="pluck" midi="67" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone60" begin="measure.begin" instrument="pluck" midi="60" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone61" begin="measure.begin+0.25s" instrument="pluck" midi="64" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone62" begin="measure.begin+0.5s" instrument="pluck" midi="67" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone63" begin="measure.begin+0.75s" instrument="pluck" midi="72" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone64" begin="still.begin" instrument="pluck" midi="65" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone65" begin="still.begin+0.4s" instrument="pluck" midi="69" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone66" begin="still.begin+0.8s" instrument="pluck" midi="72" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone67" begin="still.begin+1.2s" instrument="pluck" midi="69" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone68" begin="resume.begin" instrument="pluck" midi="67" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone69" begin="resume.begin+0.4s" instrument="pluck" midi="62" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone70" begin="resume.begin+0.8s" instrument="pluck" midi="65" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone71" begin="resume.begin+1.2s" instrument="pluck" midi="59" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone72" begin="resume.begin+1.6s" instrument="pluck" midi="60" dur="0.41s" gain="0.16" pan="-0.25"/>
+      <omni:note id="tone73" begin="resume.begin+2s" instrument="pluck" midi="64" dur="0.41s" gain="0.16" pan="0.25"/>
+      <omni:note id="tone74" begin="resume.begin+2.4s" instrument="pluck" midi="67" dur="0.41s" gain="0.16" pan="-0.25"/>
+    </omni:timeline>
+    <omni:scene3d>
+      <omni:camera id="ride" begin="0s" dur="3.2s" position="-12.8 1.55 0" target="-12.8 1.55 -38" to="0 1.55 0" lookAt="0 1.55 -38" lens=".8" blur=".042" ease="linear"/>
+      <omni:camera id="measure" begin="ride.end" dur="1s" position="0 1.55 0" target="0 1.55 -38" to="4 1.55 0" lookAt="4 1.55 -38" lens=".8" blur=".042" ease="linear"/>
+      <omni:camera id="still" begin="measure.end" dur="1.8s" position="4 1.55 0" target="4 1.55 -38" to="4 1.55 0" lookAt="4 1.55 -38" lens=".8" blur=".042" ease="linear"/>
+      <omni:camera id="resume" begin="still.end" dur="3s" position="4 1.55 0" target="4 1.55 -38" to="16 1.55 0" lookAt="16 1.55 -38" lens=".8" blur=".042" ease="linear"/>
+      <!-- 海岸、远山、云层 -->
+      <omni:box id="sky" position="0 6 -76" size="170 85 0.6" bevel="0" angle="0" material="glow" color="#78aecb"/>
+      <omni:sphere id="sun" position="13.5 15.4 -67" radius="3.55" material="glow" color="#ffce72"/>
+      <omni:sphere id="cloud0x0" position="-30.8 13.084 -61" radius="1.316" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud0x1" position="-28.56 13.84 -61" radius="2.03" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud0x2" position="-25.9 13.378 -61" radius="1.596" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud0x3" position="-24.01 12.874 -61" radius="1.092" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud1x0" position="-10.9 10.057 -61" radius="0.893" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud1x1" position="-9.38 10.57 -61" radius="1.3775" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud1x2" position="-7.575 10.2565 -61" radius="1.083" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud1x3" position="-6.2925 9.9145 -61" radius="0.741" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud2x0" position="26.3 11.081 -64" radius="1.269" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud2x1" position="28.46 11.81 -64" radius="1.9575" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud2x2" position="31.025 11.3645 -64" radius="1.539" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud2x3" position="32.8475 10.8785 -64" radius="1.053" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud3x0" position="-0.5 16.045 -67" radius="0.705" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud3x1" position="0.7 16.45 -67" radius="1.0875" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud3x2" position="2.125 16.2025 -67" radius="0.855" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="cloud3x3" position="3.1375 15.9325 -67" radius="0.585" material="glow" color="#c9bb9f"/>
+      <omni:sphere id="hill0" position="-48 -5 -58" radius="14" material="matte" color="#99c7cf"/>
+      <omni:sphere id="hill1" position="-32 -6 -61" radius="13" material="matte" color="#a1cad7"/>
+      <omni:sphere id="hill2" position="-21 -6 -57" radius="12" material="matte" color="#8bb5bc"/>
+      <omni:sphere id="hill3" position="-12 -10 -60" radius="14" material="matte" color="#83b5c0"/>
+      <omni:sphere id="hill4" position="2 -5 -62" radius="12" material="matte" color="#97c5cb"/>
+      <omni:sphere id="hill5" position="20 -10.5 -64" radius="14" material="matte" color="#8bbbbf"/>
+      <omni:sphere id="hill6" position="32 -3 -57" radius="12" material="matte" color="#80bac5"/>
+      <omni:sphere id="hill7" position="46 -6 -56" radius="12" material="matte" color="#92bccc"/>
+      <omni:sphere id="hill8" position="-35 -7.3 -46" radius="12" material="matte" color="#6ab2a1"/>
+      <omni:sphere id="hill9" position="-17 -5 -48" radius="8" material="matte" color="#68a596"/>
+      <omni:sphere id="hill10" position="-9 -9 -47" radius="10" material="matte" color="#67ac95"/>
+      <omni:sphere id="hill11" position="5 -9.5 -47" radius="12" material="matte" color="#70a999"/>
+      <omni:sphere id="hill12" position="15 -7 -49" radius="11" material="matte" color="#74af9f"/>
+      <omni:sphere id="hill13" position="26 -6.7 -44" radius="10" material="matte" color="#68aa91"/>
+      <omni:sphere id="hill14" position="39 -7.8 -47" radius="12" material="matte" color="#619b86"/>
+      <omni:box id="water" position="0 -0.69 -38" size="125 0.65 57" bevel="0.015" angle="0" material="enamel" color="#4bacba"/>
+      <omni:box id="wave0" position="-26.9923 -0.351 -18.6182" size="1.5921 0.015 0.0685" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave1" position="5.4396 -0.351 -28.9428" size="2.1576 0.015 0.0623" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave2" position="-14.4966 -0.351 -26.8405" size="2.287 0.015 0.0844" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave3" position="25.6557 -0.351 -23.2014" size="2.4233 0.015 0.1159" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave4" position="-22.5621 -0.351 -14.4942" size="2.2834 0.015 0.0595" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave5" position="1.3111 -0.351 -18.5144" size="1.5936 0.015 0.1521" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave6" position="-14.2948 -0.351 -20.7249" size="1.7173 0.015 0.156" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave7" position="-0.1606 -0.351 -23.1858" size="1.0973 0.015 0.1473" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave8" position="12.8285 -0.351 -27.3785" size="0.7838 0.015 0.1794" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave9" position="-5.6878 -0.351 -23.077" size="2.1389 0.015 0.1229" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave10" position="-2.4315 -0.351 -24.3463" size="0.2281 0.015 0.1203" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave11" position="13.0034 -0.351 -17.5502" size="1.0597 0.015 0.1822" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave12" position="22.9829 -0.351 -27.3973" size="2.0429 0.015 0.1269" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave13" position="-11.6033 -0.351 -29.0698" size="1.2836 0.015 0.1945" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave14" position="14.6522 -0.351 -14.8406" size="1.0512 0.015 0.0403" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave15" position="-11.3934 -0.351 -13.4654" size="0.8845 0.015 0.1512" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave16" position="14.7757 -0.351 -28.0484" size="2.0284 0.015 0.1326" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave17" position="-23.7134 -0.351 -17.8947" size="0.2393 0.015 0.1805" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave18" position="27.311 -0.351 -20.0769" size="1.4415 0.015 0.0862" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave19" position="24.5702 -0.351 -28.2272" size="1.8367 0.015 0.1718" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave20" position="22.5391 -0.351 -16.6184" size="0.8669 0.015 0.0917" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave21" position="7.5647 -0.351 -17.9721" size="0.7897 0.015 0.0348" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave22" position="27.4633 -0.351 -29.8974" size="0.6643 0.015 0.1123" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave23" position="-9.4949 -0.351 -16.3007" size="1.6821 0.015 0.0637" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave24" position="-4.04 -0.351 -14.6494" size="2.1597 0.015 0.1061" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave25" position="9.9309 -0.351 -19.6052" size="0.6006 0.015 0.0607" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave26" position="15.1828 -0.351 -17.2162" size="1.2296 0.015 0.1261" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave27" position="7.1053 -0.351 -29.5076" size="0.6619 0.015 0.1048" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave28" position="27.038 -0.351 -12.5989" size="0.7788 0.015 0.0516" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave29" position="21.1698 -0.351 -26.9315" size="2.199 0.015 0.0841" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave30" position="8.0804 -0.351 -28.9666" size="0.3342 0.015 0.1027" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave31" position="-0.3925 -0.351 -25.9815" size="2.2389 0.015 0.0791" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave32" position="-12.9131 -0.351 -24.8828" size="2.4314 0.015 0.1503" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave33" position="11.8317 -0.351 -16.7562" size="2.3827 0.015 0.1914" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave34" position="27.7436 -0.351 -23.8007" size="1.5195 0.015 0.0625" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave35" position="7.2075 -0.351 -15.5525" size="0.2345 0.015 0.1383" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave36" position="11.472 -0.351 -18.4404" size="1.4813 0.015 0.0536" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave37" position="2.6051 -0.351 -26.2787" size="1.0209 0.015 0.076" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave38" position="-12.2295 -0.351 -22.7213" size="1.9269 0.015 0.0806" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave39" position="-11.555 -0.351 -25.0062" size="0.6456 0.015 0.1024" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave40" position="-1.6367 -0.351 -22.3639" size="0.2276 0.015 0.1369" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave41" position="1.0914 -0.351 -16.1422" size="1.767 0.015 0.1196" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave42" position="-23.9881 -0.351 -18.9414" size="1.0412 0.015 0.1851" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave43" position="9.2519 -0.351 -28.5523" size="0.852 0.015 0.1229" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave44" position="3.5268 -0.351 -19.7754" size="0.4325 0.015 0.0582" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave45" position="-10.9711 -0.351 -14.5453" size="1.5003 0.015 0.1559" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave46" position="13.1296 -0.351 -27.7405" size="0.7451 0.015 0.0863" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave47" position="0.6243 -0.351 -20.9186" size="1.3203 0.015 0.0432" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave48" position="17.3898 -0.351 -24.8899" size="1.6019 0.015 0.0795" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave49" position="-20.1462 -0.351 -19.0073" size="2.2983 0.015 0.1686" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave50" position="-4.9089 -0.351 -23.515" size="1.9778 0.015 0.0555" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave51" position="-9.243 -0.351 -15.7384" size="1.7594 0.015 0.0692" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave52" position="20.3996 -0.351 -20.1452" size="1.0861 0.015 0.1573" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave53" position="23.6383 -0.351 -14.4382" size="1.6975 0.015 0.1749" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave54" position="-4.2869 -0.351 -24.9175" size="1.017 0.015 0.0834" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave55" position="25.1708 -0.351 -20.0959" size="0.9916 0.015 0.0545" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave56" position="19.2881 -0.351 -26.4176" size="0.2519 0.015 0.0721" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave57" position="5.5592 -0.351 -20.9894" size="1.5575 0.015 0.0285" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave58" position="16.5088 -0.351 -21.0992" size="0.4544 0.015 0.1624" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave59" position="21.3767 -0.351 -12.5116" size="1.7813 0.015 0.0699" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave60" position="20.6891 -0.351 -28.4711" size="1.1658 0.015 0.1133" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave61" position="4.5065 -0.351 -26.5321" size="2.4734 0.015 0.155" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave62" position="-7.8166 -0.351 -13.6975" size="0.2346 0.015 0.0277" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave63" position="23.6185 -0.351 -13.6565" size="1.924 0.015 0.1132" bevel="0.003" angle="0" material="glow" color="#91ac9d"/>
+      <omni:box id="wave64" position="-11.3307 -0.351 -16.5021" size="1.8078 0.015 0.0344" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="wave65" position="14.8314 -0.351 -28.5014" size="1.8243 0.015 0.1051" bevel="0.003" angle="0" material="glow" color="#62a8a3"/>
+      <omni:box id="meadow" position="0 -0.29 -6.05" size="90 0.58 11.5" bevel="0.015" angle="0" material="matte" color="#aac95c"/>
+      <omni:box id="bank" position="0 -0.18 -11.8" size="90 0.39 1.4" bevel="0.015" angle="0" material="matte" color="#7a9e48"/>
+      <omni:box id="sand" position="0 -0.27 -12.84" size="90 0.22 1.1" bevel="0" angle="0" material="matte" color="#e2c380"/>
+      <omni:sphere id="shore0" position="-24 -0.48 -12.7521" radius="0.6129" material="matte" color="#749e57"/>
+      <omni:sphere id="shore1" position="-22.53 -0.48 -12.8493" radius="0.8329" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore2" position="-21.06 -0.48 -12.4591" radius="0.8995" material="matte" color="#749e57"/>
+      <omni:sphere id="shore3" position="-19.59 -0.48 -12.1389" radius="0.494" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore4" position="-18.12 -0.48 -12.0174" radius="0.8337" material="matte" color="#749e57"/>
+      <omni:sphere id="shore5" position="-16.65 -0.48 -12.459" radius="0.5184" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore6" position="-15.18 -0.48 -12.9836" radius="0.5171" material="matte" color="#749e57"/>
+      <omni:sphere id="shore7" position="-13.71 -0.48 -12.6043" radius="0.5039" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore8" position="-12.24 -0.48 -12.4914" radius="0.5576" material="matte" color="#749e57"/>
+      <omni:sphere id="shore9" position="-10.77 -0.48 -12.4528" radius="0.7702" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore10" position="-9.3 -0.48 -12.393" radius="0.7947" material="matte" color="#749e57"/>
+      <omni:sphere id="shore11" position="-7.83 -0.48 -12.4562" radius="0.5416" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore12" position="-6.36 -0.48 -12.8182" radius="0.5491" material="matte" color="#749e57"/>
+      <omni:sphere id="shore13" position="-4.89 -0.48 -12.9104" radius="0.8308" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore14" position="-3.42 -0.48 -12.7829" radius="0.7405" material="matte" color="#749e57"/>
+      <omni:sphere id="shore15" position="-1.95 -0.48 -12.2048" radius="0.8267" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore16" position="-0.48 -0.48 -12.9494" radius="0.6527" material="matte" color="#749e57"/>
+      <omni:sphere id="shore17" position="0.99 -0.48 -12.5281" radius="0.6015" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore18" position="2.46 -0.48 -12.5324" radius="0.7078" material="matte" color="#749e57"/>
+      <omni:sphere id="shore19" position="3.93 -0.48 -12.0514" radius="0.6427" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore20" position="5.4 -0.48 -12.0159" radius="0.8002" material="matte" color="#749e57"/>
+      <omni:sphere id="shore21" position="6.87 -0.48 -12.0861" radius="0.7873" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore22" position="8.34 -0.48 -12.597" radius="0.519" material="matte" color="#749e57"/>
+      <omni:sphere id="shore23" position="9.81 -0.48 -12.7263" radius="0.6722" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore24" position="11.28 -0.48 -12.9704" radius="0.721" material="matte" color="#749e57"/>
+      <omni:sphere id="shore25" position="12.75 -0.48 -12.934" radius="0.7511" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore26" position="14.22 -0.48 -12.5748" radius="0.8615" material="matte" color="#749e57"/>
+      <omni:sphere id="shore27" position="15.69 -0.48 -12.7359" radius="0.6781" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore28" position="17.16 -0.48 -12.6388" radius="0.4799" material="matte" color="#749e57"/>
+      <omni:sphere id="shore29" position="18.63 -0.48 -12.3019" radius="0.7659" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore30" position="20.1 -0.48 -12.436" radius="0.691" material="matte" color="#749e57"/>
+      <omni:sphere id="shore31" position="21.57 -0.48 -12.5933" radius="0.722" material="matte" color="#8fab4b"/>
+      <omni:sphere id="shore32" position="23.04 -0.48 -12.3255" radius="0.7948" material="matte" color="#749e57"/>
+      <!-- 灯塔中心到车道 32 米 -->
+      <omni:cylinder id="cape" position="-5 -0.19 -32" radius="5.5" height="0.92" axis="y" material="matte" color="#c5a679"/>
+      <omni:cylinder id="capeGrass" position="-5 0.3 -32" radius="5.39" height="0.15" axis="y" material="matte" color="#b0c05a"/>
+      <omni:cylinder id="tower0" position="-5 0.58 -32" radius="1.39" height="0.48" axis="y" material="matte" color="#ebd1a6"/>
+      <omni:cylinder id="tower1" position="-5 1.03 -32" radius="1.08" height="0.6" axis="y" material="matte" color="#f3e9ce"/>
+      <omni:cylinder id="tower2" position="-5 1.77 -32" radius="1.02" height="0.9" axis="y" material="matte" color="#f04521"/>
+      <omni:cylinder id="tower3" position="-5 2.73 -32" radius="0.95" height="1.08" axis="y" material="matte" color="#fff8df"/>
+      <omni:cylinder id="tower4" position="-5 3.72 -32" radius="0.88" height="0.93" axis="y" material="matte" color="#ee4524"/>
+      <omni:cylinder id="tower5" position="-5 4.7 -32" radius="0.82" height="1.05" axis="y" material="matte" color="#fff8e1"/>
+      <omni:cylinder id="tower6" position="-5 5.26 -32" radius="1.09" height="0.23" axis="y" material="matte" color="#1f535d"/>
+      <omni:cylinder id="tower7" position="-5 5.47 -32" radius="0.79" height="0.2" axis="y" material="matte" color="#fa5024"/>
+      <omni:cylinder id="tower8" position="-5 5.92 -32" radius="0.59" height="0.76" axis="y" material="glow" color="#ffac39"/>
+      <omni:cylinder id="tower9" position="-5 6.35 -32" radius="0.84" height="0.14" axis="y" material="matte" color="#203f49"/>
+      <omni:sphere id="beaconRoof" position="-5 6.3 -32" radius="0.67" material="enamel" color="#e84320"/>
+      <omni:cylinder id="pole" position="-5 7.1 -32" radius="0.047" height="0.7" axis="y" material="matte" color="#203b47"/>
+      <omni:sphere id="brassKnob" position="-5 7.51 -32" radius="0.117" material="brass" color="#ffbb41"/>
+      <omni:ring id="guard" position="-5 5.81 -32" radius="1.035" tube="0.035" axis="y" material="matte" color="#263a45"/>
+      <omni:cylinder id="post0" position="-3.96 5.57 -32" radius="0.028" height="0.49" axis="y" material="matte" color="#344147"/>
+      <omni:cylinder id="pane0" position="-4.39 5.91 -32" radius="0.028" height="0.85" axis="y" material="matte" color="#26363f"/>
+      <omni:cylinder id="post1" position="-4.2033 5.57 -31.3315" radius="0.028" height="0.49" axis="y" material="matte" color="#344147"/>
+      <omni:cylinder id="pane1" position="-4.5327 5.91 -31.6079" radius="0.028" height="0.85" axis="y" material="matte" color="#26363f"/>
+      <omni:cylinder id="post2" position="-4.8194 5.57 -30.9758" radius="0.028" height="0.49" axis="y" material="matte" color="#344147"/>
+      <omni:cylinder id="pane2" position="-4.8941 5.91 -31.3993" radius="0.028" height="0.85" axis="y" material="matte" color="#26363f"/>
+      <omni:cylinder id="post3" position="-5.52 5.57 -31.0993" radius="0.028" height="0.49" axis="y" material="matte" color="#344147"/>
+      <omni:cylinder id="pane3" position="-5.305 5.91 -31.4717" radius="0.028" height="0.85" axis="y" material="matte" color="#26363f"/>
+      <omni:cylinder id="post4" position="-5.9773 5.57 -31.6443" radius="0.028" height="0.49" axis="y" material="matte" color="#344147"/>
+      <omni:cylinder id="pane4" position="-5.5732 5.91 -31.7914" radius="0.028" height="0.85" axis="y" material="matte" color="#26363f"/>
+      <omni:cylinder id="post5" position="-5.9773 5.57 -32.3557" radius="0.028" height="0.49" axis="y" material="matte" color="#344147"/>
+      <omni:cylinder id="pane5" position="-5.5732 5.91 -32.2086" radius="0.028" height="0.85" axis="y" material="matte" color="#26363f"/>
+      <omni:cylinder id="post6" position="-5.52 5.57 -32.9007" radius="0.028" height="0.49" axis="y" material="matte" color="#344147"/>
+      <omni:cylinder id="pane6" position="-5.305 5.91 -32.5283" radius="0.028" height="0.85" axis="y" material="matte" color="#26363f"/>
+      <omni:cylinder id="post7" position="-4.8194 5.57 -33.0242" radius="0.028" height="0.49" axis="y" material="matte" color="#344147"/>
+      <omni:cylinder id="pane7" position="-4.8941 5.91 -32.6007" radius="0.028" height="0.85" axis="y" material="matte" color="#26363f"/>
+      <omni:cylinder id="post8" position="-4.2033 5.57 -32.6685" radius="0.028" height="0.49" axis="y" material="matte" color="#344147"/>
+      <omni:cylinder id="pane8" position="-4.5327 5.91 -32.3921" radius="0.028" height="0.85" axis="y" material="matte" color="#26363f"/>
+      <omni:box id="towerWindow0" position="-5 2.68 -31.05" size="0.29 0.42 0.12" bevel="0.045" angle="0" material="matte" color="#284753"/>
+      <omni:box id="towerWindow1" position="-5 4.68 -31.175" size="0.29 0.42 0.12" bevel="0.045" angle="0" material="matte" color="#284753"/>
+      <omni:sphere id="boulder0" position="-3.472 0.19 -27.8039" radius="0.3916" material="matte" color="#8d9953"/>
+      <omni:sphere id="boulder1" position="-9.3816 0.19 -27.9508" radius="0.8993" material="matte" color="#b4c965"/>
+      <omni:sphere id="boulder2" position="-9.5382 0.19 -28.1869" radius="0.717" material="matte" color="#9fbd48"/>
+      <omni:sphere id="boulder3" position="-4.3222 0.19 -28.6618" radius="0.4465" material="matte" color="#8d9953"/>
+      <omni:sphere id="boulder4" position="-7.3918 0.19 -28.6276" radius="0.8953" material="matte" color="#b4c965"/>
+      <omni:sphere id="boulder5" position="-9.7467 0.19 -28.3612" radius="0.8668" material="matte" color="#9fbd48"/>
+      <omni:sphere id="boulder6" position="-2.2344 0.19 -28.3683" radius="0.5228" material="matte" color="#8d9953"/>
+      <omni:sphere id="boulder7" position="-1.1178 0.19 -28.4505" radius="0.8548" material="matte" color="#b4c965"/>
+      <omni:sphere id="boulder8" position="-2.5323 0.19 -27.7394" radius="0.3846" material="matte" color="#9fbd48"/>
+      <omni:sphere id="boulder9" position="-7.9883 0.19 -27.6738" radius="0.5799" material="matte" color="#8d9953"/>
+      <omni:sphere id="boulder10" position="-0.9076 0.19 -28.3963" radius="0.874" material="matte" color="#b4c965"/>
+      <omni:sphere id="boulder11" position="-4.2932 0.19 -27.5543" radius="0.6419" material="matte" color="#9fbd48"/>
+      <omni:sphere id="boulder12" position="-2.1292 0.19 -28.1077" radius="0.5971" material="matte" color="#8d9953"/>
+      <omni:sphere id="boulder13" position="-7.9611 0.19 -28.0614" radius="0.464" material="matte" color="#b4c965"/>
+      <omni:sphere id="boulder14" position="-3.0049 0.19 -28.2037" radius="0.8503" material="matte" color="#9fbd48"/>
+      <omni:sphere id="boulder15" position="-2.839 0.19 -27.6887" radius="0.8313" material="matte" color="#8d9953"/>
+      <omni:sphere id="boulder16" position="-5.1576 0.19 -28.0038" radius="0.8247" material="matte" color="#b4c965"/>
+      <omni:box id="cottage0walls" position="-2.6 0.93 -31" size="2.1 1.16 1.4" bevel="0.08" angle="0" material="matte" color="#fff1ca"/>
+      <omni:box id="cottage0roof" position="-2.6 1.95 -31" size="2.5 0.59 1.85" bevel="0.16" angle="0" material="matte" color="#e74a26"/>
+      <omni:box id="cottage0chimney" position="-1.98 2.35 -31" size="0.3 0.65 0.34" bevel="0" angle="0" material="matte" color="#eecca2"/>
+      <omni:box id="cottage0door" position="-3 0.77 -30.295" size="0.42 0.84 0.06" bevel="0" angle="0" material="matte" color="#255663"/>
+      <omni:box id="cottage0window" position="-2.17 0.99 -30.295" size="0.46 0.48 0.06" bevel="0" angle="0" material="glow" color="#e19645"/>
+      <omni:box id="cottage1walls" position="-8 0.843 -32" size="1.785 0.986 1.19" bevel="0.08" angle="0" material="matte" color="#fff1ca"/>
+      <omni:box id="cottage1roof" position="-8 1.71 -32" size="2.125 0.5015 1.5725" bevel="0.16" angle="0" material="matte" color="#e74a26"/>
+      <omni:box id="cottage1chimney" position="-7.473 2.05 -32" size="0.255 0.5525 0.289" bevel="0" angle="0" material="matte" color="#eecca2"/>
+      <omni:box id="cottage1door" position="-8.34 0.707 -31.4007" size="0.357 0.714 0.06" bevel="0" angle="0" material="matte" color="#255663"/>
+      <omni:box id="cottage1window" position="-7.6345 0.894 -31.4007" size="0.391 0.408 0.06" bevel="0" angle="0" material="glow" color="#e19645"/>
+      <!-- 近处秋树。主树离车道 8 米 -->
+      <omni:cylinder id="tree0shade" position="-14.041 0.006 -8.3672" radius="1.1424" height="0.011" axis="y" material="matte" color="#8caf4f"/>
+      <omni:cylinder id="tree0trunk" position="-14.5 0.969 -8" radius="0.1275" height="1.938" axis="y" material="wood" color="#8a4b2f"/>
+      <omni:sphere id="tree0leaves0" position="-14.5 2.0298 -8" radius="0.7752" material="matte" color="#cb381a"/>
+      <omni:sphere id="tree0leaves1" position="-14.9284 2.2236 -7.9796" radius="0.6018" material="matte" color="#f36018"/>
+      <omni:sphere id="tree0leaves2" position="-14.041 2.2848 -7.9184" radius="0.6936" material="matte" color="#f89229"/>
+      <omni:sphere id="tree0leaves3" position="-14.4286 2.907 -8.0714" radius="0.7242" material="matte" color="#ffaa27"/>
+      <omni:sphere id="tree0leaves4" position="-14.8162 2.703 -7.6328" radius="0.561" material="matte" color="#f89229"/>
+      <omni:sphere id="tree0leaves5" position="-14.2858 2.2236 -7.5104" radius="0.4794" material="matte" color="#f36018"/>
+      <omni:sphere id="tree0leaves6" position="-14.0206 2.7744 -7.8572" radius="0.4386" material="matte" color="#ffaa27"/>
+      <omni:sphere id="tree0leaves7" position="-15.2242 2.346 -8.102" radius="0.3876" material="matte" color="#f89229"/>
+      <omni:sphere id="tree0bush0" position="-13.8166 0.1938 -7.8164" radius="0.3132" material="matte" color="#f36018"/>
+      <omni:sphere id="tree0bush1" position="-13.5922 0.1938 -7.8164" radius="0.2297" material="matte" color="#f89229"/>
+      <omni:sphere id="tree0bush2" position="-13.3678 0.1938 -7.8164" radius="0.3212" material="matte" color="#ffaa27"/>
+      <omni:cylinder id="tree1shade" position="-5.6455 0.006 -8.3636" radius="1.1312" height="0.011" axis="y" material="matte" color="#8caf4f"/>
+      <omni:cylinder id="tree1trunk" position="-6.1 0.9595 -8" radius="0.1263" height="1.919" axis="y" material="wood" color="#8a4b2f"/>
+      <omni:sphere id="tree1leaves0" position="-6.1 2.0099 -8" radius="0.7676" material="matte" color="#457d42"/>
+      <omni:sphere id="tree1leaves1" position="-6.5242 2.2018 -7.9798" radius="0.5959" material="matte" color="#73a954"/>
+      <omni:sphere id="tree1leaves2" position="-5.6455 2.2624 -7.9192" radius="0.6868" material="matte" color="#8bb842"/>
+      <omni:sphere id="tree1leaves3" position="-6.0293 2.8785 -8.0707" radius="0.7171" material="matte" color="#aec842"/>
+      <omni:sphere id="tree1leaves4" position="-6.4131 2.6765 -7.6364" radius="0.5555" material="matte" color="#8bb842"/>
+      <omni:sphere id="tree1leaves5" position="-5.8879 2.2018 -7.5152" radius="0.4747" material="matte" color="#73a954"/>
+      <omni:sphere id="tree1leaves6" position="-5.6253 2.7472 -7.8586" radius="0.4343" material="matte" color="#aec842"/>
+      <omni:sphere id="tree1leaves7" position="-6.8171 2.323 -8.101" radius="0.3838" material="matte" color="#8bb842"/>
+      <omni:sphere id="tree1bush0" position="-5.4233 0.1919 -7.8182" radius="0.236" material="matte" color="#73a954"/>
+      <omni:sphere id="tree1bush1" position="-5.2011 0.1919 -7.8182" radius="0.2352" material="matte" color="#8bb842"/>
+      <omni:sphere id="tree1bush2" position="-4.9789 0.1919 -7.8182" radius="0.379" material="matte" color="#aec842"/>
+      <omni:cylinder id="tree2shade" position="3.9545 0.006 -8.3636" radius="1.1312" height="0.011" axis="y" material="matte" color="#8caf4f"/>
+      <omni:cylinder id="tree2trunk" position="3.5 0.9595 -8" radius="0.1263" height="1.919" axis="y" material="wood" color="#8a4b2f"/>
+      <omni:sphere id="tree2leaves0" position="3.5 2.0099 -8" radius="0.7676" material="matte" color="#dc5221"/>
+      <omni:sphere id="tree2leaves1" position="3.0758 2.2018 -7.9798" radius="0.5959" material="matte" color="#fa8824"/>
+      <omni:sphere id="tree2leaves2" position="3.9545 2.2624 -7.9192" radius="0.6868" material="matte" color="#f2ac28"/>
+      <omni:sphere id="tree2leaves3" position="3.5707 2.8785 -8.0707" radius="0.7171" material="matte" color="#ffbf32"/>
+      <omni:sphere id="tree2leaves4" position="3.1869 2.6765 -7.6364" radius="0.5555" material="matte" color="#f2ac28"/>
+      <omni:sphere id="tree2leaves5" position="3.7121 2.2018 -7.5152" radius="0.4747" material="matte" color="#fa8824"/>
+      <omni:sphere id="tree2leaves6" position="3.9747 2.7472 -7.8586" radius="0.4343" material="matte" color="#ffbf32"/>
+      <omni:sphere id="tree2leaves7" position="2.7829 2.323 -8.101" radius="0.3838" material="matte" color="#f2ac28"/>
+      <omni:sphere id="tree2bush0" position="4.1767 0.1919 -7.8182" radius="0.2967" material="matte" color="#fa8824"/>
+      <omni:sphere id="tree2bush1" position="4.3989 0.1919 -7.8182" radius="0.3812" material="matte" color="#f2ac28"/>
+      <omni:sphere id="tree2bush2" position="4.6211 0.1919 -7.8182" radius="0.2663" material="matte" color="#ffbf32"/>
+      <omni:cylinder id="tree3shade" position="12.6945 0.006 -8.3636" radius="1.1312" height="0.011" axis="y" material="matte" color="#8caf4f"/>
+      <omni:cylinder id="tree3trunk" position="12.24 0.9595 -8" radius="0.1263" height="1.919" axis="y" material="wood" color="#8a4b2f"/>
+      <omni:sphere id="tree3leaves0" position="12.24 2.0099 -8" radius="0.7676" material="matte" color="#457d42"/>
+      <omni:sphere id="tree3leaves1" position="11.8158 2.2018 -7.9798" radius="0.5959" material="matte" color="#73a954"/>
+      <omni:sphere id="tree3leaves2" position="12.6945 2.2624 -7.9192" radius="0.6868" material="matte" color="#8bb842"/>
+      <omni:sphere id="tree3leaves3" position="12.3107 2.8785 -8.0707" radius="0.7171" material="matte" color="#aec842"/>
+      <omni:sphere id="tree3leaves4" position="11.9269 2.6765 -7.6364" radius="0.5555" material="matte" color="#8bb842"/>
+      <omni:sphere id="tree3leaves5" position="12.4521 2.2018 -7.5152" radius="0.4747" material="matte" color="#73a954"/>
+      <omni:sphere id="tree3leaves6" position="12.7147 2.7472 -7.8586" radius="0.4343" material="matte" color="#aec842"/>
+      <omni:sphere id="tree3leaves7" position="11.5229 2.323 -8.101" radius="0.3838" material="matte" color="#8bb842"/>
+      <omni:sphere id="tree3bush0" position="12.9167 0.1919 -7.8182" radius="0.2382" material="matte" color="#73a954"/>
+      <omni:sphere id="tree3bush1" position="13.1389 0.1919 -7.8182" radius="0.297" material="matte" color="#8bb842"/>
+      <omni:sphere id="tree3bush2" position="13.3611 0.1919 -7.8182" radius="0.3677" material="matte" color="#aec842"/>
+      <omni:cylinder id="tree4shade" position="18.45 0.006 -8.36" radius="1.12" height="0.011" axis="y" material="matte" color="#8caf4f"/>
+      <omni:cylinder id="tree4trunk" position="18 0.95 -8" radius="0.125" height="1.9" axis="y" material="wood" color="#8a4b2f"/>
+      <omni:sphere id="tree4leaves0" position="18 1.99 -8" radius="0.76" material="matte" color="#cb381a"/>
+      <omni:sphere id="tree4leaves1" position="17.58 2.18 -7.98" radius="0.59" material="matte" color="#f36018"/>
+      <omni:sphere id="tree4leaves2" position="18.45 2.24 -7.92" radius="0.68" material="matte" color="#f89229"/>
+      <omni:sphere id="tree4leaves3" position="18.07 2.85 -8.07" radius="0.71" material="matte" color="#ffaa27"/>
+      <omni:sphere id="tree4leaves4" position="17.69 2.65 -7.64" radius="0.55" material="matte" color="#f89229"/>
+      <omni:sphere id="tree4leaves5" position="18.21 2.18 -7.52" radius="0.47" material="matte" color="#f36018"/>
+      <omni:sphere id="tree4leaves6" position="18.47 2.72 -7.86" radius="0.43" material="matte" color="#ffaa27"/>
+      <omni:sphere id="tree4leaves7" position="17.29 2.3 -8.1" radius="0.38" material="matte" color="#f89229"/>
+      <omni:sphere id="tree4bush0" position="18.67 0.19 -7.82" radius="0.2394" material="matte" color="#f36018"/>
+      <omni:sphere id="tree4bush1" position="18.89 0.19 -7.82" radius="0.3094" material="matte" color="#f89229"/>
+      <omni:sphere id="tree4bush2" position="19.11 0.19 -7.82" radius="0.2765" material="matte" color="#ffaa27"/>
+      <omni:box id="fence0" position="-20 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence1" position="-18 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence2" position="-16 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence3" position="-14 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence4" position="-12 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence5" position="-10 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence6" position="-8 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence7" position="-6 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence8" position="-4 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence9" position="-2 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence10" position="0 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence11" position="2 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence12" position="4 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence13" position="6 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence14" position="8 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence15" position="10 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence16" position="12 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence17" position="14 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence18" position="16 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence19" position="18 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="fence20" position="20 0.33 -10.9" size="0.11 0.7 0.13" bevel="0.03" angle="0" material="wood" color="#f1d7a2"/>
+      <omni:box id="rail0" position="0 0.28 -10.84" size="44 0.086 0.05" bevel="0.01" angle="0" material="wood" color="#ffdfac"/>
+      <omni:box id="rail1" position="0 0.53 -10.84" size="44 0.086 0.05" bevel="0.01" angle="0" material="wood" color="#ffdfac"/>
+      <omni:sphere id="flower0" position="-11.8682 0.0272 -9.9289" radius="0.034" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower1" position="15.3946 0.0409 -10.4695" radius="0.0511" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower2" position="14.5184 0.062 -9.8409" radius="0.0775" material="matte" color="#fda349"/>
+      <omni:sphere id="flower3" position="-18.192 0.062 -9.5518" radius="0.0774" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower4" position="-6.0068 0.035 -9.1815" radius="0.0438" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower5" position="14.734 0.0759 -8.4469" radius="0.0948" material="matte" color="#fda349"/>
+      <omni:sphere id="flower6" position="18.8933 0.0403 -10.6522" radius="0.0504" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower7" position="15.3972 0.0441 -7.1991" radius="0.0552" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower8" position="16.4339 0.0381 -9.2437" radius="0.0477" material="matte" color="#fda349"/>
+      <omni:sphere id="flower9" position="-5.6083 0.0625 -7.2314" radius="0.0782" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower10" position="-14.1215 0.0531 -7.1224" radius="0.0664" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower11" position="-4.0013 0.0756 -8.0316" radius="0.0945" material="matte" color="#fda349"/>
+      <omni:sphere id="flower12" position="-18.6178 0.0655 -9.8271" radius="0.0818" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower13" position="-18.8067 0.0535 -8.5689" radius="0.0668" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower14" position="11.8363 0.0454 -10.005" radius="0.0568" material="matte" color="#fda349"/>
+      <omni:sphere id="flower15" position="-7.9497 0.0598 -7.9139" radius="0.0748" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower16" position="5.6231 0.053 -7.8323" radius="0.0663" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower17" position="-4.4414 0.0292 -8.2557" radius="0.0365" material="matte" color="#fda349"/>
+      <omni:sphere id="flower18" position="17.4803 0.0751 -8.0524" radius="0.0939" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower19" position="-13.0995 0.0308 -8.616" radius="0.0385" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower20" position="1.4617 0.0534 -9.4643" radius="0.0668" material="matte" color="#fda349"/>
+      <omni:sphere id="flower21" position="5.5218 0.0347 -9.3665" radius="0.0434" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower22" position="-3.8979 0.0524 -9.5673" radius="0.0655" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower23" position="-14.6671 0.0765 -9.7602" radius="0.0957" material="matte" color="#fda349"/>
+      <omni:sphere id="flower24" position="-16.0688 0.0288 -9.8565" radius="0.036" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower25" position="13.8219 0.035 -7.4907" radius="0.0437" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower26" position="11.5387 0.0512 -9.8644" radius="0.064" material="matte" color="#fda349"/>
+      <omni:sphere id="flower27" position="-5.0616 0.029 -9.7974" radius="0.0363" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower28" position="-10.9811 0.0537 -8.9572" radius="0.0671" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower29" position="-2.1458 0.0699 -10.3002" radius="0.0874" material="matte" color="#fda349"/>
+      <omni:sphere id="flower30" position="12.5019 0.0507 -8.895" radius="0.0633" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower31" position="13.7621 0.0513 -10.6671" radius="0.0641" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower32" position="-16.2295 0.0582 -8.0638" radius="0.0728" material="matte" color="#fda349"/>
+      <omni:sphere id="flower33" position="6.1847 0.0771 -7.6365" radius="0.0964" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower34" position="-14.9265 0.0315 -9.7675" radius="0.0393" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower35" position="7.4553 0.037 -7.2657" radius="0.0462" material="matte" color="#fda349"/>
+      <omni:sphere id="flower36" position="10.1684 0.0466 -10.6225" radius="0.0582" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower37" position="15.0255 0.0733 -10.1613" radius="0.0916" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower38" position="-10.0397 0.063 -7.4028" radius="0.0788" material="matte" color="#fda349"/>
+      <omni:sphere id="flower39" position="-12.8471 0.0429 -8.7152" radius="0.0537" material="matte" color="#ffcf39"/>
+      <omni:sphere id="flower40" position="7.3529 0.0744 -10.6475" radius="0.0931" material="matte" color="#fef2c9"/>
+      <omni:sphere id="flower41" position="18.66 0.0441 -10.4893" radius="0.0551" material="matte" color="#fda349"/>
+      <omni:sphere id="shrub0s0" position="16.0098 0.12 -9.8794" radius="0.4068" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub0s1" position="16.3698 0.12 -9.9345" radius="0.5069" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub0s2" position="16.7298 0.12 -9.9737" radius="0.3437" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub1s0" position="8.4535 0.12 -9.8143" radius="0.5045" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub1s1" position="8.8135 0.12 -9.8481" radius="0.4068" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub1s2" position="9.1735 0.12 -9.8582" radius="0.2988" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub2s0" position="0.0151 0.12 -10.6496" radius="0.498" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub2s1" position="0.3751 0.12 -10.6667" radius="0.4202" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub2s2" position="0.7351 0.12 -10.6185" radius="0.497" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub3s0" position="14.0658 0.12 -10.1126" radius="0.4245" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub3s1" position="14.4258 0.12 -10.1761" radius="0.4089" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub3s2" position="14.7858 0.12 -10.1817" radius="0.4803" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub4s0" position="16.2321 0.12 -10.2464" radius="0.2874" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub4s1" position="16.5921 0.12 -10.2945" radius="0.3284" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub4s2" position="16.9521 0.12 -10.268" radius="0.4065" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub5s0" position="1.1079 0.12 -9.9269" radius="0.4985" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub5s1" position="1.4679 0.12 -9.9722" radius="0.3782" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub5s2" position="1.8279 0.12 -10.0119" radius="0.3937" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub6s0" position="-3.2748 0.12 -10.5336" radius="0.4972" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub6s1" position="-2.9148 0.12 -10.5624" radius="0.3127" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub6s2" position="-2.5548 0.12 -10.589" radius="0.3249" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub7s0" position="14.0787 0.12 -9.7791" radius="0.5193" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub7s1" position="14.4387 0.12 -9.7928" radius="0.3389" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub7s2" position="14.7987 0.12 -9.8239" radius="0.3538" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub8s0" position="-5.6347 0.12 -9.8207" radius="0.5024" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub8s1" position="-5.2747 0.12 -9.814" radius="0.3065" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub8s2" position="-4.9147 0.12 -9.8024" radius="0.2822" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub9s0" position="14.8722 0.12 -9.8105" radius="0.5089" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub9s1" position="15.2322 0.12 -9.7743" radius="0.3415" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub9s2" position="15.5922 0.12 -9.7365" radius="0.4537" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub10s0" position="10.8675 0.12 -10.5961" radius="0.3342" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub10s1" position="11.2275 0.12 -10.5347" radius="0.5208" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub10s2" position="11.5875 0.12 -10.539" radius="0.4106" material="matte" color="#95ac3e"/>
+      <omni:sphere id="shrub11s0" position="4.5886 0.12 -10.426" radius="0.4436" material="matte" color="#74a53c"/>
+      <omni:sphere id="shrub11s1" position="4.9486 0.12 -10.4355" radius="0.4732" material="matte" color="#6b9a3a"/>
+      <omni:sphere id="shrub11s2" position="5.3086 0.12 -10.4551" radius="0.2861" material="matte" color="#95ac3e"/>
+    </omni:scene3d>
+  </metadata>
+  <defs>
+    <linearGradient id="skyLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ccebf7" stop-opacity=".1"/>
+      <stop offset=".47" stop-color="#fff0ce" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffe4a5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#183740"/>
+      <stop offset=".075" stop-color="#365258"/>
+      <stop offset=".79" stop-color="#28444b"/>
+      <stop offset=".85" stop-color="#496469"/>
+      <stop offset=".858" stop-color="#223f45"/>
+      <stop offset="1" stop-color="#112b32"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4c5e5d"/><stop offset=".35" stop-color="#b3bdb1"/>
+      <stop offset=".77" stop-color="#f8e9bf"/><stop offset="1" stop-color="#b49d75"/>
+    </linearGradient>
+  </defs>
+  <g id="carriage">
+    <rect width="1280" height="580" fill="url(#skyLight)"/>
+    <path d="M114 0H247L36 467V270Z M295 0H320L39 555V525Z M1144 0H1196L876 617H814Z" opacity=".059" fill="#fffdf1"/>
+    <path d="M0 0H1280V720H0Z M139 35H1141Q1238 35 1238 132V503Q1238 588 1141 588H139Q42 588 42 503V132Q42 35 139 35Z" fill-rule="evenodd" fill="url(#frame)"/>
+    <rect x="43" y="34" width="1194" height="554" rx="94" fill="none" stroke="#0e272d" stroke-width="16"/>
+    <rect x="32" y="23" width="1216" height="576" rx="105" fill="none" stroke="url(#chrome)" stroke-width="6"/>
+    <rect x="53" y="44" width="1174" height="534" rx="85" fill="none" stroke="#112c31" stroke-opacity=".28" stroke-width="5"/>
+    <path d="M0 612H1280" stroke="#f7d791" stroke-width="2" stroke-opacity=".37"/>
+    <path d="M0 617H1280" stroke="#102a31" stroke-width="4"/>
+  </g>
+  <g id="measurement" opacity="0" font-family="Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700">
+    <animate attributeName="opacity" begin="indefinite" omni:begin="measure.begin-120ms" dur="2.92s" values="0;1;1;0" keyTimes="0;.04;.93;1" fill="freeze"/>
+    <g id="farTrack" fill="#e3fff6">
+      <line x1="480" x2="480" y1="134" y2="134" stroke="#16383e" stroke-width="11" stroke-linecap="round"><animate attributeName="x2" begin="indefinite" omni:begin="measure.begin" dur="1s" values="480;352" keyTimes="0;1" fill="freeze"/></line>
+      <line x1="480" x2="480" y1="134" y2="134" stroke="#e3fff6" stroke-width="5" stroke-linecap="round"><animate attributeName="x2" begin="indefinite" omni:begin="measure.begin" dur="1s" values="480;352" keyTimes="0;1" fill="freeze"/></line>
+      <rect x="477" y="122" width="6" height="24" rx="2" stroke="#16383e" stroke-width="2" opacity="0"><animate attributeName="opacity" begin="indefinite" omni:begin="measure.begin+1ms" dur="0.06s" values="0;1" keyTimes="0;1" fill="freeze"/></rect>
+      <g transform="translate(480 134)"><animateTransform attributeName="transform" type="translate" begin="indefinite" omni:begin="measure.begin" dur="1s" values="480 134;352 134" fill="freeze"/><path d="M-3 0L16 -13V13Z" stroke="#16383e" stroke-width="3" stroke-linejoin="round"/></g>
+      <g opacity="0"><animate attributeName="opacity" begin="indefinite" omni:begin="measure.end-60ms" dur="0.19s" values="0;1" keyTimes="0;1" fill="freeze"/><rect x="338" y="71" width="156" height="43" rx="12" fill="#14343b" fill-opacity=".92"/><text x="416" y="101" text-anchor="middle" font-size="25">灯塔  1 格</text></g>
+    </g>
+    <g id="nearTrack" fill="#ffe38e">
+      <line x1="1088" x2="1088" y1="531" y2="531" stroke="#16383e" stroke-width="11" stroke-linecap="round"><animate attributeName="x2" begin="indefinite" omni:begin="measure.begin" dur="1s" values="1088;576" keyTimes="0;1" fill="freeze"/></line>
+      <line x1="1088" x2="1088" y1="531" y2="531" stroke="#ffe38e" stroke-width="5" stroke-linecap="round"><animate attributeName="x2" begin="indefinite" omni:begin="measure.begin" dur="1s" values="1088;576" keyTimes="0;1" fill="freeze"/></line>
+      <rect x="1085" y="519" width="6" height="24" rx="2" stroke="#16383e" stroke-width="2" opacity="0"><animate attributeName="opacity" begin="indefinite" omni:begin="measure.begin+1ms" dur="0.06s" values="0;1" keyTimes="0;1" fill="freeze"/></rect>
+      <rect x="957" y="519" width="6" height="24" rx="2" stroke="#16383e" stroke-width="2" opacity="0"><animate attributeName="opacity" begin="indefinite" omni:begin="measure.begin+251ms" dur="0.06s" values="0;1" keyTimes="0;1" fill="freeze"/></rect>
+      <rect x="829" y="519" width="6" height="24" rx="2" stroke="#16383e" stroke-width="2" opacity="0"><animate attributeName="opacity" begin="indefinite" omni:begin="measure.begin+501ms" dur="0.06s" values="0;1" keyTimes="0;1" fill="freeze"/></rect>
+      <rect x="701" y="519" width="6" height="24" rx="2" stroke="#16383e" stroke-width="2" opacity="0"><animate attributeName="opacity" begin="indefinite" omni:begin="measure.begin+751ms" dur="0.06s" values="0;1" keyTimes="0;1" fill="freeze"/></rect>
+      <g transform="translate(1088 531)"><animateTransform attributeName="transform" type="translate" begin="indefinite" omni:begin="measure.begin" dur="1s" values="1088 531;576 531" fill="freeze"/><path d="M-3 0L16 -13V13Z" stroke="#16383e" stroke-width="3" stroke-linejoin="round"/></g>
+      <g opacity="0"><animate attributeName="opacity" begin="indefinite" omni:begin="measure.end-60ms" dur="0.19s" values="0;1" keyTimes="0;1" fill="freeze"/><rect x="754" y="468" width="156" height="43" rx="12" fill="#14343b" fill-opacity=".92"/><text x="832" y="498" text-anchor="middle" font-size="25">近树  4 格</text></g>
+    </g>
+  </g>
+  <g id="captions" fill="#fff9e6" text-anchor="middle" font-size="34" font-family="Hiragino Sans GB, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="700">
+    <text id="caption0" x="640" y="674" opacity="1">为什么车窗外近处的树掠过得更快？<animate attributeName="opacity" begin="indefinite" omni:begin="ride.begin" dur="2.25s" values="1;1;1;0" keyTimes="0;.05;.96;1" fill="freeze"/></text>
+    <text id="caption1" x="640" y="674" opacity="0">树离车道 8 米，灯塔离车道 32 米。<animate attributeName="opacity" begin="indefinite" omni:begin="measure.begin-950ms" dur="1.95s" values="0;1;1;0" keyTimes="0;.05;.96;1" fill="freeze"/></text>
+    <text id="caption2" x="640" y="674" opacity="0">同一秒里，近树划过四格，灯塔只划过一格。<animate attributeName="opacity" begin="indefinite" omni:begin="measure.end" dur="2.38s" values="0;1;1;0" keyTimes="0;.05;.96;1" fill="freeze"/></text>
+    <text id="caption3" x="640" y="674" opacity="0">车走同样远，看近树时视线转得更多。<animate attributeName="opacity" begin="indefinite" omni:begin="resume.begin+580ms" dur="2.42s" values="0;1;1;1" keyTimes="0;.05;.96;1" fill="freeze"/></text>
+  </g>
+</svg>

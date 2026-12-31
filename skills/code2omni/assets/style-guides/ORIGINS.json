@@ -1,0 +1,32 @@
+[
+  {
+    "name": "vector-illustration",
+    "repository": "syi0808/svg-skills",
+    "commit": "61265b82d7800728a0c6521eb4cd89bc2b9451c2",
+    "path": "vector-illustration",
+    "tree": "ccdbbcce422eb9b191b79542f1a52bb041e65fd1",
+    "license": "MIT",
+    "licensePath": "licenses/vector-illustration.txt",
+    "licenseBlob": "02b0959e4335de86dcddd860595a84cdb54c11e3"
+  },
+  {
+    "name": "svg-character-redraw",
+    "repository": "OtohaTouka/svg-character-redraw",
+    "commit": "777716edd47c80e282f6a57a678615ad73453e6c",
+    "path": "svg-character-redraw",
+    "tree": "3fdbfb91a1a56accfc7c457780ea3cfe1165f1db",
+    "license": "MIT",
+    "licensePath": "licenses/svg-character-redraw.txt",
+    "licenseBlob": "96b1c9245dd15b60c8f9b85ee37d997eefc2e05c"
+  },
+  {
+    "name": "illustration-grainy-gouache",
+    "repository": "MengTo/Skills",
+    "commit": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+    "path": "agent-skills/illustration/illustration-grainy-gouache",
+    "tree": "f30505f05a37e6dee9f6b0c6f1739315986aa300",
+    "license": "MIT",
+    "licensePath": "licenses/illustration-grainy-gouache.txt",
+    "licenseBlob": "b3a5f823a69b4b010f92930ac09e8a776daf65c6"
+  }
+]

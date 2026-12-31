@@ -1,0 +1,5 @@
+Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.
+https://github.com/hugolpz/audio-cmn/  ·  https://creativecommons.org/licenses/by-sa/4.0/
+原录音 zh_syllabs，© 2013 Wang Chen, Lopez Hugo, Vion Nicolas。原 MP3 内标 CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/
+本次改编采用 CC BY-SA 4.0。保留同一说话人的录音，做单声道 16 kHz 重采样、边缘修剪与淡化、必要的峰值衰减、声韵分界估计、基频分析及 MDCT Q9 量化。
+本片重新编排声韵、衔接、重音、停顿及逐帧能量。改编语音采用 CC BY-SA 4.0。

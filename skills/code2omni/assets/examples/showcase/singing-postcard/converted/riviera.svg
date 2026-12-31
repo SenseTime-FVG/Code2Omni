@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1320" viewBox="0 0 2100 1320">
+<title>Riviera · Côte d’Azur</title>
+<desc>手绘海湾明信片，远山、钟楼、港灯、三艘小船、栏杆和簕杜鹃。</desc>
+<defs>
+<clipPath id="print-area"><rect x="32" y="32" width="1336" height="816"/></clipPath>
+<linearGradient id="air" x2="0" y2="1"><stop stop-color="#58a4ac"/><stop offset=".5" stop-color="#a8d7c6"/><stop offset="1" stop-color="#ffdcaa"/></linearGradient>
+<linearGradient id="water" x2=".08" y2="1"><stop stop-color="#3fa2b1"/><stop offset=".42" stop-color="#128698"/><stop offset=".78" stop-color="#115b76"/><stop offset="1" stop-color="#123f5c"/></linearGradient>
+<linearGradient id="plaster" x2=".3" y2="1"><stop stop-color="#fff5cb"/><stop offset=".7" stop-color="#ffd490"/><stop offset="1" stop-color="#f4b574"/></linearGradient>
+<linearGradient id="tile" x2=".2" y2="1"><stop stop-color="#c34333"/><stop offset="1" stop-color="#e76240"/></linearGradient>
+<linearGradient id="glaze" x2=".2" y2="1"><stop stop-color="#e34350"/><stop offset=".58" stop-color="#ff8465"/><stop offset="1" stop-color="#ffb472"/></linearGradient>
+<filter id="tooth" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".56" numOctaves="3" seed="31"/><feColorMatrix type="matrix" values=".88 .94 .88 0 -.87 .88 .94 .88 0 -.87 .88 .94 .88 0 -.87 0 0 0 0 1"/></filter>
+<pattern id="pigment" width="151" height="123" patternUnits="userSpaceOnUse"><rect width="151" height="123" filter="url(#tooth)"/></pattern>
+<pattern id="sea-brush" width="247" height="68" patternUnits="userSpaceOnUse">
+<path fill="#8ed4bb" opacity=".6" d="M12 14l48-2 26 2-40 1zM121 7l99-3-54 5zM93 48l37-3 12 3-16-1-19 3zM34 65l55-6-7 4zM215 34l12-2 19 2-24 1zM8 32l66-2 20 2-54 2z"/>
+<path fill="#073e5d" opacity=".54" d="M60 39l51-2 45 2-82 3zM103 17l66-2-17 3zM165 58l69-4-24 4-13-1-6 3zM20 47l16-1 35 1-36 3z"/>
+<path stroke="#afe9c6" stroke-width="1.5" d="M133 30l50-1m-168 13 10-1m162 8 16-1M95 55l26-1m63-37 44-1"/>
+</pattern>
+<g id="spark">
+<path fill="#fff4bd" d="M-59-1l49-1 14-2 37 3 32-1-18 3-43 1-15 3-38-4zM-15 16l28-2 31 3-51 1zM-77 9l32-2 8 2-33 2zM60 13l42-3-24 5z"/>
+<path fill="#f7b16c" d="M-8 8l44-1-10 3-54 1zM-52 24l99-2-8 3-39-1-25 4z"/>
+</g>
+<path id="swift" d="M-38-10Q-21-16 0-3Q12-18 39-20Q13-11 2 6L-4 3Q-15-7-38-10" fill="#143e4a"/>
+<g id="lantern-window">
+<path fill="#a26445" d="M-3-2h20v28H-3z"/>
+<path fill="#153e4b" d="M0 0h14v25H0z"/>
+<path fill="#276863" d="M-7 1h6v24h-6zM15 1h5v24h-5z"/>
+<path stroke="#fff3c1" stroke-width="2" d="M-5 26h24"/>
+<path stroke="#5a8d73" stroke-width="1.3" d="M-6 6h4m-4 5h4m-4 5h4m-4 5h4M16 6h4m-4 5h4m-4 5h4m-4 5h4"/>
+</g>
+<g id="windows">
+<use href="#lantern-window"/><use href="#lantern-window" x="40" y="-2"/><use href="#lantern-window" x="80" y="-3"/>
+<use href="#lantern-window" y="50"/><use href="#lantern-window" x="40" y="48"/><use href="#lantern-window" x="80" y="47"/>
+</g>
+<g id="villa">
+<path d="M0 0l132-5v124L0 125Z"/><path fill="#99584d" d="M132-7l38 18v102l-38 6z"/>
+<path fill="#bb7153" d="M0 0l132-5 38 16-43 1L0 6Z"/>
+<path fill="url(#tile)" d="M-9 1l34-32 96-4 19 30z"/><path fill="#8b3c35" d="M120-35l57 47-40-16z"/>
+<path fill="#ed8553" d="M4-6l24-23-14 19 27-13-16 16zM67-24l28-4 23 3-26 1z"/>
+<path d="M-7 1l143-6M18-26l100-6" stroke="#ffac68" stroke-width="2"/>
+<use href="#windows" x="19" y="24"/>
+</g>
+<g id="cy">
+<path fill="#103f45" d="M-2 0Q-4-21-13-28L-11-37Q-18-54-11-72L-13-83Q-7-121-1-150L4-136 3-127Q11-106 10-87Q16-79 12-70Q18-54 13-46Q15-27 6-22L3 0Z"/>
+<path fill="#306557" d="M-2-141L4-119 4-105 8-87 6-71Q12-64 5-44L3-32-5-61-2-69-6-80Z"/>
+<path fill="#75935c" d="M-1-131L2-94 4-88V-73L-2-83-1-91-4-97Z"/>
+</g>
+<g id="dinghy">
+<path fill="#fff1cc" d="M-36 0l32-68L-3-1zM0-66L35 0H2Z"/><path fill="#edbc91" d="M0-66L12-9 31-1H2Z"/>
+<path fill="#c44836" d="M-40 1l82-2-11 11-61-1z"/><path stroke="#ffe795" stroke-width="2" d="M-46 14l63-2"/>
+</g>
+<g id="rosette">
+<path d="M0 3C-13 10-23 4-19-5Q-18-13-10-11C-11-22 0-27 7-21Q13-18 10-11C24-19 29-2 18 4Q22 13 13 16Q4 18 0 9C-5 21-21 15-15 6Z"/>
+<path fill="#fff3b9" opacity=".35" d="M-8-12Q-7-23 4-21L0-18 4-12-3-6Z"/>
+<path fill="#a51c3a" opacity=".45" d="M-17-4Q-10-2-4-5L0 0-9 4-14 2ZM4 2Q13-5 19-2L10 6 9 12Z"/>
+<path fill="#ffe8a2" d="M-4-3l4-2 3 3-1 4-5 1z"/>
+</g>
+<g id="leaf-spray">
+<path fill="#104544" d="M-95 49Q-131 6-103-26Q-82-49-68-30Q-52-70-19-55Q3-93 22-50Q78-87 78-39Q121-36 103-5Q139 39 83 35L68 71-34 89Z"/>
+<path fill="#406c4e" d="M6 13Q-3-54 56-64Q55-22 6 13M27-2Q65-38 92-15Q73 14 27-2M-20 21Q-44-48-101-44Q-99-3-20 21"/>
+<path fill="#84a262" d="M-59-24Q-88-42-69-75Q-45-52-59-24M17-44Q35-80 63-74Q52-52 17-44M67 29Q74 6 112 18Q105 47 67 29"/>
+<path fill="#287064" d="M-8-4Q-52-37-23-69Q-5-53-8-4M-71 54Q-107 42-97 11Q-65 13-71 54M23 66Q-12 42 7 16Q27 30 23 66"/>
+</g>
+<g id="flowers">
+<use href="#leaf-spray"/>
+<g fill="#cc2946"><use href="#rosette" x="-55" y="-18"/><use href="#rosette" x="-11" y="18"/><use href="#rosette" x="62" y="-14"/><use href="#rosette" x="31" y="-50"/></g>
+<g fill="#f55554"><use href="#rosette" transform="translate(-19 -22) rotate(65) scale(1.24)"/><use href="#rosette" x="48" y="17"/><use href="#rosette" transform="translate(-81 0) scale(.7)"/></g>
+<g fill="#ff8c70"><use href="#rosette" transform="translate(-34 6) rotate(-32)"/><use href="#rosette" x="12" y="-18"/><use href="#rosette" transform="translate(13 21) rotate(90) scale(.7)"/><use href="#rosette" transform="translate(76 13) scale(.6)"/></g>
+<use href="#rosette" fill="#ec4549" transform="translate(-2 -49) scale(.75)"/>
+</g>
+<g id="baluster" fill="none" stroke="#103844"><path stroke-width="7" d="M0 0V124"/><circle cx="0" cy="20" r="7" fill="#103844"/><ellipse cx="34" cy="42" rx="26" ry="30" stroke-width="4"/></g>
+<g id="wordmark" fill-rule="evenodd">
+<path d="M87 180l2-7c11-1 13-4 16-13l15-54q2-8-10-8l2-6h43q40 0 34 23-4 19-30 23l14 29q3 6 12 6l-2 7h-28l-16-39h-7l-7 23q-2 9 9 9l-2 7Zm47-46h7q21 0 25-19 5-17-14-17-7 0-9 7Z"/>
+<path id="letter-i" d="M188 144q9-20 25-20 15 0 9 19l-8 21q-4 13 12 0l3 4q-12 16-26 13-13-2-8-18l9-25q2-8-11 8ZM213 101a10 10 0 1 1 20 0 10 10 0 1 1-20 0Z"/>
+<path d="M235 139q6-20 22-13 10 4 17-1l3 5-19 29q-9 20 10 11 14-8 19-22-7-16 3-23 15-5 11 16-12 38-45 41-23 0-13-20l22-24q-17 6-22-3l-4 7Z"/>
+<use href="#letter-i" x="118"/>
+<path d="M374 164q0 20 31-2l4 4q-17 19-40 15-24-4-12-32 10-25 39-25 23 0 15 17-4 11-36 16Zm3-13q20-6 19-17-3-11-19 17Z"/>
+<path d="M416 144q9-22 24-20 11 1 5 22 14-27 28-21 9 4 2 16-7 9-14 2-4-7-11 3l-11 16-6 18h-19l14-42q2-10-8 8Z"/>
+<path d="M526 128l19-3-14 42q-1 8 12-3l4 4q-13 16-26 13-9-1-8-13-14 17-26 13-17-4-8-28 8-23 29-28 12-3 17 6Zm-6 10q-4-16-19 10-13 25-1 23 13-4 20-33Z"/>
+</g>
+</defs>
+<g transform="scale(1.5)">
+<g id="postcard">
+<rect width="1400" height="880" fill="#f9ebcf"/>
+<rect x="25" y="25" width="1350" height="830" stroke="#bd9a71" stroke-width="1.3" fill="none"/>
+<g id="picture" clip-path="url(#print-area)">
+<g id="heavens">
+<rect width="1400" height="440" fill="url(#air)"/>
+<circle id="sun" cx="842" cy="207" r="102" fill="#fff0b6"/>
+<g id="clouds" fill="#fff2d3">
+<path opacity=".74" d="M414 105Q445 95 471 97Q493 89 520 94Q544 90 558 96Q622 96 637 104L585 108 551 103 532 107 495 104 459 109ZM469 111l89-2 25 2-59 2Z"/>
+<path opacity=".77" d="M-2 260Q72 232 150 252Q179 254 189 262Q225 259 247 266Q308 265 319 275Q85 285-2 280ZM439 247Q470 236 511 239Q543 223 591 238Q656 231 683 244L599 250 560 247 521 251ZM500 255l79-4 51 2Z"/>
+<path opacity=".61" d="M743 259Q751 244 806 248Q821 234 866 242Q902 227 959 239Q1032 225 1109 246L1088 250 1107 255 978 259 949 256 927 261 864 263ZM867 266l167-5 35 4ZM606 317Q651 299 692 307Q778 289 845 313L799 317 747 314 721 320ZM905 357Q945 340 1007 342Q1053 323 1098 343L1211 354 1095 360 1017 356 968 361Z"/>
+</g>
+<g id="swallows"><use href="#swift" x="577" y="158"/><use href="#swift" transform="translate(642 126) scale(.76)"/><use href="#swift" transform="translate(704 187) scale(.53 .64)"/><use href="#swift" transform="translate(1082 308) scale(.48 .72)"/></g>
+</g>
+<g id="capes">
+<path fill="#da927c" d="M0 331L94 301 146 327 238 278 336 325 393 292 450 319 493 307 558 339 600 326 715 403 807 418 854 436H0ZM939 435L1049 390 1113 372 1186 336 1219 343 1318 293 1400 276V442Z"/>
+<path fill="#83999b" d="M0 304L102 327 210 295 289 354 334 350 380 322 442 348 490 350 512 367 616 382 665 408 798 436H0Z"/>
+<path fill="#719a98" d="M1006 437L1101 405 1138 387 1180 391 1230 372 1277 374 1349 329 1400 334V449Z"/>
+<path fill="#326678" d="M1400 361L1323 386 1271 394 1209 425 1157 434 1124 451 1400 459Z"/>
+<path fill="#ecaf82" d="M404 323l-18-18 68 28-19-3-13 4zM584 332l15-1 62 42-37-18zM1066 394l116-49-13 12-56 21z"/>
+</g>
+<g id="sea">
+<path fill="url(#water)" d="M0 432H1172L1116 453 1291 440 1400 431V880H0Z"/>
+<path d="M636 433H1183L1163 435 1101 434 1056 437 936 434 914 438 869 435 814 438 768 435 652 441Z" fill="#ffeab5"/>
+<rect x="300" y="440" width="1100" height="440" fill="url(#sea-brush)" opacity=".6"/>
+<g id="sun-path">
+<use href="#spark" transform="translate(842 443) scale(.56 .51)"/><use href="#spark" transform="translate(836 462) scale(.67 .88)" opacity=".77"/>
+<use href="#spark" transform="translate(846 489) scale(-.9 .76)"/><use href="#spark" transform="translate(825 514) scale(.83 .92)" opacity=".78"/>
+<use href="#spark" transform="translate(864 541) scale(-1.18 .88)" opacity=".72"/><use href="#spark" transform="translate(808 572) scale(.93 1.1)"/>
+<use href="#spark" transform="translate(869 608) scale(-1.49 1)" opacity=".83"/><use href="#spark" transform="translate(820 641) scale(1.48 .94)" opacity=".74"/>
+<use href="#spark" transform="translate(808 680) scale(1.68 1.1)" opacity=".65"/><use href="#spark" transform="translate(855 723) scale(-1.93 1.34)" opacity=".57"/>
+</g>
+<path fill="#89d7ca" opacity=".7" d="M399 639l64-3 18 3-57 3zM505 616l75-5 25 3-77 5zM330 719l181-5-62 5-85 3zM571 549l65 1-49 3-44-1zM676 661l-78 5-37-2zM991 502l89-2-50 4zM469 691l79-5 42 3-78 2z"/>
+</g>
+<g id="village">
+<path fill="#255454" d="M0 333L338 363 393 392 476 431 656 492 682 513 537 534 301 630 0 716Z"/>
+<g id="hill-cypresses"><use href="#cy" transform="translate(66 383) scale(.91)"/><use href="#cy" transform="translate(102 381) scale(.65)"/><use href="#cy" transform="translate(304 438) scale(.83)"/><use href="#cy" transform="translate(334 443) scale(.71)"/><use href="#cy" transform="translate(375 449) scale(.6)"/><use href="#cy" transform="translate(525 476) scale(.54)"/><use href="#cy" transform="translate(544 476) scale(.4)"/><use href="#cy" transform="translate(565 477) scale(.3)"/></g>
+<g id="harbor-houses">
+<use href="#villa" transform="translate(378 425) scale(.55 .52)" fill="#f29761"/>
+<use href="#villa" transform="translate(451 447) scale(.42 .4)" fill="#ffdb98"/>
+<use href="#villa" transform="translate(498 457) scale(.34)" fill="#ffedb9"/>
+<use href="#villa" transform="translate(547 466) scale(.3)" fill="#ef985b"/>
+</g>
+<g id="jetty">
+<path fill="#dba46e" d="M547 491L643 485 696 513 663 522 596 528Z"/>
+<path fill="#365759" d="M557 508L602 508 630 499 664 511 679 509 689 515 710 512 696 524 586 528Z"/>
+<path fill="#ffdc99" d="M555 496l44-5-9 6-21 3-3 6zM621 497l-6-4 37 2z"/>
+</g>
+<g id="lighthouse">
+<path fill="#ffefcd" d="M616 494L625 401H644L654 494Z"/>
+<path fill="#d08c66" d="M637 403H644L654 495H638Z"/>
+<path fill="#da5035" d="M623 422H646L648 436H621Z"/><path fill="#9c4938" d="M638 422H646L648 436H638Z"/>
+<path fill="#163d48" d="M629 466l1-13q3-4 6 0v13zM619 397h31v8h-31zM624 374h21v25h-21z"/>
+<path id="lantern" fill="#ffc15b" d="M627 377h6v19h-6zM636 377h6v19h-6z"/>
+<path stroke="#194550" stroke-width="2.3" d="M634 353v14M616 397h36M621 397v-7m27 7v-7"/>
+<path fill="#ad3e35" d="M616 376L634 362 652 376Z"/><path fill="#e96c45" d="M616 376L634 362 629 375Z"/>
+</g>
+<g id="campanile">
+<path fill="url(#plaster)" d="M211 273H289V441H211Z"/><path fill="#c97a51" d="M268 277H290V434H268Z"/>
+<path fill="#dd8a41" d="M215 277Q218 246 250 231Q280 245 284 277Z"/>
+<path fill="#ffcc67" d="M220 276Q221 248 250 231Q229 251 225 276ZM237 277Q238 253 250 231Q245 257 244 277Z"/>
+<path fill="#ab4a35" d="M250 231Q270 248 278 276H273Q268 253 250 231Q260 253 260 276H255Q255 246 250 231"/>
+<path stroke="#a94a32" stroke-width="2" d="M250 219v18"/><circle cx="250" cy="229" r="5" fill="#a64c2f"/>
+<path d="M206 282h89M207 345h87" stroke="#924435" stroke-width="6"/>
+<path d="M206 278h89M207 341h87" stroke="#fff4ca" stroke-width="7"/>
+<path d="M222 336v-29q6-20 13 0v29ZM247 336v-29q6-20 13 0v29ZM274 336v-29q6-20 13 0v29Z" fill="#133e47"/>
+<circle cx="241" cy="370" r="17" fill="#fff3c5"/><path stroke="#ad4535" fill="none" stroke-width="2.5" d="M232 366l9 5 4-12"/>
+</g>
+<g id="terraces">
+<use href="#villa" transform="translate(125 392) scale(.69 .75)" fill="#e9a562"/>
+<use href="#villa" transform="translate(271 394) scale(.73 .79)" fill="#fff1cc"/>
+<use href="#villa" transform="translate(344 472) scale(.76 .61)" fill="#ffbb75"/>
+<use href="#villa" transform="translate(139 465) scale(1.1 .98)" fill="url(#plaster)"/>
+<use href="#villa" transform="translate(286 515) scale(.69 .55)" fill="#ffdf9f"/>
+<use href="#villa" transform="translate(412 504) scale(.51 .47)" fill="#fff0c4"/>
+</g>
+<g id="stone-seawall">
+<path fill="#c98b60" d="M0 647L182 598 298 560 396 568 466 529 576 522 580 536 461 568 390 594 560 597 449 609 393 594 380 642 288 683 280 759 0 792Z"/>
+<path fill="#604c4b" d="M0 724L150 611 237 612 395 565 360 583 286 616 452 604 385 631 329 680 0 806Z"/>
+<path fill="#ac6c4e" d="M371 581l97-44 61-3-52 13-32 5-34 21zM391 598l55 2-84 7z"/>
+<path fill="none" stroke="#ffebad" stroke-width="5" d="M362 579L476 538 591 525 707 526"/>
+</g>
+<g id="shutter-houses">
+<use href="#villa" transform="translate(-62 376) scale(1.39 1.38)" fill="#e47f60"/>
+<use href="#villa" transform="translate(19 548) scale(1.29 1.16)" fill="#fff1cb"/>
+<use href="#villa" transform="translate(196 564) scale(.76 .83)" fill="#ff9b6f"/>
+<use href="#cy" transform="translate(122 661) scale(1.03 1.09)"/>
+<use href="#cy" transform="translate(165 676) scale(1.43 1.56)"/>
+<use href="#cy" transform="translate(332 671) scale(.97 .95)"/>
+</g>
+</g>
+<g id="small-sails"><use href="#dinghy" transform="translate(476 666)"/><use href="#dinghy" transform="translate(592 561) scale(.55)"/></g>
+<g id="wake">
+<path fill="#173e56" opacity=".76" d="M877 630l225-9-17 9-99 6-34-1zM929 643l154-6-40 6-72 3zM968 662l81-4-57 9zM940 683l75-7-11 5z"/>
+<path stroke="#ffe4a5" stroke-width="2.5" d="M942 636l100-1m-118 14 42 1m77-1 50-3m-127 26 49-2m-104-7 37-1m85 29 39-3"/>
+</g>
+<g id="sailboat">
+<path stroke="#113745" stroke-width="4" d="M995 410L999 613"/>
+<path fill="#b54235" d="M995 412L955 419 995 425Z"/>
+<path id="jib" fill="#ee7250" d="M986 436Q982 507 975 579L887 590Z"/>
+<path fill="#ffb871" d="M986 436L917 574 887 590Z"/>
+<path id="mainsail" fill="#fff3ce" d="M1003 421Q1080 484 1105 571L1008 581Z"/>
+<path fill="#efc48d" d="M1003 421Q1038 498 1051 550L1105 571 1008 581Z"/>
+<path fill="#fff1ce" d="M1010 451L1023 577 1019 578Z"/>
+<path fill="#f8b964" d="M944 604v-13h75l9 11Z"/>
+<path fill="#113849" d="M955 593h58v6h-58ZM881 605L1117 594 1083 620 918 626Z"/>
+<path fill="#ffdda0" d="M881 604L1117 593 1106 602 892 612Z"/>
+<path fill="#fff6d1" d="M856 627l98-2 45 1 131-8-34 7-80 3-31 3-68-1z"/>
+</g>
+<g id="umbrella-pine">
+<path fill="#603e39" d="M1333 601L1325 402Q1316 347 1293 288L1152 171 1188 179 1297 252 1297 192 1266 122 1306 174 1320 236 1358 147 1390 130 1353 222 1330 276 1376 440 1400 533Z"/>
+<path fill="#f09355" d="M1243 221L1307 268 1319 302 1337 403 1327 380 1300 281Z"/>
+<path fill="#0e4248" d="M1400 221Q1348 224 1324 201Q1281 209 1284 181Q1252 213 1201 196Q1167 211 1132 189Q1113 204 1077 194Q981 192 977 149Q963 131 1024 123L1067 93Q1052 69 1119 58Q1094 24 1169 17L1229 0H1400Z"/>
+<path fill="#1e5d50" d="M1059 104Q1076 65 1130 79Q1189 61 1207 87Q1236 51 1315 71Q1360 83 1400 70V144Q1352 134 1342 149Q1310 123 1264 143Q1219 161 1190 133Q1143 160 1080 131Z"/>
+<path fill="#457854" d="M988 119Q1004 92 1065 105Q1084 73 1137 95Q1186 76 1206 112Q1159 99 1133 127Q1078 111 1053 119ZM1116 59Q1096 23 1167 24Q1193 6 1260 39Q1230 67 1197 58Q1160 83 1116 59ZM1188 109Q1233 65 1271 98Q1318 76 1368 118V134Q1298 109 1277 136Q1240 116 1210 125Z"/>
+<path fill="#819e59" d="M994 117Q1004 91 1046 101Q1073 99 1080 119Q1040 110 1005 127ZM1085 63Q1113 48 1148 58Q1171 48 1185 68L1221 61Q1230 82 1195 74L1182 70Q1139 72 1120 64ZM1217 109Q1235 79 1279 92Q1309 100 1317 122Q1280 140 1266 118Q1241 105 1217 109ZM1260 59Q1273 31 1307 47Q1357 50 1347 74Q1325 88 1301 70ZM1326 114Q1343 80 1393 94L1377 109Z"/>
+<path fill="#123b42" d="M972 145Q1020 107 1097 127Q1133 127 1137 148Q1097 172 1068 155Q1000 168 972 145ZM1080 188Q1090 163 1149 171Q1189 150 1238 165L1262 181Q1220 201 1168 192Q1113 207 1080 188Z"/>
+<path fill="#326956" d="M1000 163Q1015 176 1051 163Q1072 156 1099 167Q1044 191 1000 163ZM1151 142Q1178 126 1215 144L1246 149Q1207 165 1151 142ZM1284 151Q1341 133 1358 155L1331 168Z"/>
+</g>
+<g id="balcony" transform="translate(0 738) rotate(2.75)">
+<use href="#baluster" x="207"/><use href="#baluster" x="276"/><use href="#baluster" x="345"/><use href="#baluster" x="414"/><use href="#baluster" x="483"/><use href="#baluster" x="552"/><use href="#baluster" x="621"/><use href="#baluster" x="690"/><use href="#baluster" x="759"/><use href="#baluster" x="828"/><use href="#baluster" x="897"/><use href="#baluster" x="966"/>
+<path stroke="#103844" stroke-width="18" d="M0 0H1400"/><path stroke="#b69257" stroke-width="4" d="M0-11H1400"/>
+</g>
+<g id="bougainvillea-left">
+<use href="#flowers" transform="translate(65 717) rotate(48) scale(1.25)"/><use href="#flowers" transform="translate(179 792) rotate(12) scale(1.12)"/>
+<use href="#flowers" transform="translate(276 842) rotate(32) scale(.74)"/><use href="#flowers" transform="translate(53 838) rotate(-35) scale(.87)"/>
+<use href="#rosette" fill="#cc2547" x="65" y="642"/><use href="#rosette" fill="#ff8574" x="54" y="621"/>
+</g>
+<g id="bougainvillea-right">
+<use href="#leaf-spray" transform="translate(1257 688) scale(2.1)"/>
+<use href="#flowers" transform="translate(1341 510) rotate(-39) scale(1.15)"/><use href="#flowers" transform="translate(1215 626) rotate(-52) scale(1.03)"/>
+<use href="#flowers" transform="translate(1355 666) rotate(55) scale(1.47)"/><use href="#flowers" transform="translate(1094 736) rotate(-45) scale(1.32)"/>
+<use href="#flowers" transform="translate(1258 796) rotate(-23) scale(1.63)"/><use href="#flowers" transform="translate(1001 837) rotate(-25) scale(.96)"/>
+<use href="#flowers" transform="translate(1380 821) rotate(57) scale(1.19)"/>
+<use href="#rosette" fill="#f97363" x="1168" y="516"/><use href="#rosette" fill="#b62042" x="1137" y="559"/>
+<use href="#rosette" fill="#ff8c70" x="1283" y="418"/><use href="#rosette" fill="#dc3246" x="1247" y="456"/>
+<use href="#rosette" fill="#ec554c" x="1068" y="638"/><use href="#rosette" fill="#bf2342" transform="translate(866 821) scale(.8)"/>
+</g>
+<g id="destination">
+<use href="#wordmark" x="3" y="4" fill="#ffebc1"/><use href="#wordmark" fill="#113e4d"/>
+<text x="134" y="220" font-family="Futura,sans-serif" font-size="22" letter-spacing="5" fill="#123d47">CÔTE D’AZUR</text>
+<path d="M93 212h26M348 212h30" stroke="#123d47" stroke-width="2"/>
+</g>
+</g>
+<rect id="paper-tooth" width="1400" height="880" fill="url(#pigment)" opacity=".118"/>
+</g>
+</g>
+</svg>

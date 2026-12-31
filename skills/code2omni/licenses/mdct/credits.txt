@@ -1,0 +1,6 @@
+Code2Omni · MDCT-59 普通话参考查询
+
+refs 使用 pinyin-pro 将汉字转换为带声调的拼音，供声韵参考检索。
+
+pinyin-pro 3.27.0, zh-lx. MIT.
+License ./pinyin-pro.txt

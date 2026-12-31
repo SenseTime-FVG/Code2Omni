@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:omni="urn:code2omni:1" viewBox="0 0 1280 720">
+  <!-- 导演提纲 | 琴音是哪一刻响的？跟住落球，第一下碰撞后再靠近看键面。 -->
+  <title>一次碰撞，三个结果</title>
+  <metadata>
+    <omni:timeline dur="3.6s">
+      <omni:sound id="tone" type="bell" begin="fall.end" hz="330" dur="1.85s" gain=".68"/>
+    </omni:timeline>
+    <omni:scene3d>
+      <omni:camera position="-3 3.4 6" to="0 2.9 6.3" target="0 1.5 0" lookAt="0 1.1 0" label="01   /   下落" caption="琴键什么时候会响？"/>
+      <omni:camera begin="fall.end" position="1.25 2.0 4.4" to="1.25 3.8 5" orbit="37" target="0 .7 0" label="02   /   触键" caption="球碰到琴键的这一刻。"/>
+      <omni:table/>
+      <omni:box position="0 .17 0" size="5 .38 3.7" material="wood" bevel=".11"/>
+      <omni:box position="-1.52 .435 0" size="1.35 .15 3.3" material="brass" bevel=".06"/>
+      <omni:box position="0 .435 0" size="1.35 .15 3.1" material="brass" bevel=".06"/>
+      <omni:box position="1.52 .435 0" size="1.35 .15 2.9" material="brass" bevel=".06"/>
+      <omni:sphere id="ball" radius=".38" position="0 2.55 0" material="marble">
+        <omni:move id="fall" begin=".65s" dur=".65s" by="0 -1.66 0" ease="in"/>
+        <omni:turn begin="fall.begin" dur="1.55s" by="140" ease="linear"/>
+        <omni:move id="bounce" begin="fall.end" dur=".9s" by=".35 0 0" arc=".8" ease="linear"/>
+      </omni:sphere>
+      <omni:light begin="fall.end" dur=".19s" position="0 .6 .24" color="#6affdc" power=".48"/>
+      <omni:ring begin="fall.end" dur=".31s" position="0 .535 0" radius=".53" tube=".018" material="glow"/>
+    </omni:scene3d>
+  </metadata>
+</svg>

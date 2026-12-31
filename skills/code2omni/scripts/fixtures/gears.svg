@@ -1,0 +1,336 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:omni="urn:code2omni:1" viewBox="0 0 1280 720">
+  <title>齿轮实验 · 两圈和一圈</title>
+  <!-- 看两侧红点，慢转入位，数同样多的齿。第一次提示音验证半圈，第二次验证整圈。 -->
+  <metadata>
+    <omni:scene3d>
+      <!-- 先看见两轮相接，再带着疑问看它们咬合的地方。 -->
+      <omni:camera id="reveal" begin="0s" label="01   /   猜一猜" caption="小轮转一圈，大轮能转几圈？"
+        position="-5.4 5.3 6.5" to="-2.5 6.4 5.9" target="-1.05 0.5 0" lookAt="-0.64 0.5 0"
+        lens="0.91" endLens="0.83" roll="-5.15662" endRoll="-2.29183" blur="0.88" ease="smooth"/>
+      <!-- 两只轮子的边缘只有一个接触区域，近景先交代看哪里。 -->
+      <omni:camera id="mesh" begin="reveal.begin+2s" label="02   /   啮合" caption="小轮走过一齿，大轮也走过一齿。"
+        position="-2.23 2.04 2.67" to="-1.16 3.25 1.21" target="-1.15 0.39 0" lookAt="-1.15 0.39 0"
+        lens="1.22" endLens="1.33" roll="-3.43775" endRoll="1.71887" blur="0.86" ease="smooth"/>
+      <!-- 从接点连续拉远，露出两边各有多少齿。 -->
+      <omni:camera id="rise" begin="mesh.begin+2s" label="03   /   数齿" caption="小轮有 12 齿，大轮有 24 齿。"
+        position="-1.16 3.25 1.21" to="0.05 10.85 0.42" target="-1.15 0.39 0" lookAt="0.05 0.38 0.2"
+        lens="1.33" endLens="0.84" roll="1.71887" endRoll="0" blur="0.45" ease="smooth"/>
+      <!-- 比较角度时让相机站稳。 -->
+      <omni:camera id="runA" begin="start.begin" label="04   /   第一圈" caption="盯住两个红点，看谁先回到起点。"
+        position="0.05 10.85 0.42" to="0.05 10.85 0.42" target="0.05 0.38 0.2" lookAt="0.05 0.38 0.2"
+        lens="0.84" endLens="0.84" roll="0" endRoll="0" blur="0.18" ease="smooth"/>
+      <!-- 在第一声提示音上保留刚刚达到的结果，让第二圈验证它。 -->
+      <omni:camera id="runB" begin="lap.begin" label="05   /   再转一圈" caption="小轮已经转了一圈，大轮才转了半圈。"
+        position="0.05 10.85 0.42" to="0.05 10.85 0.42" target="0.05 0.38 0.2" lookAt="0.05 0.38 0.2"
+        lens="0.84" endLens="0.84" roll="0" endRoll="0" blur="0.18" ease="smooth"/>
+      <!-- 两枚标记同时回到起点，再缓缓退出观察位。 -->
+      <omni:camera id="result" begin="finish.begin" label="06   /   验证" caption="所以小轮转两圈，大轮正好转一圈。"
+        position="0.05 10.85 0.42" to="1.62 9.85 4.68" target="0.05 0.38 0.2" lookAt="0.06 0.32 0.52"
+        lens="0.84" endLens="0.79" roll="0" endRoll="1.60428" blur="0.48" ease="smooth"/>
+      <omni:table id="bench" size="12.46 7.76"/>
+      <!-- 两轮模数相同，分度圆半径之和等于轴距。先归零，随后两次匀速转动都由琴音触发。 -->
+      <omni:gear id="driver" position="-2.3 .41 0" teeth="12" radius="1.15" phase="driver" material="enamel" color="#0b6971" angle="-165">
+        <omni:turn id="alignA" begin="0s" by="165" dur="4.71s" ease="smooth"/>
+        <omni:turn id="gearA1" begin="start.begin" by="360" dur="2.4s" ease="linear"/>
+        <omni:turn id="gearA2" begin="lap.begin" by="360" dur="2.4s" ease="linear"/>
+      </omni:gear>
+      <omni:gear id="follower" position="1.15 .41 0" teeth="24" radius="2.3" phase="follower" material="enamel" color="#153e52" angle="82.5">
+        <omni:turn id="alignB" begin="alignA.begin" by="-82.5" dur="4.71s" ease="smooth"/>
+        <omni:turn id="gearB1" begin="start.begin" by="-180" dur="2.4s" ease="linear"/>
+        <omni:turn id="gearB2" begin="lap.begin" by="-180" dur="2.4s" ease="linear"/>
+      </omni:gear>
+      <!-- 仪器两侧的刻度和固定件共用同一工作台。 -->
+      <omni:box position="-5.13 .122 0" size=".113 .31 3.88" material="metal" color="#d4a161" bevel=".04"/>
+      <omni:cylinder position="-5.13 .09 -2.78" radius=".685" height=".21" material="metal" color="#92552d"/>
+      <omni:cylinder position="-5.13 .20 -2.78" radius=".56" height=".05" material="rubber" color="#10252c"/>
+      <omni:ring position="-5.13 .227 -2.78" radius=".48" tube=".027" material="metal" color="#f1c283"/>
+      <omni:cylinder position="-5.13 .245 -2.78" radius=".25" height=".14" material="metal" color="#c89050"/>
+      <omni:box position="-5.13 .315 -2.78" size=".32 .014 .05" angle="-26" material="rubber" color="#132930"/>
+      <omni:cylinder position="-5.13 .29 -1.82" radius=".108" height=".05" material="metal" color="#b18a53"/>
+      <omni:cylinder position="-5.13 .09 2.78" radius=".685" height=".21" material="metal" color="#92552d"/>
+      <omni:cylinder position="-5.13 .20 2.78" radius=".56" height=".05" material="rubber" color="#10252c"/>
+      <omni:ring position="-5.13 .227 2.78" radius=".48" tube=".027" material="metal" color="#f1c283"/>
+      <omni:cylinder position="-5.13 .245 2.78" radius=".25" height=".14" material="metal" color="#c89050"/>
+      <omni:box position="-5.13 .315 2.78" size=".32 .014 .05" angle="26" material="rubber" color="#132930"/>
+      <omni:cylinder position="-5.13 .29 1.82" radius=".108" height=".05" material="metal" color="#b18a53"/>
+      <omni:box position="-4.73 .06 -1.332" size=".37 .072 .036" material="enamel" color="#f0bd73" bevel=".01"/>
+      <omni:box position="-4.73 .06 -1.11" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="-4.73 .06 -0.888" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="-4.73 .06 -0.666" size=".37 .072 .036" material="enamel" color="#f0bd73" bevel=".01"/>
+      <omni:box position="-4.73 .06 -0.444" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="-4.73 .06 -0.222" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="-4.73 .06 0" size=".37 .072 .036" material="enamel" color="#f0bd73" bevel=".01"/>
+      <omni:box position="-4.73 .06 0.222" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="-4.73 .06 0.444" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="-4.73 .06 0.666" size=".37 .072 .036" material="enamel" color="#f0bd73" bevel=".01"/>
+      <omni:box position="-4.73 .06 0.888" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="-4.73 .06 1.11" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="-4.73 .06 1.332" size=".37 .072 .036" material="enamel" color="#f0bd73" bevel=".01"/>
+      <omni:box position="5.13 .122 0" size=".113 .31 3.88" material="metal" color="#d4a161" bevel=".04"/>
+      <omni:cylinder position="5.13 .09 -2.78" radius=".685" height=".21" material="metal" color="#92552d"/>
+      <omni:cylinder position="5.13 .20 -2.78" radius=".56" height=".05" material="rubber" color="#10252c"/>
+      <omni:ring position="5.13 .227 -2.78" radius=".48" tube=".027" material="metal" color="#f1c283"/>
+      <omni:cylinder position="5.13 .245 -2.78" radius=".25" height=".14" material="metal" color="#c89050"/>
+      <omni:box position="5.13 .315 -2.78" size=".32 .014 .05" angle="-26" material="rubber" color="#132930"/>
+      <omni:cylinder position="5.13 .29 -1.82" radius=".108" height=".05" material="metal" color="#b18a53"/>
+      <omni:cylinder position="5.13 .09 2.78" radius=".685" height=".21" material="metal" color="#92552d"/>
+      <omni:cylinder position="5.13 .20 2.78" radius=".56" height=".05" material="rubber" color="#10252c"/>
+      <omni:ring position="5.13 .227 2.78" radius=".48" tube=".027" material="metal" color="#f1c283"/>
+      <omni:cylinder position="5.13 .245 2.78" radius=".25" height=".14" material="metal" color="#c89050"/>
+      <omni:box position="5.13 .315 2.78" size=".32 .014 .05" angle="26" material="rubber" color="#132930"/>
+      <omni:cylinder position="5.13 .29 1.82" radius=".108" height=".05" material="metal" color="#b18a53"/>
+      <omni:box position="4.73 .06 -1.332" size=".37 .072 .036" material="enamel" color="#f0bd73" bevel=".01"/>
+      <omni:box position="4.73 .06 -1.11" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="4.73 .06 -0.888" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="4.73 .06 -0.666" size=".37 .072 .036" material="enamel" color="#f0bd73" bevel=".01"/>
+      <omni:box position="4.73 .06 -0.444" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="4.73 .06 -0.222" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="4.73 .06 0" size=".37 .072 .036" material="enamel" color="#f0bd73" bevel=".01"/>
+      <omni:box position="4.73 .06 0.222" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="4.73 .06 0.444" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="4.73 .06 0.666" size=".37 .072 .036" material="enamel" color="#f0bd73" bevel=".01"/>
+      <omni:box position="4.73 .06 0.888" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="4.73 .06 1.11" size=".22 .072 .036" material="enamel" color="#1b6567" bevel=".01"/>
+      <omni:box position="4.73 .06 1.332" size=".37 .072 .036" material="enamel" color="#f0bd73" bevel=".01"/>
+    </omni:scene3d>
+    <omni:timeline dur="13s">
+      <!-- 从两个方向回答。短促拨弦勾勒小轮，低音和电钢琴托住大轮。 -->
+      <omni:note id="root0" begin="0s" instrument="bass" midi="38" dur="0.63s" gain="0.71" pan="-0.07"/>
+      <omni:note id="left0" begin="0.013s" instrument="rhodes" midi="57" dur="0.78s" gain="0.39" pan="-0.32"/>
+      <omni:note id="right0" begin="0.038s" instrument="rhodes" midi="66" dur="0.81s" gain="0.4" pan="0.31"/>
+      <omni:note id="root1" begin="1.2s" instrument="bass" midi="45" dur="0.63s" gain="0.54" pan="-0.07"/>
+      <omni:note id="left1" begin="1.213s" instrument="rhodes" midi="61" dur="0.78s" gain="0.39" pan="-0.32"/>
+      <omni:note id="right1" begin="1.238s" instrument="rhodes" midi="64" dur="0.81s" gain="0.4" pan="0.31"/>
+      <omni:note id="root2" begin="2s" instrument="bass" midi="43" dur="0.63s" gain="0.68" pan="-0.07"/>
+      <omni:note id="left2" begin="2.013s" instrument="rhodes" midi="59" dur="0.78s" gain="0.39" pan="-0.32"/>
+      <omni:note id="right2" begin="2.038s" instrument="rhodes" midi="66" dur="0.81s" gain="0.4" pan="0.31"/>
+      <omni:note id="root3" begin="3.2s" instrument="bass" midi="38" dur="0.63s" gain="0.52" pan="-0.07"/>
+      <omni:note id="left3" begin="3.213s" instrument="rhodes" midi="57" dur="0.78s" gain="0.39" pan="-0.32"/>
+      <omni:note id="right3" begin="3.238s" instrument="rhodes" midi="64" dur="0.81s" gain="0.4" pan="0.31"/>
+      <omni:note id="root4" begin="4s" instrument="bass" midi="40" dur="0.63s" gain="0.63" pan="-0.07"/>
+      <omni:note id="left4" begin="4.013s" instrument="rhodes" midi="59" dur="0.78s" gain="0.39" pan="-0.32"/>
+      <omni:note id="right4" begin="4.038s" instrument="rhodes" midi="67" dur="0.81s" gain="0.4" pan="0.31"/>
+      <omni:note id="root5" begin="5.2s" instrument="bass" midi="45" dur="0.63s" gain="0.64" pan="-0.07"/>
+      <omni:note id="left5" begin="5.213s" instrument="rhodes" midi="55" dur="0.78s" gain="0.39" pan="-0.32"/>
+      <omni:note id="right5" begin="5.238s" instrument="rhodes" midi="61" dur="0.81s" gain="0.4" pan="0.31"/>
+      <omni:note id="theme0" begin="0.018s" instrument="piano" midi="78" dur="0.49s" gain="0.76" pan="-0.17"/>
+      <omni:note id="theme1" begin="0.4s" instrument="piano" midi="81" dur="0.25s" gain="0.8" pan="-0.152"/>
+      <omni:note id="theme2" begin="0.6s" instrument="piano" midi="83" dur="0.32s" gain="0.8" pan="-0.134"/>
+      <omni:note id="theme3" begin="1s" instrument="piano" midi="81" dur="0.47s" gain="0.75" pan="-0.116"/>
+      <omni:note id="theme4" begin="1.6s" instrument="piano" midi="76" dur="0.24s" gain="0.72" pan="-0.098"/>
+      <omni:note id="theme5" begin="1.8s" instrument="piano" midi="74" dur="0.26s" gain="0.47" pan="-0.08"/>
+      <omni:note id="theme6" begin="2.01s" instrument="piano" midi="71" dur="0.44s" gain="0.7" pan="-0.062"/>
+      <omni:note id="theme7" begin="2.4s" instrument="piano" midi="74" dur="0.26s" gain="0.76" pan="-0.044"/>
+      <omni:note id="theme8" begin="2.6s" instrument="piano" midi="78" dur="0.34s" gain="0.83" pan="-0.026"/>
+      <omni:note id="theme9" begin="3s" instrument="piano" midi="76" dur="0.35s" gain="0.76" pan="-0.008"/>
+      <omni:note id="theme10" begin="3.4s" instrument="piano" midi="74" dur="0.44s" gain="0.78" pan="0.01"/>
+      <omni:note id="theme11" begin="3.81s" instrument="piano" midi="71" dur="0.24s" gain="0.57" pan="0.028"/>
+      <omni:note id="theme12" begin="4s" instrument="piano" midi="69" dur="0.48s" gain="0.84" pan="0.046"/>
+      <omni:note id="theme13" begin="4.4s" instrument="piano" midi="71" dur="0.35s" gain="0.83" pan="0.064"/>
+      <omni:note id="theme14" begin="4.6s" instrument="piano" midi="74" dur="0.22s" gain="0.84" pan="0.082"/>
+      <omni:note id="theme15" begin="4.8s" instrument="piano" midi="76" dur="0.37s" gain="0.88" pan="0.1"/>
+      <omni:note id="theme16" begin="5.2s" instrument="piano" midi="73" dur="0.26s" gain="0.9" pan="0.118"/>
+      <omni:note id="theme17" begin="5.4s" instrument="piano" midi="76" dur="0.24s" gain="0.82" pan="0.136"/>
+      <omni:note id="theme18" begin="5.6s" instrument="piano" midi="81" dur="0.26s" gain="0.87" pan="0.154"/>
+      <omni:note id="tooth0" begin="0.2s" instrument="pluck" midi="62" dur="0.14s" gain="0.69" pan="0.39"/>
+      <omni:note id="tooth1" begin="0.8s" instrument="pluck" midi="66" dur="0.14s" gain="0.69" pan="-0.39"/>
+      <omni:note id="tooth2" begin="1.4s" instrument="pluck" midi="69" dur="0.14s" gain="0.69" pan="0.39"/>
+      <omni:note id="tooth3" begin="2.2s" instrument="pluck" midi="62" dur="0.14s" gain="0.69" pan="-0.39"/>
+      <omni:note id="tooth4" begin="2.8s" instrument="pluck" midi="67" dur="0.14s" gain="0.69" pan="0.39"/>
+      <omni:note id="tooth5" begin="3.6s" instrument="pluck" midi="66" dur="0.14s" gain="0.69" pan="-0.39"/>
+      <omni:note id="tooth6" begin="4.2s" instrument="pluck" midi="64" dur="0.14s" gain="0.69" pan="0.39"/>
+      <omni:note id="tooth7" begin="5s" instrument="pluck" midi="67" dur="0.14s" gain="0.69" pan="-0.39"/>
+      <omni:note id="tooth8" begin="5.8s" instrument="pluck" midi="69" dur="0.14s" gain="0.69" pan="0.39"/>
+      <omni:note id="pin0" begin="2s" instrument="drums" midi="42" dur="0.09s" gain="0.62" pan="-0.48"/>
+      <omni:note id="pin1" begin="2.2s" instrument="drums" midi="42" dur="0.09s" gain="0.33" pan="-0.38"/>
+      <omni:note id="pin2" begin="2.4s" instrument="drums" midi="42" dur="0.09s" gain="0.62" pan="-0.28"/>
+      <omni:note id="pin3" begin="2.6s" instrument="drums" midi="42" dur="0.09s" gain="0.33" pan="-0.18"/>
+      <omni:note id="pin4" begin="2.8s" instrument="drums" midi="42" dur="0.09s" gain="0.62" pan="-0.08"/>
+      <omni:note id="pin5" begin="3s" instrument="drums" midi="42" dur="0.09s" gain="0.33" pan="0.02"/>
+      <omni:note id="pin6" begin="3.2s" instrument="drums" midi="42" dur="0.09s" gain="0.62" pan="0.12"/>
+      <omni:note id="pin7" begin="3.4s" instrument="drums" midi="42" dur="0.09s" gain="0.33" pan="0.22"/>
+      <omni:note id="pin8" begin="3.6s" instrument="drums" midi="42" dur="0.09s" gain="0.62" pan="0.32"/>
+      <omni:note id="pin9" begin="3.8s" instrument="drums" midi="42" dur="0.09s" gain="0.33" pan="0.42"/>
+      <!-- 只改 start 的起点即可移动整段啮合实验。每0.2秒一枚齿，每2.4秒一圈。 -->
+      <omni:note id="start" begin="6s" instrument="pluck" midi="74" dur="0.42s" gain="1.19" pan="0"/>
+      <omni:sound id="lap" begin="start.begin+2.4s" type="bell" hz="659.255" dur="0.82s" gain="0.91" pan="-0.16"/>
+      <omni:sound id="finish" begin="lap.begin+2.4s" type="bell" hz="587.33" dur="1.6s" gain="1.06" pan="0.01"/>
+      <omni:note id="tick0" begin="start.begin" instrument="drums" midi="44" dur="0.101s" gain="0.85" pan="0.4"/>
+      <omni:note id="pulse0" begin="start.begin" instrument="drums" midi="36" dur="0.18s" gain="0.28" pan="0"/>
+      <omni:note id="tick1" begin="start.begin+0.2s" instrument="drums" midi="42" dur="0.101s" gain="0.52" pan="-0.4"/>
+      <omni:note id="tick2" begin="start.begin+0.4s" instrument="drums" midi="42" dur="0.101s" gain="0.59" pan="0.4"/>
+      <omni:note id="tick3" begin="start.begin+0.6s" instrument="drums" midi="44" dur="0.101s" gain="0.85" pan="-0.4"/>
+      <omni:note id="pulse3" begin="start.begin+0.6s" instrument="drums" midi="36" dur="0.18s" gain="0.28" pan="0"/>
+      <omni:note id="tick4" begin="start.begin+0.8s" instrument="drums" midi="42" dur="0.101s" gain="0.52" pan="0.4"/>
+      <omni:note id="tick5" begin="start.begin+1s" instrument="drums" midi="42" dur="0.101s" gain="0.59" pan="-0.4"/>
+      <omni:note id="tick6" begin="start.begin+1.2s" instrument="drums" midi="44" dur="0.101s" gain="0.85" pan="0.4"/>
+      <omni:note id="pulse6" begin="start.begin+1.2s" instrument="drums" midi="36" dur="0.18s" gain="0.28" pan="0"/>
+      <omni:note id="tick7" begin="start.begin+1.4s" instrument="drums" midi="42" dur="0.101s" gain="0.52" pan="-0.4"/>
+      <omni:note id="tick8" begin="start.begin+1.6s" instrument="drums" midi="42" dur="0.101s" gain="0.59" pan="0.4"/>
+      <omni:note id="tick9" begin="start.begin+1.8s" instrument="drums" midi="44" dur="0.101s" gain="0.85" pan="-0.4"/>
+      <omni:note id="pulse9" begin="start.begin+1.8s" instrument="drums" midi="36" dur="0.18s" gain="0.28" pan="0"/>
+      <omni:note id="tick10" begin="start.begin+2s" instrument="drums" midi="42" dur="0.101s" gain="0.52" pan="0.4"/>
+      <omni:note id="tick11" begin="start.begin+2.2s" instrument="drums" midi="42" dur="0.101s" gain="0.59" pan="-0.4"/>
+      <omni:note id="b0" begin="start.begin" instrument="bass" midi="38" dur="0.39s" gain="0.7" pan="0"/>
+      <omni:note id="l0" begin="start.begin+0.2s" instrument="rhodes" midi="57" dur="0.42s" gain="0.6" pan="-0.27"/>
+      <omni:note id="r0" begin="start.begin+0.2s" instrument="rhodes" midi="66" dur="0.46s" gain="0.63" pan="0.25"/>
+      <omni:note id="b1" begin="start.begin+0.6s" instrument="bass" midi="45" dur="0.39s" gain="0.7" pan="0"/>
+      <omni:note id="l1" begin="start.begin+0.8s" instrument="rhodes" midi="61" dur="0.42s" gain="0.6" pan="-0.27"/>
+      <omni:note id="r1" begin="start.begin+0.8s" instrument="rhodes" midi="64" dur="0.46s" gain="0.63" pan="0.25"/>
+      <omni:note id="b2" begin="start.begin+1.2s" instrument="bass" midi="47" dur="0.39s" gain="0.7" pan="0"/>
+      <omni:note id="l2" begin="start.begin+1.4s" instrument="rhodes" midi="59" dur="0.42s" gain="0.6" pan="-0.27"/>
+      <omni:note id="r2" begin="start.begin+1.4s" instrument="rhodes" midi="66" dur="0.46s" gain="0.63" pan="0.25"/>
+      <omni:note id="b3" begin="start.begin+1.8s" instrument="bass" midi="42" dur="0.39s" gain="0.7" pan="0"/>
+      <omni:note id="l3" begin="start.begin+2s" instrument="rhodes" midi="57" dur="0.42s" gain="0.6" pan="-0.27"/>
+      <omni:note id="r3" begin="start.begin+2s" instrument="rhodes" midi="61" dur="0.46s" gain="0.63" pan="0.25"/>
+      <omni:note id="tine0" begin="start.begin" instrument="piano" midi="78" dur="0.31s" gain="0.88" pan="-0.12"/>
+      <omni:note id="tap0" begin="start.begin" instrument="pluck" midi="66" dur="0.141s" gain="0.49" pan="-0.14"/>
+      <omni:note id="tine2" begin="start.begin+0.4s" instrument="piano" midi="81" dur="0.31s" gain="0.81" pan="-0.12"/>
+      <omni:note id="tap2" begin="start.begin+0.4s" instrument="pluck" midi="69" dur="0.141s" gain="0.49" pan="-0.14"/>
+      <omni:note id="tine3" begin="start.begin+0.6s" instrument="piano" midi="83" dur="0.31s" gain="0.88" pan="-0.12"/>
+      <omni:note id="tap3" begin="start.begin+0.6s" instrument="pluck" midi="71" dur="0.141s" gain="0.49" pan="-0.14"/>
+      <omni:note id="tine5" begin="start.begin+1s" instrument="piano" midi="81" dur="0.31s" gain="0.81" pan="-0.12"/>
+      <omni:note id="tap5" begin="start.begin+1s" instrument="pluck" midi="69" dur="0.141s" gain="0.49" pan="-0.14"/>
+      <omni:note id="tine6" begin="start.begin+1.2s" instrument="piano" midi="78" dur="0.31s" gain="0.88" pan="-0.12"/>
+      <omni:note id="tap6" begin="start.begin+1.2s" instrument="pluck" midi="66" dur="0.141s" gain="0.49" pan="-0.14"/>
+      <omni:note id="tine7" begin="start.begin+1.4s" instrument="piano" midi="74" dur="0.31s" gain="0.81" pan="-0.12"/>
+      <omni:note id="tap7" begin="start.begin+1.4s" instrument="pluck" midi="62" dur="0.141s" gain="0.49" pan="-0.14"/>
+      <omni:note id="tine9" begin="start.begin+1.8s" instrument="piano" midi="76" dur="0.31s" gain="0.88" pan="-0.12"/>
+      <omni:note id="tap9" begin="start.begin+1.8s" instrument="pluck" midi="64" dur="0.141s" gain="0.49" pan="-0.14"/>
+      <omni:note id="tine11" begin="start.begin+2.2s" instrument="piano" midi="74" dur="0.31s" gain="0.81" pan="-0.12"/>
+      <omni:note id="tap11" begin="start.begin+2.2s" instrument="pluck" midi="62" dur="0.141s" gain="0.49" pan="-0.14"/>
+      <omni:note id="tick12" begin="lap.begin" instrument="drums" midi="44" dur="0.101s" gain="0.85" pan="0.4"/>
+      <omni:note id="pulse12" begin="lap.begin" instrument="drums" midi="36" dur="0.18s" gain="0.28" pan="0"/>
+      <omni:note id="tick13" begin="lap.begin+0.2s" instrument="drums" midi="42" dur="0.101s" gain="0.52" pan="-0.4"/>
+      <omni:note id="tick14" begin="lap.begin+0.4s" instrument="drums" midi="42" dur="0.101s" gain="0.59" pan="0.4"/>
+      <omni:note id="tick15" begin="lap.begin+0.6s" instrument="drums" midi="44" dur="0.101s" gain="0.85" pan="-0.4"/>
+      <omni:note id="pulse15" begin="lap.begin+0.6s" instrument="drums" midi="36" dur="0.18s" gain="0.28" pan="0"/>
+      <omni:note id="tick16" begin="lap.begin+0.8s" instrument="drums" midi="42" dur="0.101s" gain="0.52" pan="0.4"/>
+      <omni:note id="tick17" begin="lap.begin+1s" instrument="drums" midi="42" dur="0.101s" gain="0.59" pan="-0.4"/>
+      <omni:note id="tick18" begin="lap.begin+1.2s" instrument="drums" midi="44" dur="0.101s" gain="0.85" pan="0.4"/>
+      <omni:note id="pulse18" begin="lap.begin+1.2s" instrument="drums" midi="36" dur="0.18s" gain="0.28" pan="0"/>
+      <omni:note id="tick19" begin="lap.begin+1.4s" instrument="drums" midi="42" dur="0.101s" gain="0.52" pan="-0.4"/>
+      <omni:note id="tick20" begin="lap.begin+1.6s" instrument="drums" midi="42" dur="0.101s" gain="0.59" pan="0.4"/>
+      <omni:note id="tick21" begin="lap.begin+1.8s" instrument="drums" midi="44" dur="0.101s" gain="0.85" pan="-0.4"/>
+      <omni:note id="pulse21" begin="lap.begin+1.8s" instrument="drums" midi="36" dur="0.18s" gain="0.28" pan="0"/>
+      <omni:note id="tick22" begin="lap.begin+2s" instrument="drums" midi="42" dur="0.101s" gain="0.52" pan="0.4"/>
+      <omni:note id="tick23" begin="lap.begin+2.2s" instrument="drums" midi="42" dur="0.101s" gain="0.59" pan="-0.4"/>
+      <omni:note id="b4" begin="lap.begin" instrument="bass" midi="43" dur="0.39s" gain="0.7" pan="0"/>
+      <omni:note id="l4" begin="lap.begin+0.2s" instrument="rhodes" midi="59" dur="0.42s" gain="0.6" pan="-0.27"/>
+      <omni:note id="r4" begin="lap.begin+0.2s" instrument="rhodes" midi="66" dur="0.46s" gain="0.63" pan="0.25"/>
+      <omni:note id="b5" begin="lap.begin+0.6s" instrument="bass" midi="40" dur="0.39s" gain="0.7" pan="0"/>
+      <omni:note id="l5" begin="lap.begin+0.8s" instrument="rhodes" midi="62" dur="0.42s" gain="0.6" pan="-0.27"/>
+      <omni:note id="r5" begin="lap.begin+0.8s" instrument="rhodes" midi="67" dur="0.46s" gain="0.63" pan="0.25"/>
+      <omni:note id="b6" begin="lap.begin+1.2s" instrument="bass" midi="45" dur="0.39s" gain="0.7" pan="0"/>
+      <omni:note id="l6" begin="lap.begin+1.4s" instrument="rhodes" midi="62" dur="0.42s" gain="0.6" pan="-0.27"/>
+      <omni:note id="r6" begin="lap.begin+1.4s" instrument="rhodes" midi="67" dur="0.46s" gain="0.63" pan="0.25"/>
+      <omni:note id="b7" begin="lap.begin+1.8s" instrument="bass" midi="45" dur="0.39s" gain="0.7" pan="0"/>
+      <omni:note id="l7" begin="lap.begin+2s" instrument="rhodes" midi="61" dur="0.42s" gain="0.6" pan="-0.27"/>
+      <omni:note id="r7" begin="lap.begin+2s" instrument="rhodes" midi="67" dur="0.46s" gain="0.63" pan="0.25"/>
+      <omni:note id="tine14" begin="lap.begin+0.4s" instrument="piano" midi="78" dur="0.31s" gain="0.81" pan="0.14"/>
+      <omni:note id="tap14" begin="lap.begin+0.4s" instrument="pluck" midi="66" dur="0.141s" gain="0.49" pan="0.24"/>
+      <omni:note id="tine15" begin="lap.begin+0.6s" instrument="piano" midi="79" dur="0.31s" gain="0.88" pan="0.14"/>
+      <omni:note id="tap15" begin="lap.begin+0.6s" instrument="pluck" midi="67" dur="0.141s" gain="0.49" pan="0.24"/>
+      <omni:note id="tine17" begin="lap.begin+1s" instrument="piano" midi="83" dur="0.31s" gain="0.81" pan="0.14"/>
+      <omni:note id="tap17" begin="lap.begin+1s" instrument="pluck" midi="71" dur="0.141s" gain="0.49" pan="0.24"/>
+      <omni:note id="tine18" begin="lap.begin+1.2s" instrument="piano" midi="81" dur="0.31s" gain="0.88" pan="0.14"/>
+      <omni:note id="tap18" begin="lap.begin+1.2s" instrument="pluck" midi="69" dur="0.141s" gain="0.49" pan="0.24"/>
+      <omni:note id="tine20" begin="lap.begin+1.6s" instrument="piano" midi="76" dur="0.31s" gain="0.81" pan="0.14"/>
+      <omni:note id="tap20" begin="lap.begin+1.6s" instrument="pluck" midi="64" dur="0.141s" gain="0.49" pan="0.24"/>
+      <omni:note id="tine21" begin="lap.begin+1.8s" instrument="piano" midi="73" dur="0.31s" gain="0.88" pan="0.14"/>
+      <omni:note id="tap21" begin="lap.begin+1.8s" instrument="pluck" midi="61" dur="0.141s" gain="0.49" pan="0.24"/>
+      <omni:note id="tine22" begin="lap.begin+2s" instrument="piano" midi="76" dur="0.31s" gain="0.81" pan="0.14"/>
+      <omni:note id="tap22" begin="lap.begin+2s" instrument="pluck" midi="64" dur="0.141s" gain="0.49" pan="0.24"/>
+      <omni:note id="tine23" begin="lap.begin+2.2s" instrument="piano" midi="81" dur="0.31s" gain="0.81" pan="0.14"/>
+      <omni:note id="tap23" begin="lap.begin+2.2s" instrument="pluck" midi="69" dur="0.141s" gain="0.49" pan="0.24"/>
+      <!-- 两轮同时归位，低八度和 D 大调和弦落在同一个 finish。 -->
+      <omni:note id="chord0" begin="finish.begin" instrument="bass" midi="38" dur="1.14s" gain="0.71" pan="0"/>
+      <omni:note id="chord1" begin="finish.begin" instrument="rhodes" midi="57" dur="1.41s" gain="0.59" pan="-0.31"/>
+      <omni:note id="chord2" begin="finish.begin" instrument="piano" midi="62" dur="1.58s" gain="1.04" pan="0.03"/>
+      <omni:note id="chord3" begin="finish.begin" instrument="rhodes" midi="66" dur="1.36s" gain="0.58" pan="0.24"/>
+      <omni:note id="chord4" begin="finish.begin" instrument="piano" midi="81" dur="1.06s" gain="0.46" pan="0.33"/>
+      <omni:note id="chord5" begin="finish.begin" instrument="drums" midi="46" dur="0.54s" gain="0.43" pan="-0.33"/>
+    </omni:timeline>
+  </metadata>
+  <!-- 透明标注层。视角稳定后再读数。 -->
+  <g id="meshDetail" opacity="0">
+    <animate id="focusMesh" attributeName="opacity" values="0;1;1;0" keyTimes="0;.14;.84;1" begin="indefinite" omni:begin="mesh.begin" dur="2s" fill="freeze"/>
+    <g stroke="#0c282c" stroke-width="6" fill="none" opacity=".58">
+      <circle cx="640" cy="318" r="109"/>
+      <path d="M731 258L879 159H914"/>
+    </g>
+    <g stroke="#68ffdf" stroke-width="2.5" fill="none">
+      <circle cx="640" cy="318" r="109"/>
+      <path d="M731 258L879 159H914"/>
+    </g>
+    <rect x="910" y="137" width="113" height="42" rx="5" fill="#03151b" opacity=".94"/>
+    <text x="966" y="166" font-size="23" font-weight="bold" fill="#68ffdf" text-anchor="middle">啮合处</text>
+  </g>
+  <g id="meters" text-anchor="middle" font-weight="bold" opacity="0">
+    <animate id="metersIn" attributeName="opacity" begin="indefinite" omni:begin="start.begin-0.94s" dur=".32s" from="0" to="1" fill="freeze"/>
+    <g transform="translate(151 260)" fill="#62ffdd">
+      <rect x="-87" y="0" width="174" height="139" fill="#03151b" opacity=".91" rx="10"/>
+      <text x="0" y="44" font-size="23" fill="#fff2d8" letter-spacing="2">小轮</text>
+      <path d="M-60 62H60" stroke="#62ffdd" stroke-width="1.3" opacity=".53"/>
+      <text x="0" y="115" font-size="40">12 齿
+        <animate id="offA" attributeName="opacity" begin="indefinite" omni:begin="lap.begin" dur=".01s" from="0" to="0" fill="freeze"/>
+      </text>
+      <text x="0" y="115" font-size="40" opacity="0">1 圈
+        <animate id="halfA" attributeName="opacity" begin="indefinite" omni:begin="lap.begin" dur="2.4s" from="1" to="1" fill="remove"/>
+      </text>
+      <text x="0" y="115" font-size="40" opacity="0">2 圈
+        <animate id="winA" attributeName="opacity" begin="indefinite" omni:begin="finish.begin" dur=".01s" from="1" to="1" fill="freeze"/>
+      </text>
+      <rect x="-80" y="153" width="160" height="7" fill="#2d5556" rx="2"/>
+      <rect x="-80" y="153" width="0" height="7" rx="2">
+        <animate id="meterA1" attributeName="width" begin="indefinite" omni:begin="start.begin" dur="2.4s" from="0" to="80" fill="freeze"/>
+        <animate id="meterA2" attributeName="width" begin="indefinite" omni:begin="lap.begin" dur="2.4s" from="80" to="160" fill="freeze"/>
+      </rect>
+      <path d="M0 151v11" stroke="#03151b" stroke-width="3"/>
+    </g>
+    <g transform="translate(1129 260)" fill="#ffc45b">
+      <rect x="-87" y="0" width="174" height="139" fill="#03151b" opacity=".91" rx="10"/>
+      <text x="0" y="44" font-size="23" fill="#fff2d8" letter-spacing="2">大轮</text>
+      <path d="M-60 62H60" stroke="#ffc45b" stroke-width="1.3" opacity=".53"/>
+      <text x="0" y="115" font-size="40">24 齿
+        <animate id="offB" attributeName="opacity" begin="indefinite" omni:begin="lap.begin" dur=".01s" from="0" to="0" fill="freeze"/>
+      </text>
+      <text x="0" y="115" font-size="40" opacity="0">半圈
+        <animate id="halfB" attributeName="opacity" begin="indefinite" omni:begin="lap.begin" dur="2.4s" from="1" to="1" fill="remove"/>
+      </text>
+      <text x="0" y="115" font-size="40" opacity="0">1 圈
+        <animate id="winB" attributeName="opacity" begin="indefinite" omni:begin="finish.begin" dur=".01s" from="1" to="1" fill="freeze"/>
+      </text>
+      <rect x="-80" y="153" width="160" height="7" fill="#2d5556" rx="2"/>
+      <rect x="-80" y="153" width="0" height="7" rx="2">
+        <animate id="meterB1" attributeName="width" begin="indefinite" omni:begin="start.begin" dur="2.4s" from="0" to="80" fill="freeze"/>
+        <animate id="meterB2" attributeName="width" begin="indefinite" omni:begin="lap.begin" dur="2.4s" from="80" to="160" fill="freeze"/>
+      </rect>
+      <path d="M0 151v11" stroke="#03151b" stroke-width="3"/>
+    </g>
+  </g>
+  <circle id="cueDriver-start" cx="392" cy="260" r="16" fill="none" stroke="#62ffdd" stroke-width="3" opacity="0">
+    <animate attributeName="r" begin="indefinite" omni:begin="start.begin" dur=".25s" from="16" to="39"/>
+    <animate attributeName="opacity" begin="indefinite" omni:begin="start.begin" dur=".25s" from="1" to="0"/>
+  </circle>
+  <circle id="cueDriver-lap" cx="392" cy="260" r="16" fill="none" stroke="#62ffdd" stroke-width="3" opacity="0">
+    <animate attributeName="r" begin="indefinite" omni:begin="lap.begin" dur=".25s" from="16" to="39"/>
+    <animate attributeName="opacity" begin="indefinite" omni:begin="lap.begin" dur=".25s" from="1" to="0"/>
+  </circle>
+  <circle id="cueDriver-finish" cx="392" cy="260" r="16" fill="none" stroke="#62ffdd" stroke-width="3" opacity="0">
+    <animate attributeName="r" begin="indefinite" omni:begin="finish.begin" dur=".25s" from="16" to="39"/>
+    <animate attributeName="opacity" begin="indefinite" omni:begin="finish.begin" dur=".25s" from="1" to="0"/>
+  </circle>
+  <circle id="cueFollower-start" cx="757" cy="154" r="16" fill="none" stroke="#ffc45b" stroke-width="3" opacity="0">
+    <animate attributeName="r" begin="indefinite" omni:begin="start.begin" dur=".25s" from="16" to="39"/>
+    <animate attributeName="opacity" begin="indefinite" omni:begin="start.begin" dur=".25s" from="1" to="0"/>
+  </circle>
+  <circle id="cueFollower-finish" cx="757" cy="154" r="16" fill="none" stroke="#ffc45b" stroke-width="3" opacity="0">
+    <animate attributeName="r" begin="indefinite" omni:begin="finish.begin" dur=".25s" from="16" to="39"/>
+    <animate attributeName="opacity" begin="indefinite" omni:begin="finish.begin" dur=".25s" from="1" to="0"/>
+  </circle>
+  <circle id="cueHalf-lap" cx="757" cy="523" r="16" fill="none" stroke="#ffc45b" stroke-width="3" opacity="0">
+    <animate attributeName="r" begin="indefinite" omni:begin="lap.begin" dur=".25s" from="16" to="39"/>
+    <animate attributeName="opacity" begin="indefinite" omni:begin="lap.begin" dur=".25s" from="1" to="0"/>
+  </circle>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:omni="urn:code2omni:1" viewBox="0 0 1280 720" width="1280" height="720">
+  <title>听见音高</title>
+  <desc>说到低、中、高三个字时，相应圆点亮起，乐器奏出三个不同音高。参考普通话声韵帧，重写起音、停顿、增益和 Q9 系数。
+Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.
+https://github.com/hugolpz/audio-cmn/  ·  https://creativecommons.org/licenses/by-sa/4.0/
+原录音 zh_syllabs，© 2013 Wang Chen, Lopez Hugo, Vion Nicolas。原 MP3 内标 CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/
+本次改编采用 CC BY-SA 4.0。保留同一说话人的录音，做单声道 16 kHz 重采样、边缘修剪与淡化、必要的峰值衰减、声韵分界估计、基频分析及 MDCT Q9 量化。</desc>
+  <metadata>
+    <omni:timeline dur="4s">
+      <omni:mdct id="guide" caption="低，中，高。" begin="0.418s" source="real59" gain="0.76">
+        # 低 dī
+        -19 2:2a11ba0b1ab02behihfdcb1232001ba1aabb0ba20a11a10a10aaa1aa1a 63:1a00a10010a1aa1 124:a1001a1aa2aa1a11b10b11b2aa1b01a20a1aa0a11a01a 177:a0aa1aa1b1ab21b2ab0ba2 249:1a01001010aa211 333:a1a01a1a01b0110020a001 377:ba0aaaa11a021a11a1 414:1a0aa1aa0a11a00a0a021a11aa01
+        -8 2:aa 12:1a112ge6ba001a01 32:1a1a22 55:11 159:1a 173:1a1
+        -3 14:a02b9322a01 36:aa1 56:1 170:1 261:b
+        -3 2:1 13:10bb3hga11aa 37:b 55:11 262:2
+        -6 2:a 7:100110aa10d491a1 36:11a 55:1a 169:2 262:b
+        -5 2:a 12:1a00a24i1a1 37:2a 57:1 265:b
+        -4 1:101 13:11aa1c8001 27:1 37:1a 57:a 263:1
+        -9 2:a 12:11b0114i11101000a 37:2a 57:1
+        -14 2:a 11:1a101ach9bb20a000a 36:a1 56:1
+        -25 1:a000a 12:1aa01b8f1a1 37:a
+        # 停顿
+        _
+        _
+        _
+        # 中 zhōng
+        -33 0:3bf03ac1322a110ba233cc132cc243cc032bc033bba31ba131cc0421b222ab222bb21ab131ac231bc212bb222cb332c2231db13bba23abb330bc220bb22230adc445dfe34cdd343cc445dc322dc22bc03522a0420c232aa3abab3bcbc3b5ed33cc356c4dd1d5557cg287e387bfif658f58762342ddd241a45546553674eb4ec3cddde2bd230552bbbba2aa2b122321bdddcb240b21bcdc1bab022321332211aa20bb133b2244cea433b04accdcabcddedabddcca322321acbba1456543bb1cb2bed353cca45334433333322bba12accc1311bb2331ba242cbded1bc33bdbb343bca2221cdcbacdcb11ba21bbbccbbabbcb33accb11bbbbbaba11
+        -23 1:1a1121aba1aaa22bcb232cc033bba121a111a1b0100a001a001010aaa 63:1101 70:1 82:a1 87:10a11001aa111aa100a0a110a101a11bbabbbaabbc245bd23cc232aa1ababaaa2babb200b24222b02ab32a241ccba2332dc43cb0dda44ccbc40e36a1df1543g2781ie7cb1c6cgf4edeaab62ca4bf25c35de53533ac042e21b1bbb312cb12aaaa001b2a1aa2c13caa023dc4ac2a4222a11a01a1 320:a001012232db42c140232cb1b0313b2dc4ac22c322cb3a11ba22daac3bbc2aca43c12cbabca4bbbc3210ab31ab201bb22ba220b12ba3ac2bca20aab0c03bb2bc1132bb3ba1bcb3111320b121a123212bc12aa2b12aa1231a011ba10a11
+        -15 5:aa00a0a01a1bd597b22ba1ba10b1ac023dfgd01110010aa1100aaa0aba01 75:11aaa 94:aa1232210a00a 111:a011221121aa2a1a2a1b1001a0a00a01 147:a111aaa11112220baa01110ba1111a11a101a1a1aa1101a1aa 206:a01b102b2ab21b2b2a02b1a01a2b2b10a1a10a1a100a1a10a1a1a1a
+        -6 2:1a 12:a000a137f11 28:a 38:b531 57:11daa 79:1
+        -4 13:1a01239d20a 38:a43a 56:a103b
+        -4 14:aa12d842ba10a 37:abd2a 58:aa
+        -4 3:1 13:a00abeh3a01 37:aa10a 56:aa 77:1
+        -6 5:a01 16:1a780a0a000a0100a 37:aa 56:11 76:1
+        -13 0:b20b21c23cb4ad44f4958fc5cd42c13cb31c23ca3ab22ba2ab21b02aa21b12aa20b12ba2ab20aa2a000b 90:b
+        -14 3:1000a11a0100b249i02aa1 55:a 75:1
+        -16 0:101a0a00a010001ab4i7b11a 56:1
+        -28 0:bc301a1aaaa21ab31f9i6cb21a 30:a 37:a 51:1 58:a
+        # 停顿
+        _
+        _
+        _
+        # 高 gāo
+        -27 0:c2ac1ac11c22aabdgihb6655223353d40d2d46bed3de4bd212bc42c4de4dd4ccb23e34e3220g12d5ce5be2332da4d15cb3b03cc2ac1aa1b2ab2aba1bb1b02ba2ba1a01a0aaab11a1a1101aa0a110101110a00b12a12aa0a11 205:10a10a20b2ab1 238:a10a10a1aa2a01b11a1ba2ba11 267:aaa00a1aa0aaaaaaaa00aab010b13c14dc5dd42b011aa111
+        -16 2:aa0a01aba22cd15653101a021bb233ceeeedc21cc244cghe699bhe3befd66dgfb335662a1352dddb343222320220bb02 103:bb000b
+        -8 14:1aa35a11 28:10010a2c3421a01001a02c3c4f95eb1110b2ba2a2a0a3bbaa1a 92:2
+        -4 17:1eca 36:bc30a010a0001aaa10b5hdb01011000a1001a021a
+        -7 3:1 17:a451 34:aa1f0a000a 50:aa11bdi6aaa01a001a 72:11a31
+        -6 2:a 14:a001be 36:2dca 47:a0100012d943 74:aa2
+        -12 12:aa0a0ac7aa 31:110a02bf100a001 50:11bba5di02aaa10a100a000a0c1 94:2
+        -10 17:a3ea 35:1a2e00a 49:1001aa2d7a0a0a 74:1ba1
+        -18 2:a101 14:10a2b9b11 33:a01bcg30a00aa1111aaa01cbi41b01aa10001aa001b3a
+        -23 0:ab10100aa0a000aa1aei4aa0100010011a001d53201a0a0100ab1aba5e3b1101100a0a01a00a11a
+        -32 0:1ccd1ba2a0a1a111bb8gec2a0a11000100a02ced5b20a110a11a1a13c0e4a1b1a0a101a010a112c2
+        -44 0:1b15ea23b1a021aba4h9g40bb1100010a001ad6g6e22a1b2b12b2b13cb4d3b02a10a1a2b1a00b2b1
+      </omni:mdct>
+      <omni:note id="low" begin="guide.word(1)" instrument="piano" midi="48" gain="0.84" dur="1.25s"/>
+      <omni:note id="mid" begin="guide.word(2)" instrument="piano" midi="60" gain="0.84" dur="1.25s"/>
+      <omni:note id="high" begin="guide.word(3)" instrument="piano" midi="72" gain="0.84" dur="1.25s"/>
+    </omni:timeline>
+  </metadata>
+  <rect width="1280" height="720" fill="#102f32"/>
+  <g fill="#b4cfc6" font-family="sans-serif">
+    <text x="84" y="91" font-size="29" letter-spacing="5">音高练习</text>
+    <text x="1196" y="91" text-anchor="end" font-size="26" letter-spacing="4">C3  /  C4  /  C5</text>
+    <path d="M84 128 H1196 M84 590 H1196" stroke="#436460" fill="none"/>
+  </g>
+  <path d="M260 444 L640 358 L1020 272" fill="none" stroke="#5f7e74" stroke-width="3" stroke-dasharray="6 12"/>
+  <g text-anchor="middle" font-family="sans-serif" font-size="48">
+    <g transform="translate(260 444)">
+      <circle r="82" fill="#234446" stroke="#97cabb" stroke-width="2"/>
+      <circle r="82" fill="#147667" opacity="0">
+        <animate id="a" attributeName="opacity" begin="indefinite" omni:begin="guide.word(1)" dur="0.9s" values="1;1;0.64" fill="freeze"/>
+        <animate attributeName="r" begin="a.begin" dur="0.32s" values="82;102;82" fill="freeze"/>
+      </circle>
+      <text y="16" fill="#f5f2dc">低</text>
+    </g>
+    <g transform="translate(640 358)">
+      <circle r="82" fill="#234446" stroke="#f7d291" stroke-width="2"/>
+      <circle r="82" fill="#b77927" opacity="0">
+        <animate id="b" attributeName="opacity" begin="indefinite" omni:begin="guide.word(2)" dur="0.9s" values="1;1;0.64" fill="freeze"/>
+        <animate attributeName="r" begin="b.begin" dur="0.32s" values="82;102;82" fill="freeze"/>
+      </circle>
+      <text y="16" fill="#f5f2dc">中</text>
+    </g>
+    <g transform="translate(1020 272)">
+      <circle r="82" fill="#234446" stroke="#ffaa82" stroke-width="2"/>
+      <circle r="82" fill="#ce643f" opacity="0">
+        <animate id="c" attributeName="opacity" begin="indefinite" omni:begin="guide.word(3)" dur="0.9s" values="1;1;0.64" fill="freeze"/>
+        <animate attributeName="r" begin="c.begin" dur="0.32s" values="82;102;82" fill="freeze"/>
+      </circle>
+      <text y="16" fill="#f5f2dc">高</text>
+    </g>
+  </g>
+  <g fill="#d7d6bb" font-size="24" font-family="sans-serif" text-anchor="middle">
+    <text x="260" y="651">130.8 Hz</text>
+    <text x="640" y="651">261.6 Hz</text>
+    <text x="1020" y="651">523.3 Hz</text>
+  </g>
+</svg>

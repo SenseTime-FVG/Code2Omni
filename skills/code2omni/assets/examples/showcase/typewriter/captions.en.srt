@@ -1,0 +1,51 @@
+1
+00:00:00,384 --> 00:00:04,480
+How does a key put a letter on paper?
+
+2
+00:00:04,896 --> 00:00:09,728
+Press a key. The lever pulls a link and lifts the typebar.
+
+3
+00:00:10,080 --> 00:00:12,544
+Before the type reaches the paper,
+
+4
+00:00:12,704 --> 00:00:14,880
+the ink ribbon rises.
+
+5
+00:00:15,264 --> 00:00:16,448
+The type strikes,
+
+6
+00:00:16,768 --> 00:00:18,720
+and prints ink on paper.
+
+7
+00:00:19,136 --> 00:00:20,448
+The typebar springs back.
+
+8
+00:00:20,608 --> 00:00:23,840
+The escapement moves the carriage one space left.
+
+9
+00:00:24,064 --> 00:00:26,208
+That leaves room for the next letter.
+
+10
+00:00:26,656 --> 00:00:28,416
+Press another key.
+
+11
+00:00:28,608 --> 00:00:31,040
+The same motion repeats.
+
+12
+00:00:31,488 --> 00:00:34,240
+Near the end of the line, a bell rings.
+
+13
+00:00:34,656 --> 00:00:36,832
+Return the carriage for a new line.

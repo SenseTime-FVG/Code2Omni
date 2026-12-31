@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:omni="urn:code2omni:1" viewBox="0 0 960 540">
+  <!-- 导演提纲 | 暖光收窄。画外两声铃叫停卷帘。前轮刹住，停一拍，光漫过车轮。 -->
+  <title>最后一位客人</title>
+  <metadata>
+    <omni:timeline dur="6.6s">
+      <omni:sound id="ring" type="bell" begin="lower.end" dur=".75s" hz="1030" gain=".63" pan=".72"/>
+      <omni:sound id="again" type="bell" begin="ring.begin+190ms" dur="1.1s" hz="1030" gain=".8" pan=".57"/>
+      <omni:caption begin="ring.begin" dur="1.3s">〔车铃声〕</omni:caption>
+    </omni:timeline>
+  </metadata>
+  <defs>
+    <linearGradient id="shop" x2="0" y2="1">
+      <stop stop-color="#c95330"/><stop offset=".62" stop-color="#ffdc7c"/><stop offset="1" stop-color="#f88c40"/>
+    </linearGradient>
+    <linearGradient id="spill" x2="0" y2="1">
+      <stop stop-color="#fff5a5"/><stop offset="1" stop-color="#eb7940" stop-opacity=".12"/>
+    </linearGradient>
+    <pattern id="slat" patternUnits="userSpaceOnUse" width="8" height="28">
+      <path fill="#356172" d="M0 0H8V28H0Z"/>
+      <path fill="#598599" d="M0 1H8V4H0Z"/>
+      <path fill="#21374b" d="M0 24H8V28H0Z"/>
+    </pattern>
+  </defs>
+  <path fill="#152638" d="M0 0H960V540H0Z"/>
+  <path fill="#294457" d="M0 0H141V361H0ZM781 0H960V361H781ZM0 389H960V540H0Z"/>
+  <path fill="#172c40" d="M0 0H141V94L0 214ZM781 0H960V35L781 202Z"/>
+  <!-- 木牌 -->
+  <path fill="#db4732" d="M37 0H117V255L77 277 37 255Z"/>
+  <path stroke="#ffedb3" stroke-width="6" fill="none" d="M55 52H99V89H55ZM55 70H99M48 105H106M77 90V124M76 141V169M76 150H102M55 169H99V193H55ZM56 203L48 218M70 203L72 218M84 203L90 218M98 203L107 218"/>
+  <path fill="#ffb450" d="M37 14H117V20H37ZM37 240H117V246H37Z"/>
+  <!-- 灶台和最后一只包子 -->
+  <path fill="url(#shop)" d="M164 0H756V380H164Z"/>
+  <path fill="#a5382b" opacity=".5" d="M164 0H756V105L653 42H231L164 268ZM164 319H756V378L690 343H164Z"/>
+  <path fill="#ffed91" opacity=".45" d="M484 129H588L672 283H400Z"/>
+  <circle cx="536" cy="128" r="18" fill="#fffbd5"/>
+  <path fill="#79302a" d="M532 0H540V93H555L591 131H481L516 93H532Z"/>
+  <path fill="#9d4329" d="M164 283H756V320H164ZM164 320H188V380H164ZM727 320H756V380H727Z"/>
+  <path fill="#ec7f36" d="M164 288H756V304H164Z"/>
+  <path fill="#fff2bf" d="M312 210Q290 194 331 177L339 173 331 188 344 174 349 187 355 176Q395 190 378 210ZM340 164C369 129 307 140 348 97C324 134 382 133 340 164Z"/>
+  <path fill="#da742e" stroke="#9b4228" stroke-width="4" d="M265 207H425V281H265ZM265 244H425M276 208V242M411 246V281"/>
+  <path fill="#ffbf47" d="M269 210H423V218H269ZM269 247H423V255H269Z"/>
+  <path fill="#a44c27" d="M373 218H411V242H341ZM266 255H359L301 279H267Z"/>
+  <path fill="#7b3020" d="M489 247H583Q576 283 536 283T489 247Z"/>
+  <path fill="#fff0ae" d="M487 243H585V250H487ZM514 264Q541 275 565 262Q550 281 514 264Z"/>
+  <g>
+    <animateTransform id="lower" attributeName="transform" type="translate" dur="2s" values="0 0;0 230" fill="freeze"/>
+    <animateTransform id="brake" attributeName="transform" type="translate" begin="indefinite" omni:begin="ring.begin" dur=".4s" values="0 230;0 241;0 250;0 256;0 258" fill="freeze"/>
+    <animateTransform id="lift" attributeName="transform" type="translate" begin="roll.end+240ms" dur="2.2s" values="0 258;0 224;0 159;0 86;0 9;0 -30" fill="freeze"/>
+    <path fill="url(#slat)" d="M164 -264H756V76H164Z"/>
+    <path fill="#102235" opacity=".26" d="M164 -264H756V-253L252 68H164Z"/>
+    <path fill="#152638" d="M164 68H756V84H164ZM411 36H509V59H411ZM164 -264H173V80H164ZM747 -264H756V80H747Z"/>
+    <path fill="#8aa098" d="M421 43H499V50H421ZM164 76H756V80H164Z"/>
+  </g>
+  <path fill="url(#spill)" d="M164 380H756L980 540H56Z">
+    <animate attributeName="opacity" begin="lower.begin" dur="2s" values="1;.43" fill="freeze"/>
+    <animate attributeName="opacity" begin="brake.begin" dur=".4s" values=".43;.31" fill="freeze"/>
+    <animate attributeName="opacity" begin="lift.begin" dur="2.2s" values=".31;1" fill="freeze"/>
+  </path>
+  <path stroke="#102235" opacity=".5" stroke-width="3" d="M0 425H960M0 499H960M270 425L246 499M574 389L586 425M650 499L679 540"/>
+  <path fill="#142638" d="M0 388L68 365 193 400 47 412Z"/>
+  <path fill="#3d827b" d="M38 341Q7 310 0 306Q42 309 46 332Q48 291 17 275Q53 283 57 320Q66 282 114 284Q66 301 65 337Q82 309 126 313Q88 318 70 343Z"/>
+  <path fill="#a84836" d="M6 345H101L90 393H19Z"/>
+  <path fill="#e37745" d="M3 334H104V348H3ZM81 355H94L86 389H78Z"/>
+  <!-- 前轮在门槛外。位移除以轮胎半径 144 得转角（弧度）。 -->
+  <g transform="translate(1120 330)">
+    <animateTransform id="roll" attributeName="transform" type="translate" begin="brake.end+80ms" dur="1.2s" values="1120 330;991 330;889 330;813 330;770 330;760 330" fill="freeze"/>
+    <ellipse cy="144" rx="140" ry="6" opacity=".6" fill="#132034"/>
+    <g fill="none" stroke="#101a2c">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" begin="roll.begin" dur="1.2s" values="0;-51.33;-91.91;-122.15;-139.26;-143.24" fill="freeze"/>
+        <path id="spokes" stroke-width="2" d="M0 -132V132M-132 0H132M-93 -93L93 93M-93 93L93 -93"/>
+        <use href="#spokes" transform="rotate(15)"/><use href="#spokes" transform="rotate(30)"/>
+        <path stroke="#ffae32" stroke-width="12" d="M-15 -100H15"/>
+      </g>
+      <circle r="136" stroke-width="16"/>
+      <circle r="130" stroke="#ffe0a2" stroke-width="3"/>
+      <path stroke-width="9" d="M-121 -94A153 153 0 0 1 147 42"/>
+      <path stroke="#ffdf9d" stroke-width="3" d="M-116 -106Q-79 -149 -22 -155"/>
+      <path stroke-width="19" d="M0 0Q32 -8 47 -88L120 -360M69 -178L244 -37M95 -262L230 -240"/>
+      <path stroke="#ec5132" stroke-width="10" d="M0 0Q32 -8 47 -88L96 -271M69 -178L244 -37M95 -262L230 -240"/>
+      <path stroke-width="4" d="M48 -136Q-86 -211 121 -343"/>
+      <circle r="13" fill="#ffc767" stroke-width="7"/>
+    </g>
+  </g>
+</svg>

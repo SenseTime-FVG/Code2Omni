@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:omni="urn:code2omni:1" viewBox="0 0 1280 720">
+  <title>落点</title>
+  <metadata>
+    <omni:timeline dur="3s">
+      <omni:note id="tone" begin="drop.end" midi="60" instrument="pluck" dur="1.5s"/>
+      <omni:caption begin="tone.begin" dur="1.5s">小球落地，琴音响起。</omni:caption>
+    </omni:timeline>
+  </metadata>
+  <rect width="1280" height="720" fill="#142e35"/>
+  <path d="M320 546H960" fill="none" stroke="#9bcbbb" stroke-width="4"/>
+  <circle cx="640" cy="160" r="54" fill="#ffb277">
+    <animate id="drop" attributeName="cy" begin="0.2s" dur="1s" from="160" to="490"
+             calcMode="spline" keyTimes="0;1" keySplines=".4 0 .95 .65" fill="freeze"/>
+  </circle>
+</svg>

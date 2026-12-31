@@ -1,0 +1,778 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:omni="urn:code2omni:1" viewBox="0 0 1280 720">
+  <!-- 导演提纲 | 贴着红星，听它擦响第一枚金钉。升到表盘上方数出四枚，再随它回到第一声。
+       琴音逐级升高，最后落回原音。蓝星走得慢，红星回到原处时，蓝星还在半路上。 -->
+  <title>第一声</title>
+  <desc>黄铜天象仪。暖黄的太阳灯悬在靛蓝搪瓷盘上，朱红与孔雀蓝两颗行星各循一条金轨。</desc>
+  <metadata>
+    <omni:scene3d renderer="three" background="#08142b">
+      <!-- 四分之一圈用时 1.6 秒。落点也给配乐、光和星屑定拍。 -->
+      <omni:cue id="lead" begin="0s" dur=".8s"/>
+      <omni:cue id="south" begin="lead.end" dur="1.6s"/>
+      <omni:cue id="east" begin="south.end" dur="1.6s"/>
+      <omni:cue id="north" begin="east.end" dur="1.6s"/>
+      <omni:cue id="west" begin="north.end" dur="1.6s"/>
+      <omni:cue id="home" begin="west.end" dur="1.6s"/>
+
+      <!-- 追第一下，升起看清路线，最后一镜把太阳和两颗行星一起收入画面。 -->
+      <omni:camera id="chase" begin="lead.begin" track="ruby" position="-3.2 1.1 2.3" to="-3.75 1.8 .9"
+        target=".43 -.08 .4" lookAt=".2 -.14 .25" lens="1.08" endLens=".97" roll="-4" endRoll="0" ease="smooth"/>
+      <omni:camera id="rise" begin="south.begin+800ms" position="2.25 7.42 7.92" to="0 13.88 1.8" orbit="-22"
+        target=".4 .83 0" lookAt="0 .72 0" lens=".85" endLens=".697" roll="-4" endRoll="0" ease="out"/>
+      <omni:camera id="return" begin="north.begin+800ms" position="-5.5 3.31 5.65" to="0 6.96 13.07" orbit="7"
+        target="-1 1.33 0" lookAt="0 -.06 0" lens=".93" endLens=".859" ease="out" blur=".25"/>
+
+      <!-- 漆盒的侧壁、包边和内凹盘心。刻线从同一圆心放样。 -->
+      <omni:cylinder position="0 -.72 0" radius="4.09" height=".16" material="enamel" color="#07122c"/>
+      <omni:cylinder position="0 -.595 0" radius="4.57" height=".14" material="brass" color="#bf7243"/>
+      <omni:cylinder position="0 -.34 0" radius="4.59" height=".46" material="enamel" color="#0c263d"/>
+      <omni:cylinder position="0 -.119 0" radius="4.61" height=".064" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="0 -.079 0" radius="4.6" height=".052" material="enamel" color="#07122c"/>
+      <omni:cylinder position="0 -.039 0" radius="4.29" height=".056" material="enamel" color="#0d505b"/>
+      <omni:cylinder position="0 -.009 0" radius="4.08" height=".026" material="enamel" color="#0c263d"/>
+      <omni:cylinder position="0 .009 0" radius="3.44" height=".024" material="enamel" color="#07122c"/>
+      <omni:cylinder position="0 .027 0" radius="2.12" height=".03" material="enamel" color="#0d505b"/>
+      <omni:ring position="0 -.655 0" radius="4.5" tube=".07" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 -.524 0" radius="4.56" tube=".062" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 -.438 0" radius="4.595" tube=".015" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 -.229 0" radius="4.595" tube=".015" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 -.131 0" radius="4.58" tube=".075" material="brass" color="#bf7243"/>
+      <omni:ring position="0 -.038 0" radius="4.585" tube=".045" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 -.04 0" radius="4.535" tube=".016" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 -.014 0" radius="4.31" tube=".024" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 -.012 0" radius="4.235" tube=".012" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 .008 0" radius="4.08" tube=".024" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 .018 0" radius="3.83" tube=".031" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 .045 0" radius="3.83" tube=".014" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 .018 0" radius="3.45" tube=".024" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 .019 0" radius="3.4" tube=".009" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 .026 0" radius="3.21" tube=".012" material="metal" color="#25445b"/>
+      <omni:ring position="0 .037 0" radius="2.9" tube=".015" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 .032 0" radius="2.64" tube=".011" material="metal" color="#25445b"/>
+      <omni:ring position="0 .044 0" radius="2.45" tube=".03" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 .059 0" radius="2.39" tube=".013" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 .052 0" radius="2.125" tube=".021" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 .05 0" radius="2.07" tube=".008" material="metal" color="#ffe1a0"/>
+      <omni:box position="4.388 -.04 0" size=".212 .024 .05" angle="0" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="4.44846 -.04 .29157" size=".072 .024 .022" angle="3.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="4.41986 -.04 .58189" size=".072 .024 .022" angle="7.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="4.37234 -.04 .86971" size=".072 .024 .022" angle="11.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="4.27374 -.04 1.14514" size=".139 .024 .022" angle="15" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="4.22141 -.04 1.43298" size=".072 .024 .022" angle="18.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="4.11865 -.04 1.706" size=".072 .024 .022" angle="22.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="3.99826 -.04 1.97172" size=".072 .024 .022" angle="26.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="3.80012 -.04 2.194" size=".212 .024 .05" angle="30" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="3.70669 -.04 2.47673" size=".072 .024 .022" angle="33.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="3.53677 -.04 2.71386" size=".072 .024 .022" angle="37.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="3.3517 -.04 2.93936" size=".072 .024 .022" angle="41.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="3.12859 -.04 3.12859" size=".139 .024 .022" angle="45" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="2.93936 -.04 3.3517" size=".072 .024 .022" angle="48.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="2.71386 -.04 3.53677" size=".072 .024 .022" angle="52.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="2.47673 -.04 3.70669" size=".072 .024 .022" angle="56.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="2.194 -.04 3.80012" size=".212 .024 .05" angle="60" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="1.97172 -.04 3.99826" size=".072 .024 .022" angle="63.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="1.706 -.04 4.11865" size=".072 .024 .022" angle="67.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="1.43298 -.04 4.22141" size=".072 .024 .022" angle="71.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="1.14514 -.04 4.27374" size=".139 .024 .022" angle="75" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position=".86971 -.04 4.37234" size=".072 .024 .022" angle="78.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position=".58189 -.04 4.41986" size=".072 .024 .022" angle="82.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position=".29157 -.04 4.44846" size=".072 .024 .022" angle="86.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="0 -.04 4.388" size=".212 .024 .05" angle="90" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="-.29157 -.04 4.44846" size=".072 .024 .022" angle="93.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-.58189 -.04 4.41986" size=".072 .024 .022" angle="97.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-.86971 -.04 4.37234" size=".072 .024 .022" angle="101.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-1.14514 -.04 4.27374" size=".139 .024 .022" angle="105" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="-1.43298 -.04 4.22141" size=".072 .024 .022" angle="108.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-1.706 -.04 4.11865" size=".072 .024 .022" angle="112.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-1.97172 -.04 3.99826" size=".072 .024 .022" angle="116.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-2.194 -.04 3.80012" size=".212 .024 .05" angle="120" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="-2.47673 -.04 3.70669" size=".072 .024 .022" angle="123.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-2.71386 -.04 3.53677" size=".072 .024 .022" angle="127.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-2.93936 -.04 3.3517" size=".072 .024 .022" angle="131.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-3.12859 -.04 3.12859" size=".139 .024 .022" angle="135" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="-3.3517 -.04 2.93936" size=".072 .024 .022" angle="138.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-3.53677 -.04 2.71386" size=".072 .024 .022" angle="142.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-3.70669 -.04 2.47673" size=".072 .024 .022" angle="146.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-3.80012 -.04 2.194" size=".212 .024 .05" angle="150" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="-3.99826 -.04 1.97172" size=".072 .024 .022" angle="153.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-4.11865 -.04 1.706" size=".072 .024 .022" angle="157.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-4.22141 -.04 1.43298" size=".072 .024 .022" angle="161.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-4.27374 -.04 1.14514" size=".139 .024 .022" angle="165" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="-4.37234 -.04 .86971" size=".072 .024 .022" angle="168.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-4.41986 -.04 .58189" size=".072 .024 .022" angle="172.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-4.44846 -.04 .29157" size=".072 .024 .022" angle="176.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-4.388 -.04 0" size=".212 .024 .05" angle="180" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="-4.44846 -.04 -.29157" size=".072 .024 .022" angle="183.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-4.41986 -.04 -.58189" size=".072 .024 .022" angle="187.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-4.37234 -.04 -.86971" size=".072 .024 .022" angle="191.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-4.27374 -.04 -1.14514" size=".139 .024 .022" angle="195" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="-4.22141 -.04 -1.43298" size=".072 .024 .022" angle="198.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-4.11865 -.04 -1.706" size=".072 .024 .022" angle="202.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-3.99826 -.04 -1.97172" size=".072 .024 .022" angle="206.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-3.80012 -.04 -2.194" size=".212 .024 .05" angle="210" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="-3.70669 -.04 -2.47673" size=".072 .024 .022" angle="213.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-3.53677 -.04 -2.71386" size=".072 .024 .022" angle="217.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-3.3517 -.04 -2.93936" size=".072 .024 .022" angle="221.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-3.12859 -.04 -3.12859" size=".139 .024 .022" angle="225" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="-2.93936 -.04 -3.3517" size=".072 .024 .022" angle="228.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-2.71386 -.04 -3.53677" size=".072 .024 .022" angle="232.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-2.47673 -.04 -3.70669" size=".072 .024 .022" angle="236.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-2.194 -.04 -3.80012" size=".212 .024 .05" angle="240" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="-1.97172 -.04 -3.99826" size=".072 .024 .022" angle="243.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-1.706 -.04 -4.11865" size=".072 .024 .022" angle="247.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-1.43298 -.04 -4.22141" size=".072 .024 .022" angle="251.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-1.14514 -.04 -4.27374" size=".139 .024 .022" angle="255" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="-.86971 -.04 -4.37234" size=".072 .024 .022" angle="258.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-.58189 -.04 -4.41986" size=".072 .024 .022" angle="262.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="-.29157 -.04 -4.44846" size=".072 .024 .022" angle="266.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="0 -.04 -4.388" size=".212 .024 .05" angle="270" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position=".29157 -.04 -4.44846" size=".072 .024 .022" angle="273.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position=".58189 -.04 -4.41986" size=".072 .024 .022" angle="277.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position=".86971 -.04 -4.37234" size=".072 .024 .022" angle="281.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="1.14514 -.04 -4.27374" size=".139 .024 .022" angle="285" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="1.43298 -.04 -4.22141" size=".072 .024 .022" angle="288.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="1.706 -.04 -4.11865" size=".072 .024 .022" angle="292.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="1.97172 -.04 -3.99826" size=".072 .024 .022" angle="296.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="2.194 -.04 -3.80012" size=".212 .024 .05" angle="300" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="2.47673 -.04 -3.70669" size=".072 .024 .022" angle="303.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="2.71386 -.04 -3.53677" size=".072 .024 .022" angle="307.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="2.93936 -.04 -3.3517" size=".072 .024 .022" angle="311.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="3.12859 -.04 -3.12859" size=".139 .024 .022" angle="315" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="3.3517 -.04 -2.93936" size=".072 .024 .022" angle="318.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="3.53677 -.04 -2.71386" size=".072 .024 .022" angle="322.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="3.70669 -.04 -2.47673" size=".072 .024 .022" angle="326.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="3.80012 -.04 -2.194" size=".212 .024 .05" angle="330" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position="3.99826 -.04 -1.97172" size=".072 .024 .022" angle="333.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="4.11865 -.04 -1.706" size=".072 .024 .022" angle="337.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="4.22141 -.04 -1.43298" size=".072 .024 .022" angle="341.25" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="4.27374 -.04 -1.14514" size=".139 .024 .022" angle="345" bevel=".006" material="brass" color="#e6ad61"/>
+      <omni:box position="4.37234 -.04 -.86971" size=".072 .024 .022" angle="348.75" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="4.41986 -.04 -.58189" size=".072 .024 .022" angle="352.5" bevel=".006" material="brass" color="#bf7243"/>
+      <omni:box position="4.44846 -.04 -.29157" size=".072 .024 .022" angle="356.25" bevel=".006" material="brass" color="#bf7243"/>
+
+      <!-- 十二颗嵌珠，四枚音钉。钉头到轴心 2.93，恰好等于轨道半径 2.45 加两球半径 .36 和 .12。 -->
+      <omni:cylinder position="4.17 .01 0" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="4.17 .04 0" radius=".056" material="enamel" color="#ed311b"/>
+      <omni:cylinder position="2.93 .09 0" radius=".228" height=".124" material="brass" color="#bf7243"/>
+      <omni:cylinder position="2.93 .164 0" radius=".19" height=".035" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="2.93 .211 0" radius=".142" height=".067" material="enamel" color="#0c263d"/>
+      <omni:ring position="2.93 .224 0" radius=".138" tube=".018" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="2.93 .301 0" radius=".104" height=".128" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="2.93 .712 0" radius=".052" height=".73" material="metal" color="#ffe1a0"/>
+      <omni:ring position="2.93 .41 0" radius=".061" tube=".021" material="brass" color="#bf7243"/>
+      <omni:ring position="2.93 .978 0" radius=".061" tube=".021" material="brass" color="#bf7243"/>
+      <omni:cylinder position="2.93 1.028 0" radius=".083" height=".053" material="brass" color="#e6ad61"/>
+      <omni:sphere position="2.93 1.15 0" radius=".12" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="3.61133 .01 2.085" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="3.61133 .04 2.085" radius=".056" material="enamel" color="#0d505b"/>
+      <omni:box position="2.51147 .037 1.45" size=".195 .025 .022" angle="30" bevel=".005" material="brass" color="#e6ad61"/>
+      <omni:sphere position="2.51147 .051 1.45" radius=".041" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="2.085 .01 3.61133" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="2.085 .04 3.61133" radius=".056" material="enamel" color="#0d505b"/>
+      <omni:box position="1.45 .037 2.51147" size=".195 .025 .022" angle="60" bevel=".005" material="brass" color="#e6ad61"/>
+      <omni:sphere position="1.45 .051 2.51147" radius=".041" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="0 .01 4.17" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="0 .04 4.17" radius=".056" material="enamel" color="#ed311b"/>
+      <omni:cylinder position="0 .09 2.93" radius=".228" height=".124" material="brass" color="#bf7243"/>
+      <omni:cylinder position="0 .164 2.93" radius=".19" height=".035" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="0 .211 2.93" radius=".142" height=".067" material="enamel" color="#0c263d"/>
+      <omni:ring position="0 .224 2.93" radius=".138" tube=".018" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="0 .301 2.93" radius=".104" height=".128" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="0 .712 2.93" radius=".052" height=".73" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 .41 2.93" radius=".061" tube=".021" material="brass" color="#bf7243"/>
+      <omni:ring position="0 .978 2.93" radius=".061" tube=".021" material="brass" color="#bf7243"/>
+      <omni:cylinder position="0 1.028 2.93" radius=".083" height=".053" material="brass" color="#e6ad61"/>
+      <omni:sphere position="0 1.15 2.93" radius=".12" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="-2.085 .01 3.61133" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-2.085 .04 3.61133" radius=".056" material="enamel" color="#0d505b"/>
+      <omni:box position="-1.45 .037 2.51147" size=".195 .025 .022" angle="120" bevel=".005" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-1.45 .051 2.51147" radius=".041" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="-3.61133 .01 2.085" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-3.61133 .04 2.085" radius=".056" material="enamel" color="#0d505b"/>
+      <omni:box position="-2.51147 .037 1.45" size=".195 .025 .022" angle="150" bevel=".005" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-2.51147 .051 1.45" radius=".041" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="-4.17 .01 0" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-4.17 .04 0" radius=".056" material="enamel" color="#ed311b"/>
+      <omni:cylinder position="-2.93 .09 0" radius=".228" height=".124" material="brass" color="#bf7243"/>
+      <omni:cylinder position="-2.93 .164 0" radius=".19" height=".035" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="-2.93 .211 0" radius=".142" height=".067" material="enamel" color="#0c263d"/>
+      <omni:ring position="-2.93 .224 0" radius=".138" tube=".018" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="-2.93 .301 0" radius=".104" height=".128" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="-2.93 .712 0" radius=".052" height=".73" material="metal" color="#ffe1a0"/>
+      <omni:ring position="-2.93 .41 0" radius=".061" tube=".021" material="brass" color="#bf7243"/>
+      <omni:ring position="-2.93 .978 0" radius=".061" tube=".021" material="brass" color="#bf7243"/>
+      <omni:cylinder position="-2.93 1.028 0" radius=".083" height=".053" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-2.93 1.15 0" radius=".12" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="-3.61133 .01 -2.085" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-3.61133 .04 -2.085" radius=".056" material="enamel" color="#0d505b"/>
+      <omni:box position="-2.51147 .037 -1.45" size=".195 .025 .022" angle="210" bevel=".005" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-2.51147 .051 -1.45" radius=".041" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="-2.085 .01 -3.61133" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-2.085 .04 -3.61133" radius=".056" material="enamel" color="#0d505b"/>
+      <omni:box position="-1.45 .037 -2.51147" size=".195 .025 .022" angle="240" bevel=".005" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-1.45 .051 -2.51147" radius=".041" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="0 .01 -4.17" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="0 .04 -4.17" radius=".056" material="enamel" color="#ed311b"/>
+      <omni:cylinder position="0 .09 -2.93" radius=".228" height=".124" material="brass" color="#bf7243"/>
+      <omni:cylinder position="0 .164 -2.93" radius=".19" height=".035" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="0 .211 -2.93" radius=".142" height=".067" material="enamel" color="#0c263d"/>
+      <omni:ring position="0 .224 -2.93" radius=".138" tube=".018" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="0 .301 -2.93" radius=".104" height=".128" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="0 .712 -2.93" radius=".052" height=".73" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 .41 -2.93" radius=".061" tube=".021" material="brass" color="#bf7243"/>
+      <omni:ring position="0 .978 -2.93" radius=".061" tube=".021" material="brass" color="#bf7243"/>
+      <omni:cylinder position="0 1.028 -2.93" radius=".083" height=".053" material="brass" color="#e6ad61"/>
+      <omni:sphere position="0 1.15 -2.93" radius=".12" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="2.085 .01 -3.61133" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="2.085 .04 -3.61133" radius=".056" material="enamel" color="#0d505b"/>
+      <omni:box position="1.45 .037 -2.51147" size=".195 .025 .022" angle="300" bevel=".005" material="brass" color="#e6ad61"/>
+      <omni:sphere position="1.45 .051 -2.51147" radius=".041" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="3.61133 .01 -2.085" radius=".076" height=".054" material="brass" color="#e6ad61"/>
+      <omni:sphere position="3.61133 .04 -2.085" radius=".056" material="enamel" color="#0d505b"/>
+      <omni:box position="2.51147 .037 -1.45" size=".195 .025 .022" angle="330" bevel=".005" material="brass" color="#e6ad61"/>
+      <omni:sphere position="2.51147 .051 -1.45" radius=".041" material="metal" color="#ffe1a0"/>
+
+      <!-- 月相与日芒嵌在齿轮空出的两块蓝釉里。月牙用偏心圆面叠出。 -->
+      <omni:cylinder position="0 .063 -1.554" radius=".467" height=".032" material="enamel" color="#07122c"/>
+      <omni:ring position="0 .078 -1.554" radius=".475" tube=".016" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 .079 -1.554" radius=".396" tube=".008" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".434 .086 -1.554" radius=".026" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".37586 .086 -1.337" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".217 .086 -1.17814" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="0 .086 -1.12" radius=".026" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.217 .086 -1.17814" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.37586 .086 -1.337" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.434 .086 -1.554" radius=".026" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.37586 .086 -1.771" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.217 .086 -1.92986" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="0 .086 -1.988" radius=".026" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".217 .086 -1.92986" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".37586 .086 -1.771" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:box position=".258 .096 -1.554" size=".19 .022 .027" angle="0" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position=".22343 .096 -1.425" size=".089 .022 .027" angle="30" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position=".129 .096 -1.33057" size=".089 .022 .027" angle="60" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position="0 .096 -1.296" size=".19 .022 .027" angle="90" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position="-.129 .096 -1.33057" size=".089 .022 .027" angle="120" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position="-.22343 .096 -1.425" size=".089 .022 .027" angle="150" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position="-.258 .096 -1.554" size=".19 .022 .027" angle="180" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position="-.22343 .096 -1.683" size=".089 .022 .027" angle="210" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position="-.129 .096 -1.77743" size=".089 .022 .027" angle="240" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position="0 .096 -1.812" size=".19 .022 .027" angle="270" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position=".129 .096 -1.77743" size=".089 .022 .027" angle="300" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:box position=".22343 .096 -1.683" size=".089 .022 .027" angle="330" bevel=".007" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="0 .101 -1.554" radius=".165" height=".043" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 .14 -1.554" radius=".132" tube=".021" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="0 .124 -1.554" radius=".104" material="enamel" color="#ed311b"/>
+      <omni:sphere position=".89095 .055 -.89095" radius=".023" material="brass" color="#e6ad61"/>
+      <omni:sphere position=".98288 .055 -.98288" radius=".035" material="brass" color="#e6ad61"/>
+      <omni:sphere position="1.08187 .055 -1.08187" radius=".053" material="brass" color="#e6ad61"/>
+      <omni:sphere position="1.18087 .055 -1.18087" radius=".035" material="brass" color="#e6ad61"/>
+      <omni:sphere position="1.27279 .055 -1.27279" radius=".023" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-.89095 .055 -.89095" radius=".023" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-.98288 .055 -.98288" radius=".035" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-1.08187 .055 -1.08187" radius=".053" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-1.18087 .055 -1.18087" radius=".035" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-1.27279 .055 -1.27279" radius=".023" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="0 .063 1.554" radius=".467" height=".032" material="enamel" color="#07122c"/>
+      <omni:ring position="0 .078 1.554" radius=".475" tube=".016" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 .079 1.554" radius=".396" tube=".008" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".434 .086 1.554" radius=".026" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".37586 .086 1.771" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".217 .086 1.92986" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="0 .086 1.988" radius=".026" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.217 .086 1.92986" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.37586 .086 1.771" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.434 .086 1.554" radius=".026" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.37586 .086 1.337" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.217 .086 1.17814" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="0 .086 1.12" radius=".026" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".217 .086 1.17814" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".37586 .086 1.337" radius=".014" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="0 .088 1.554" radius=".279" height=".016" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position=".092 .104 1.495" radius=".251" height=".016" material="enamel" color="#07122c"/>
+      <omni:box position=".103 .116 1.486" size=".157 .012 .019" angle="90" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:box position=".103 .116 1.486" size=".115 .012 .021" angle="0" bevel=".006" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".236 .12 1.612" radius=".019" material="glow" color="#ffe3a5"/>
+      <omni:sphere position=".89095 .055 .89095" radius=".023" material="brass" color="#e6ad61"/>
+      <omni:sphere position=".98288 .055 .98288" radius=".035" material="brass" color="#e6ad61"/>
+      <omni:sphere position="1.08187 .055 1.08187" radius=".053" material="brass" color="#e6ad61"/>
+      <omni:sphere position="1.18087 .055 1.18087" radius=".035" material="brass" color="#e6ad61"/>
+      <omni:sphere position="1.27279 .055 1.27279" radius=".023" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-.89095 .055 .89095" radius=".023" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-.98288 .055 .98288" radius=".035" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-1.08187 .055 1.08187" radius=".053" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-1.18087 .055 1.18087" radius=".035" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-1.27279 .055 1.27279" radius=".023" material="brass" color="#e6ad61"/>
+
+      <!-- 三只齿轮的节圆半径之比等于齿数比。两侧轮反转，红星跟着中轴的长臂走。 -->
+      <omni:gear position="0 .201 0" radius="1" teeth="40" phase="driver" material="enamel" color="#0d505b">
+        <omni:turn begin="lead.begin" dur="8.8s" by="-495" ease="linear"/>
+      </omni:gear>
+      <omni:gear position="-1.55 .201 0" radius=".55" teeth="22" phase="follower" material="enamel" color="#0c263d">
+        <omni:turn begin="lead.begin" dur="8.8s" by="900" ease="linear"/>
+      </omni:gear>
+      <omni:gear position="1.55 .201 0" radius=".55" teeth="22" phase="follower" material="enamel" color="#0c263d">
+        <omni:turn begin="lead.begin" dur="8.8s" by="900" ease="linear"/>
+      </omni:gear>
+      <omni:cylinder position="0 .43 0" radius=".41" height=".126" material="brass" color="#bf7243"/>
+      <omni:cylinder position="0 .51 0" radius=".364" height=".063" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="0 .62 0" radius=".277" height=".2" material="enamel" color="#0c263d"/>
+      <omni:cylinder position="0 .744 0" radius=".292" height=".061" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="0 .95 0" radius=".142" height=".388" material="brass" color="#bf7243"/>
+      <omni:cylinder position="0 1.19 0" radius=".21" height=".101" material="brass" color="#e6ad61"/>
+      <omni:cylinder position="0 1.335 0" radius=".279" height=".19" material="enamel" color="#0c263d"/>
+      <omni:cylinder position="0 1.435 0" radius=".336" height=".058" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="0 1.51 0" radius=".417" height=".104" material="brass" color="#e6ad61"/>
+      <omni:ring position="0 .69 0" radius=".295" tube=".021" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 1.302 0" radius=".272" tube=".036" material="brass" color="#e6ad61"/>
+
+      <!-- 太阳灯的三道子午圈、赤道圈与冠珠。 -->
+      <omni:sphere id="sun" position="0 2.21 0" radius=".768" material="glow" color="#ffd183"/>
+      <omni:ring position="0 2.21 0" radius=".775" tube=".013" material="metal" color="#ffe1a0" axis="y"/>
+      <omni:ring position="0 2.21 0" radius=".805" tube=".021" material="brass" color="#e6ad61" axis="z"/>
+      <omni:ring position="0 2.21 0" radius=".901" tube=".017" material="metal" color="#ffe1a0" axis="z"/>
+      <omni:ring position="0 2.21 0" radius="1.023" tube=".028" material="brass" color="#e6ad61" axis="z"/>
+      <omni:ring position="0 2.21 0" radius=".805" tube=".014" material="brass" color="#e6ad61" axis="x"/>
+      <omni:sphere position="1.023 2.21 0" radius=".071" material="brass" color="#e6ad61"/>
+      <omni:sphere position=".98814 2.47477 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".88594 2.7215 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".72337 2.93337 0" radius=".071" material="brass" color="#e6ad61"/>
+      <omni:sphere position=".5115 3.09594 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".26477 3.19814 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="0 3.233 0" radius=".071" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-.26477 3.19814 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.5115 3.09594 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.72337 2.93337 0" radius=".071" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-.88594 2.7215 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.98814 2.47477 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-1.023 2.21 0" radius=".071" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-.98814 1.94523 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.88594 1.6985 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.72337 1.48663 0" radius=".071" material="brass" color="#e6ad61"/>
+      <omni:sphere position="-.5115 1.32406 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="-.26477 1.22186 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position="0 1.187 0" radius=".071" material="brass" color="#e6ad61"/>
+      <omni:sphere position=".26477 1.22186 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".5115 1.32406 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".72337 1.48663 0" radius=".071" material="brass" color="#e6ad61"/>
+      <omni:sphere position=".88594 1.6985 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:sphere position=".98814 1.94523 0" radius=".035" material="metal" color="#ffe1a0"/>
+      <omni:cylinder position="0 3.288 0" radius=".058" height=".211" material="brass" color="#e6ad61"/>
+      <omni:sphere position="0 3.401 0" radius=".082" material="enamel" color="#ed311b"/>
+      <omni:ring position="0 2.21 0" radius="1.3" tube=".015" material="metal" color="#ffe1a0"/>
+      <omni:ring position="0 2.21 0" radius="1.352" tube=".01" material="brass" color="#e6ad61"/>
+      <omni:light position="0 2.18 .35" color="#ffc272" power="1.4"/>
+
+      <!-- 每段圆弧叠加起点切线 out、终点切线 in 和余量 smooth，使接缝两侧速度相同。 -->
+      <omni:sphere id="ruby" position="-1.73241 1.15 1.73241" radius=".36" material="enamel" color="#ed311b">
+        <omni:move begin="lead.begin" dur=".8s" by=".68032 0 .68032" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".96211 0 0" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".08998 0 .03727" ease="smooth"/>
+        <omni:move begin="south.begin" dur=".8s" by=".96211 0 0" ease="out"/>
+        <omni:move begin="south.begin" dur=".8s" by=".68032 0 -.68032" ease="in"/>
+        <omni:move begin="south.begin" dur=".8s" by=".08998 0 -.03727" ease="smooth"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by=".68032 0 -.68032" ease="out"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by="0 0 -.96211" ease="in"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by=".03727 0 -.08998" ease="smooth"/>
+        <omni:move begin="east.begin" dur=".8s" by="0 0 -.96211" ease="out"/>
+        <omni:move begin="east.begin" dur=".8s" by="-.68032 0 -.68032" ease="in"/>
+        <omni:move begin="east.begin" dur=".8s" by="-.03727 0 -.08998" ease="smooth"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by="-.68032 0 -.68032" ease="out"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by="-.96211 0 0" ease="in"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by="-.08998 0 -.03727" ease="smooth"/>
+        <omni:move begin="north.begin" dur=".8s" by="-.96211 0 0" ease="out"/>
+        <omni:move begin="north.begin" dur=".8s" by="-.68032 0 .68032" ease="in"/>
+        <omni:move begin="north.begin" dur=".8s" by="-.08998 0 .03727" ease="smooth"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by="-.68032 0 .68032" ease="out"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by="0 0 .96211" ease="in"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by="-.03727 0 .08998" ease="smooth"/>
+        <omni:move begin="west.begin" dur=".8s" by="0 0 .96211" ease="out"/>
+        <omni:move begin="west.begin" dur=".8s" by=".68032 0 .68032" ease="in"/>
+        <omni:move begin="west.begin" dur=".8s" by=".03727 0 .08998" ease="smooth"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by=".68032 0 .68032" ease="out"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by=".96211 0 0" ease="in"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by=".08998 0 .03727" ease="smooth"/>
+        <omni:move begin="home.begin" dur=".8s" by=".96211 0 0" ease="out"/>
+        <omni:move begin="home.begin" dur=".8s" by=".68032 0 -.68032" ease="in"/>
+        <omni:move begin="home.begin" dur=".8s" by=".08998 0 -.03727" ease="smooth"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by=".68032 0 -.68032" ease="out"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by="0 0 -.96211" ease="in"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by=".03727 0 -.08998" ease="smooth"/>
+      </omni:sphere>
+      <omni:cylinder position="-1.73241 .721 1.73241" radius=".12" height=".255" material="brass" color="#e6ad61">
+        <omni:move begin="lead.begin" dur=".8s" by=".68032 0 .68032" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".96211 0 0" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".08998 0 .03727" ease="smooth"/>
+        <omni:move begin="south.begin" dur=".8s" by=".96211 0 0" ease="out"/>
+        <omni:move begin="south.begin" dur=".8s" by=".68032 0 -.68032" ease="in"/>
+        <omni:move begin="south.begin" dur=".8s" by=".08998 0 -.03727" ease="smooth"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by=".68032 0 -.68032" ease="out"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by="0 0 -.96211" ease="in"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by=".03727 0 -.08998" ease="smooth"/>
+        <omni:move begin="east.begin" dur=".8s" by="0 0 -.96211" ease="out"/>
+        <omni:move begin="east.begin" dur=".8s" by="-.68032 0 -.68032" ease="in"/>
+        <omni:move begin="east.begin" dur=".8s" by="-.03727 0 -.08998" ease="smooth"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by="-.68032 0 -.68032" ease="out"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by="-.96211 0 0" ease="in"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by="-.08998 0 -.03727" ease="smooth"/>
+        <omni:move begin="north.begin" dur=".8s" by="-.96211 0 0" ease="out"/>
+        <omni:move begin="north.begin" dur=".8s" by="-.68032 0 .68032" ease="in"/>
+        <omni:move begin="north.begin" dur=".8s" by="-.08998 0 .03727" ease="smooth"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by="-.68032 0 .68032" ease="out"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by="0 0 .96211" ease="in"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by="-.03727 0 .08998" ease="smooth"/>
+        <omni:move begin="west.begin" dur=".8s" by="0 0 .96211" ease="out"/>
+        <omni:move begin="west.begin" dur=".8s" by=".68032 0 .68032" ease="in"/>
+        <omni:move begin="west.begin" dur=".8s" by=".03727 0 .08998" ease="smooth"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by=".68032 0 .68032" ease="out"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by=".96211 0 0" ease="in"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by=".08998 0 .03727" ease="smooth"/>
+        <omni:move begin="home.begin" dur=".8s" by=".96211 0 0" ease="out"/>
+        <omni:move begin="home.begin" dur=".8s" by=".68032 0 -.68032" ease="in"/>
+        <omni:move begin="home.begin" dur=".8s" by=".08998 0 -.03727" ease="smooth"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by=".68032 0 -.68032" ease="out"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by="0 0 -.96211" ease="in"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by=".03727 0 -.08998" ease="smooth"/>
+      </omni:cylinder>
+      <omni:ring position="-1.73241 .843 1.73241" radius=".202" tube=".029" material="metal" color="#ffe1a0">
+        <omni:move begin="lead.begin" dur=".8s" by=".68032 0 .68032" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".96211 0 0" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".08998 0 .03727" ease="smooth"/>
+        <omni:move begin="south.begin" dur=".8s" by=".96211 0 0" ease="out"/>
+        <omni:move begin="south.begin" dur=".8s" by=".68032 0 -.68032" ease="in"/>
+        <omni:move begin="south.begin" dur=".8s" by=".08998 0 -.03727" ease="smooth"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by=".68032 0 -.68032" ease="out"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by="0 0 -.96211" ease="in"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by=".03727 0 -.08998" ease="smooth"/>
+        <omni:move begin="east.begin" dur=".8s" by="0 0 -.96211" ease="out"/>
+        <omni:move begin="east.begin" dur=".8s" by="-.68032 0 -.68032" ease="in"/>
+        <omni:move begin="east.begin" dur=".8s" by="-.03727 0 -.08998" ease="smooth"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by="-.68032 0 -.68032" ease="out"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by="-.96211 0 0" ease="in"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by="-.08998 0 -.03727" ease="smooth"/>
+        <omni:move begin="north.begin" dur=".8s" by="-.96211 0 0" ease="out"/>
+        <omni:move begin="north.begin" dur=".8s" by="-.68032 0 .68032" ease="in"/>
+        <omni:move begin="north.begin" dur=".8s" by="-.08998 0 .03727" ease="smooth"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by="-.68032 0 .68032" ease="out"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by="0 0 .96211" ease="in"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by="-.03727 0 .08998" ease="smooth"/>
+        <omni:move begin="west.begin" dur=".8s" by="0 0 .96211" ease="out"/>
+        <omni:move begin="west.begin" dur=".8s" by=".68032 0 .68032" ease="in"/>
+        <omni:move begin="west.begin" dur=".8s" by=".03727 0 .08998" ease="smooth"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by=".68032 0 .68032" ease="out"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by=".96211 0 0" ease="in"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by=".08998 0 .03727" ease="smooth"/>
+        <omni:move begin="home.begin" dur=".8s" by=".96211 0 0" ease="out"/>
+        <omni:move begin="home.begin" dur=".8s" by=".68032 0 -.68032" ease="in"/>
+        <omni:move begin="home.begin" dur=".8s" by=".08998 0 -.03727" ease="smooth"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by=".68032 0 -.68032" ease="out"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by="0 0 -.96211" ease="in"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by=".03727 0 -.08998" ease="smooth"/>
+      </omni:ring>
+      <omni:box id="arm" position="0 .586 0" size="4.92 .105 .142" angle="135" bevel=".032" material="brass" color="#e6ad61">
+        <omni:turn begin="lead.begin" dur="8.8s" by="-495" ease="linear"/>
+      </omni:box>
+      <omni:box position="0 .639 0" size="4.816 .023 .078" angle="135" bevel=".007" material="enamel" color="#0d505b">
+        <omni:turn begin="lead.begin" dur="8.8s" by="-495" ease="linear"/>
+      </omni:box>
+      <omni:sphere id="weight" position="1.68645 .62 -1.68645" radius=".157" material="metal" color="#d3e8f0">
+        <omni:move begin="lead.begin" dur=".8s" by="-.66227 0 -.66227" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by="-.93659 0 0" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by="-.0876 0 -.03628" ease="smooth"/>
+        <omni:move begin="south.begin" dur=".8s" by="-.93659 0 0" ease="out"/>
+        <omni:move begin="south.begin" dur=".8s" by="-.66227 0 .66227" ease="in"/>
+        <omni:move begin="south.begin" dur=".8s" by="-.0876 0 .03628" ease="smooth"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by="-.66227 0 .66227" ease="out"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by="0 0 .93659" ease="in"/>
+        <omni:move begin="south.begin+800ms" dur=".8s" by="-.03628 0 .0876" ease="smooth"/>
+        <omni:move begin="east.begin" dur=".8s" by="0 0 .93659" ease="out"/>
+        <omni:move begin="east.begin" dur=".8s" by=".66227 0 .66227" ease="in"/>
+        <omni:move begin="east.begin" dur=".8s" by=".03628 0 .0876" ease="smooth"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by=".66227 0 .66227" ease="out"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by=".93659 0 0" ease="in"/>
+        <omni:move begin="east.begin+800ms" dur=".8s" by=".0876 0 .03628" ease="smooth"/>
+        <omni:move begin="north.begin" dur=".8s" by=".93659 0 0" ease="out"/>
+        <omni:move begin="north.begin" dur=".8s" by=".66227 0 -.66227" ease="in"/>
+        <omni:move begin="north.begin" dur=".8s" by=".0876 0 -.03628" ease="smooth"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by=".66227 0 -.66227" ease="out"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by="0 0 -.93659" ease="in"/>
+        <omni:move begin="north.begin+800ms" dur=".8s" by=".03628 0 -.0876" ease="smooth"/>
+        <omni:move begin="west.begin" dur=".8s" by="0 0 -.93659" ease="out"/>
+        <omni:move begin="west.begin" dur=".8s" by="-.66227 0 -.66227" ease="in"/>
+        <omni:move begin="west.begin" dur=".8s" by="-.03628 0 -.0876" ease="smooth"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by="-.66227 0 -.66227" ease="out"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by="-.93659 0 0" ease="in"/>
+        <omni:move begin="west.begin+800ms" dur=".8s" by="-.0876 0 -.03628" ease="smooth"/>
+        <omni:move begin="home.begin" dur=".8s" by="-.93659 0 0" ease="out"/>
+        <omni:move begin="home.begin" dur=".8s" by="-.66227 0 .66227" ease="in"/>
+        <omni:move begin="home.begin" dur=".8s" by="-.0876 0 .03628" ease="smooth"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by="-.66227 0 .66227" ease="out"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by="0 0 .93659" ease="in"/>
+        <omni:move begin="home.begin+800ms" dur=".8s" by="-.03628 0 .0876" ease="smooth"/>
+      </omni:sphere>
+
+      <!-- 蓝星的黄铜裙座沿外轨滑行，角速度是红星的五分之二。 -->
+      <omni:sphere id="lagoon" position="-3.6995 1.5 -.99128" radius=".539" material="enamel" color="#0bafbb">
+        <omni:move begin="lead.begin" dur=".8s" by="-.15571 0 .58112" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".03149 0 .60079" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by="-.00103 0 .00982" ease="smooth"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".06297 0 1.20158" ease="out"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".75722 0 .93509" ease="in"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".02809 0 .07318" ease="smooth"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".75722 0 .93509" ease="out"/>
+        <omni:move begin="east.begin" dur="1.6s" by="1.16223 0 .31142" ease="in"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".06574 0 .04269" ease="smooth"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.16223 0 .31142" ease="out"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.12331 0 -.4312" ease="in"/>
+        <omni:move begin="north.begin" dur="1.6s" by=".07828 0 -.0041" ease="smooth"/>
+        <omni:move begin="west.begin" dur="1.6s" by="1.12331 0 -.4312" ease="out"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".65533 0 -1.00911" ease="in"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".06092 0 -.04933" ease="smooth"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".65533 0 -1.00911" ease="out"/>
+        <omni:move begin="home.begin" dur="1.6s" by="-.06297 0 -1.20158" ease="in"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".02029 0 -.07572" ease="smooth"/>
+      </omni:sphere>
+      <omni:ring position="-3.6995 1.5 -.99128" radius=".699" tube=".037" material="brass" color="#e6ad61">
+        <omni:move begin="lead.begin" dur=".8s" by="-.15571 0 .58112" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".03149 0 .60079" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by="-.00103 0 .00982" ease="smooth"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".06297 0 1.20158" ease="out"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".75722 0 .93509" ease="in"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".02809 0 .07318" ease="smooth"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".75722 0 .93509" ease="out"/>
+        <omni:move begin="east.begin" dur="1.6s" by="1.16223 0 .31142" ease="in"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".06574 0 .04269" ease="smooth"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.16223 0 .31142" ease="out"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.12331 0 -.4312" ease="in"/>
+        <omni:move begin="north.begin" dur="1.6s" by=".07828 0 -.0041" ease="smooth"/>
+        <omni:move begin="west.begin" dur="1.6s" by="1.12331 0 -.4312" ease="out"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".65533 0 -1.00911" ease="in"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".06092 0 -.04933" ease="smooth"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".65533 0 -1.00911" ease="out"/>
+        <omni:move begin="home.begin" dur="1.6s" by="-.06297 0 -1.20158" ease="in"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".02029 0 -.07572" ease="smooth"/>
+      </omni:ring>
+      <omni:ring position="-3.6995 1.5 -.99128" radius=".786" tube=".014" material="metal" color="#ffe1a0">
+        <omni:move begin="lead.begin" dur=".8s" by="-.15571 0 .58112" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".03149 0 .60079" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by="-.00103 0 .00982" ease="smooth"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".06297 0 1.20158" ease="out"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".75722 0 .93509" ease="in"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".02809 0 .07318" ease="smooth"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".75722 0 .93509" ease="out"/>
+        <omni:move begin="east.begin" dur="1.6s" by="1.16223 0 .31142" ease="in"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".06574 0 .04269" ease="smooth"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.16223 0 .31142" ease="out"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.12331 0 -.4312" ease="in"/>
+        <omni:move begin="north.begin" dur="1.6s" by=".07828 0 -.0041" ease="smooth"/>
+        <omni:move begin="west.begin" dur="1.6s" by="1.12331 0 -.4312" ease="out"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".65533 0 -1.00911" ease="in"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".06092 0 -.04933" ease="smooth"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".65533 0 -1.00911" ease="out"/>
+        <omni:move begin="home.begin" dur="1.6s" by="-.06297 0 -1.20158" ease="in"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".02029 0 -.07572" ease="smooth"/>
+      </omni:ring>
+      <omni:ring position="-3.6995 1.5 -.99128" radius=".545" tube=".015" material="metal" color="#ffe1a0">
+        <omni:move begin="lead.begin" dur=".8s" by="-.15571 0 .58112" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".03149 0 .60079" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by="-.00103 0 .00982" ease="smooth"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".06297 0 1.20158" ease="out"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".75722 0 .93509" ease="in"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".02809 0 .07318" ease="smooth"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".75722 0 .93509" ease="out"/>
+        <omni:move begin="east.begin" dur="1.6s" by="1.16223 0 .31142" ease="in"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".06574 0 .04269" ease="smooth"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.16223 0 .31142" ease="out"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.12331 0 -.4312" ease="in"/>
+        <omni:move begin="north.begin" dur="1.6s" by=".07828 0 -.0041" ease="smooth"/>
+        <omni:move begin="west.begin" dur="1.6s" by="1.12331 0 -.4312" ease="out"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".65533 0 -1.00911" ease="in"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".06092 0 -.04933" ease="smooth"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".65533 0 -1.00911" ease="out"/>
+        <omni:move begin="home.begin" dur="1.6s" by="-.06297 0 -1.20158" ease="in"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".02029 0 -.07572" ease="smooth"/>
+      </omni:ring>
+      <omni:cylinder position="-3.6995 .608 -.99128" radius=".061" height=".977" material="brass" color="#e6ad61">
+        <omni:move begin="lead.begin" dur=".8s" by="-.15571 0 .58112" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".03149 0 .60079" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by="-.00103 0 .00982" ease="smooth"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".06297 0 1.20158" ease="out"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".75722 0 .93509" ease="in"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".02809 0 .07318" ease="smooth"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".75722 0 .93509" ease="out"/>
+        <omni:move begin="east.begin" dur="1.6s" by="1.16223 0 .31142" ease="in"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".06574 0 .04269" ease="smooth"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.16223 0 .31142" ease="out"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.12331 0 -.4312" ease="in"/>
+        <omni:move begin="north.begin" dur="1.6s" by=".07828 0 -.0041" ease="smooth"/>
+        <omni:move begin="west.begin" dur="1.6s" by="1.12331 0 -.4312" ease="out"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".65533 0 -1.00911" ease="in"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".06092 0 -.04933" ease="smooth"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".65533 0 -1.00911" ease="out"/>
+        <omni:move begin="home.begin" dur="1.6s" by="-.06297 0 -1.20158" ease="in"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".02029 0 -.07572" ease="smooth"/>
+      </omni:cylinder>
+      <omni:cylinder position="-3.6995 .157 -.99128" radius=".18" height=".173" material="brass" color="#bf7243">
+        <omni:move begin="lead.begin" dur=".8s" by="-.15571 0 .58112" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".03149 0 .60079" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by="-.00103 0 .00982" ease="smooth"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".06297 0 1.20158" ease="out"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".75722 0 .93509" ease="in"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".02809 0 .07318" ease="smooth"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".75722 0 .93509" ease="out"/>
+        <omni:move begin="east.begin" dur="1.6s" by="1.16223 0 .31142" ease="in"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".06574 0 .04269" ease="smooth"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.16223 0 .31142" ease="out"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.12331 0 -.4312" ease="in"/>
+        <omni:move begin="north.begin" dur="1.6s" by=".07828 0 -.0041" ease="smooth"/>
+        <omni:move begin="west.begin" dur="1.6s" by="1.12331 0 -.4312" ease="out"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".65533 0 -1.00911" ease="in"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".06092 0 -.04933" ease="smooth"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".65533 0 -1.00911" ease="out"/>
+        <omni:move begin="home.begin" dur="1.6s" by="-.06297 0 -1.20158" ease="in"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".02029 0 -.07572" ease="smooth"/>
+      </omni:cylinder>
+      <omni:ring position="-3.6995 .248 -.99128" radius=".134" tube=".049" material="metal" color="#ffe1a0">
+        <omni:move begin="lead.begin" dur=".8s" by="-.15571 0 .58112" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".03149 0 .60079" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by="-.00103 0 .00982" ease="smooth"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".06297 0 1.20158" ease="out"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".75722 0 .93509" ease="in"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".02809 0 .07318" ease="smooth"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".75722 0 .93509" ease="out"/>
+        <omni:move begin="east.begin" dur="1.6s" by="1.16223 0 .31142" ease="in"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".06574 0 .04269" ease="smooth"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.16223 0 .31142" ease="out"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.12331 0 -.4312" ease="in"/>
+        <omni:move begin="north.begin" dur="1.6s" by=".07828 0 -.0041" ease="smooth"/>
+        <omni:move begin="west.begin" dur="1.6s" by="1.12331 0 -.4312" ease="out"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".65533 0 -1.00911" ease="in"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".06092 0 -.04933" ease="smooth"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".65533 0 -1.00911" ease="out"/>
+        <omni:move begin="home.begin" dur="1.6s" by="-.06297 0 -1.20158" ease="in"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".02029 0 -.07572" ease="smooth"/>
+      </omni:ring>
+      <omni:cylinder position="-3.6995 .968 -.99128" radius=".141" height=".105" material="brass" color="#e6ad61">
+        <omni:move begin="lead.begin" dur=".8s" by="-.15571 0 .58112" ease="out"/>
+        <omni:move begin="lead.begin" dur=".8s" by=".03149 0 .60079" ease="in"/>
+        <omni:move begin="lead.begin" dur=".8s" by="-.00103 0 .00982" ease="smooth"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".06297 0 1.20158" ease="out"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".75722 0 .93509" ease="in"/>
+        <omni:move begin="south.begin" dur="1.6s" by=".02809 0 .07318" ease="smooth"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".75722 0 .93509" ease="out"/>
+        <omni:move begin="east.begin" dur="1.6s" by="1.16223 0 .31142" ease="in"/>
+        <omni:move begin="east.begin" dur="1.6s" by=".06574 0 .04269" ease="smooth"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.16223 0 .31142" ease="out"/>
+        <omni:move begin="north.begin" dur="1.6s" by="1.12331 0 -.4312" ease="in"/>
+        <omni:move begin="north.begin" dur="1.6s" by=".07828 0 -.0041" ease="smooth"/>
+        <omni:move begin="west.begin" dur="1.6s" by="1.12331 0 -.4312" ease="out"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".65533 0 -1.00911" ease="in"/>
+        <omni:move begin="west.begin" dur="1.6s" by=".06092 0 -.04933" ease="smooth"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".65533 0 -1.00911" ease="out"/>
+        <omni:move begin="home.begin" dur="1.6s" by="-.06297 0 -1.20158" ease="in"/>
+        <omni:move begin="home.begin" dur="1.6s" by=".02029 0 -.07572" ease="smooth"/>
+      </omni:cylinder>
+      <!-- 在相切点送出短光。金钉已接触的一侧暂时留下发亮的环。 -->
+      <omni:light begin="south.begin" dur=".12s" position="0 1.35 2.81" color="#ffd788" power=".69"/>
+      <omni:ring begin="south.begin" dur=".42s" position="0 0.177 2.93" radius=".199" tube=".019" material="glow" color="#ffca6a"/>
+      <omni:light begin="east.begin" dur=".12s" position="2.81 1.35 0" color="#ffd788" power=".69"/>
+      <omni:ring begin="east.begin" dur=".42s" position="2.93 0.177 0" radius=".199" tube=".019" material="glow" color="#ffca6a"/>
+      <omni:light begin="north.begin" dur=".12s" position="0 1.35 -2.81" color="#ffd788" power=".69"/>
+      <omni:ring begin="north.begin" dur=".42s" position="0 0.177 -2.93" radius=".199" tube=".019" material="glow" color="#ffca6a"/>
+      <omni:light begin="west.begin" dur=".12s" position="-2.81 1.35 0" color="#ffd788" power=".69"/>
+      <omni:ring begin="west.begin" dur=".42s" position="-2.93 0.177 0" radius=".199" tube=".019" material="glow" color="#ffca6a"/>
+      <omni:light begin="home.begin" dur=".12s" position="0 1.35 2.81" color="#ffd788" power=".69"/>
+      <omni:ring begin="home.begin" dur=".42s" position="0 0.177 2.93" radius=".199" tube=".019" material="glow" color="#ffca6a"/>
+    </omni:scene3d>
+    <omni:timeline dur="8.8s" subtitles="manual">
+      <!-- 75 BPM。每隔两拍，红星擦过一枚金钉。金属余响与同音高的短拨弦合成琴齿。 -->
+      <omni:sound id="firstTone" begin="south.begin" type="bell" hz="587.33" dur="1.32s" gain=".52" pan="-.01"/>
+      <omni:sound id="secondTone" begin="east.begin" type="bell" hz="659.26" dur="1.25s" gain=".48" pan=".4"/>
+      <omni:sound id="thirdTone" begin="north.begin" type="bell" hz="739.99" dur="1.31s" gain=".45" pan="-.1"/>
+      <omni:sound id="fourthTone" begin="west.begin" type="bell" hz="880" dur="1.38s" gain=".41" pan="-.4"/>
+      <omni:sound id="answer" begin="home.begin" type="bell" hz="587.33" dur="1.58s" gain=".57" pan="-.02"/>
+      <omni:note id="toothD" begin="firstTone.begin" instrument="pluck" midi="74" dur=".48s" gain=".52"/>
+      <omni:note id="toothE" begin="secondTone.begin" instrument="pluck" midi="76" dur=".48s" gain=".49" pan=".4"/>
+      <omni:note id="toothF" begin="thirdTone.begin" instrument="pluck" midi="78" dur=".48s" gain=".47" pan="-.1"/>
+      <omni:note id="toothA" begin="fourthTone.begin" instrument="pluck" midi="81" dur=".48s" gain=".44" pan="-.4"/>
+      <omni:note id="toothD2" begin="answer.begin" instrument="pluck" midi="74" dur=".54s" gain=".56"/>
+
+      <!-- 弱起先露出两颗星。低音逐级下行，电钢琴在两次碰触间填入短句。 -->
+      <omni:note id="wind" begin="lead.begin" instrument="pluck" midi="57" dur=".55s" gain=".44" pan="-.31"/>
+      <omni:note id="windUp" begin="lead.begin+400ms" instrument="pluck" midi="64" dur=".5s" gain=".4" pan=".22"/>
+      <omni:note id="bassD" begin="firstTone.begin" instrument="piano" midi="50" dur="1.81s" gain=".44"/>
+      <omni:note id="sixth" begin="firstTone.begin+32ms" instrument="pad" midi="59" dur="2.5s" gain=".25" pan="-.3"/>
+      <omni:note id="turnA" begin="firstTone.begin+400ms" instrument="rhodes" midi="66" dur="1.02s" gain=".37" pan="-.28"/>
+      <omni:note id="turnB" begin="rise.begin" instrument="rhodes" midi="69" dur=".75s" gain=".33" pan=".25"/>
+      <omni:note id="turnC" begin="rise.begin+403ms" instrument="pluck" midi="73" dur=".46s" gain=".3" pan=".35"/>
+      <omni:note id="bassC" begin="secondTone.begin" instrument="piano" midi="49" dur="1.75s" gain=".45"/>
+      <omni:note id="swingA" begin="secondTone.begin+408ms" instrument="rhodes" midi="64" dur=".89s" gain=".33" pan=".23"/>
+      <omni:note id="swingB" begin="secondTone.begin+800ms" instrument="rhodes" midi="69" dur=".84s" gain=".38" pan="-.23"/>
+      <omni:note id="swingC" begin="secondTone.begin+1200ms" instrument="pluck" midi="71" dur=".46s" gain=".26" pan="-.32"/>
+      <omni:note id="swingD" begin="swingC.begin+200ms" instrument="pluck" midi="73" dur=".4s" gain=".33" pan="-.18"/>
+      <omni:note id="bassB" begin="thirdTone.begin" instrument="piano" midi="47" dur="1.72s" gain=".48"/>
+      <omni:note id="seventh" begin="thirdTone.begin+42ms" instrument="pad" midi="57" dur="2.9s" gain=".29" pan=".15"/>
+      <omni:note id="liftA" begin="thirdTone.begin+400ms" instrument="rhodes" midi="62" dur="1.06s" gain=".39" pan="-.3"/>
+      <omni:note id="liftB" begin="return.begin" instrument="rhodes" midi="66" dur=".9s" gain=".33" pan=".32"/>
+      <omni:note id="liftC" begin="return.begin+400ms" instrument="pluck" midi="74" dur=".7s" gain=".34" pan="-.25"/>
+      <omni:note id="bassG" begin="fourthTone.begin" instrument="piano" midi="43" dur="1.84s" gain=".49"/>
+      <omni:note id="foldA" begin="fourthTone.begin+25ms" instrument="rhodes" midi="59" dur="1.28s" gain=".36" pan=".19"/>
+      <omni:note id="foldB" begin="fourthTone.begin+407ms" instrument="rhodes" midi="67" dur=".89s" gain=".32" pan=".24"/>
+      <omni:note id="foldC" begin="fourthTone.begin+800ms" instrument="pluck" midi="76" dur=".64s" gain=".34" pan=".12"/>
+      <omni:note id="foldD" begin="fourthTone.begin+1s" instrument="pluck" midi="73" dur=".52s" gain=".27" pan=".02"/>
+      <omni:note id="foldE" begin="fourthTone.begin+1.2s" instrument="pluck" midi="69" dur=".4s" gain=".22" pan="-.13"/>
+      <omni:note id="resolve" begin="answer.begin" instrument="piano" midi="50" dur="1.6s" gain=".51"/>
+      <omni:note id="fifth" begin="answer.begin+30ms" instrument="rhodes" midi="57" dur="1.47s" gain=".3" pan="-.28"/>
+      <omni:note id="third" begin="answer.begin+65ms" instrument="rhodes" midi="66" dur="1.45s" gain=".34" pan=".3"/>
+
+      <!-- 漂尘贯穿全片。五束火花以接点投影为原点，跟随同一根金钉的乐音。 -->
+      <omni:canvas id="motes" type="dust" begin="lead.begin" dur="8.8s" x="640" y="360" radius="780" size="1.2" color="#ffe4ab" opacity=".7" count="120" speed=".65" seed="12"/>
+      <omni:canvas id="sparkOne" type="burst" begin="firstTone.begin" dur=".59s" x="618" y="363" radius="105" size="2.2" color="#ffe09a" opacity=".94" count="38" seed="5"/>
+      <omni:canvas id="sparkTwo" type="burst" begin="secondTone.begin" dur=".52s" x="887" y="358" radius="67" size="1.7" color="#ffe09a" opacity=".88" count="26" seed="8"/>
+      <omni:canvas id="sparkThree" type="burst" begin="thirdTone.begin" dur=".52s" x="580" y="171" radius="59" size="1.65" color="#ffe09a" opacity=".88" count="24" seed="13"/>
+      <omni:canvas id="sparkFour" type="burst" begin="fourthTone.begin" dur=".54s" x="369" y="354" radius="78" size="1.8" color="#ffe09a" opacity=".9" count="29" seed="21"/>
+      <omni:canvas id="sparkHome" type="burst" begin="answer.begin" dur=".71s" x="644" y="405" radius="91" size="2" color="#ffe09a" opacity=".98" count="36" seed="34"/>
+    </omni:timeline>
+  </metadata>
+
+  <defs>
+    <radialGradient id="night" cx=".5" cy=".49" r=".68">
+      <stop offset=".45" stop-color="#000b23" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000618" stop-opacity=".62"/>
+    </radialGradient>
+    <radialGradient id="azure">
+      <stop offset="0" stop-color="#328bcc" stop-opacity=".21"/>
+      <stop offset="1" stop-color="#184aac" stop-opacity="0"/>
+    </radialGradient>
+    <path id="star" d="M0 -11 Q1 -1 8 0 Q1 1 0 11 Q-1 1 -8 0 Q-1 -1 0 -11Z"/>
+    <g id="motif" fill="#ffda97" stroke="#ffda97" stroke-width=".7">
+      <use href="#star"/>
+      <path d="M16 0H92 M97 0H100"/>
+      <circle cx="106" r="1.2"/>
+    </g>
+  </defs>
+  <rect width="1280" height="720" fill="url(#night)"/>
+  <ellipse cx="1072" cy="119" rx="571" ry="391" fill="url(#azure)"/>
+  <ellipse cx="89" cy="521" rx="326" ry="510" fill="url(#azure)" opacity=".56"/>
+  <g fill="#aadeff">
+    <use href="#star" transform="translate(1020 99) scale(.62)"/>
+    <use href="#star" transform="translate(1081 153) scale(.32)"/>
+    <use href="#star" transform="translate(1178 193) scale(.79)"/>
+    <use href="#star" transform="translate(1132 324) scale(.37)"/>
+    <use href="#star" transform="translate(121 288) scale(.43)"/>
+    <use href="#star" transform="translate(207 81) scale(.25)"/>
+  </g>
+  <g id="captions" fill="#fff0c9" font-family="Songti SC, STSong, Noto Serif CJK SC, serif" font-size="32" letter-spacing="3">
+    <g transform="translate(83 99)" opacity="0">
+      <animate attributeName="opacity" begin="indefinite" omni:begin="secondTone.begin-180ms" dur="2.5s" values="0;1;1;0" keyTimes="0;.11;.87;1"/>
+      <use href="#motif"/>
+      <text x="-5" y="57">四颗金钉，</text>
+      <text x="-5" y="106">四个音。</text>
+    </g>
+    <g transform="translate(83 99)" opacity="0">
+      <animate attributeName="opacity" begin="indefinite" omni:begin="answer.begin-1s" dur="2.6s" values="0;1;1;0" keyTimes="0;.1;.92;1"/>
+      <use href="#motif"/>
+      <text x="-5" y="57">绕一圈，</text>
+      <text x="-5" y="106" opacity="0">又是第一声。<animate attributeName="opacity" begin="indefinite" omni:begin="answer.begin" dur=".27s" values="0;1" fill="freeze"/></text>
+    </g>
+  </g>
+</svg>

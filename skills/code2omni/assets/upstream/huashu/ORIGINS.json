@@ -1,0 +1,19 @@
+{
+  "repository": "alchaincyf/huashu-art-motion",
+  "ref": "v1.3.2",
+  "license": "MIT",
+  "files": [
+    {
+      "file": "LICENSE",
+      "gitBlob": "ed67368a2a79ed7be97b2a4852330cdac5b8b12a"
+    },
+    {
+      "file": "scripts/engine/reference_films/painted_room/engine.js",
+      "gitBlob": "fc3eee23886dda0d4676c53f4338e5e9734936ec"
+    },
+    {
+      "file": "scripts/engine/reference_films/painted_room/film.js",
+      "gitBlob": "cf03f4bd70e66dd735c8ee0f259f20c3f5f36a5e"
+    }
+  ]
+}

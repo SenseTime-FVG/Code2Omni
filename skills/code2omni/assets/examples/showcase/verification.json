@@ -1,0 +1,104 @@
+{
+  "scope": "Code2Omni 2.0.0-rc.1 · bundled CLI verify, 48 kHz. Counts and mix statistics describe the SVG sources. Manual caption artwork and external film renderers are separate.",
+  "cli_sha256": "2a4efd45746ae3d78882a3eda4dbcadd84b6d586c235127d4bb45213c3c85764",
+  "files": [
+    {
+      "file": "symphony/scene.zh.svg",
+      "sha256": "e821509615714a6ac34fcb72d70998b335ce5243ff8d853c971383775c8dbbbd",
+      "duration": 60,
+      "samples": 2880000,
+      "events": 361,
+      "objects": 403,
+      "captionCount": 0,
+      "audio": {
+        "peak": 0.8215488791465759,
+        "firstAudibleSample": 24000,
+        "silent": false
+      }
+    },
+    {
+      "file": "symphony/voice-natural.zh.svg",
+      "sha256": "90f076edde23f064704edfa8ef4e1a4bbeeb45c6905f623741dfa9541d49b7a4",
+      "duration": 60,
+      "samples": 2880000,
+      "events": 17,
+      "objects": 17,
+      "captionCount": 0,
+      "audio": {
+        "peak": 0.5779640674591064,
+        "firstAudibleSample": 121344,
+        "silent": false
+      }
+    },
+    {
+      "file": "lockstitch/scene.zh.svg",
+      "sha256": "28ca791f89e4afb55f53c2c441584b667ca3187f24a41c9e29d63019a20a87f7",
+      "duration": 28.64,
+      "samples": 1374720,
+      "events": 111,
+      "objects": 111,
+      "captionCount": 0,
+      "audio": {
+        "peak": 0.7331064343452454,
+        "firstAudibleSample": 496,
+        "silent": false
+      }
+    },
+    {
+      "file": "lockstitch/scene.en.svg",
+      "sha256": "b5ee2347809247f2cfe5f5e44246c73e75164372c1771bc7903e23968130a11f",
+      "duration": 28.64,
+      "samples": 1374720,
+      "events": 75,
+      "objects": 75,
+      "captionCount": 16,
+      "audio": {
+        "peak": 0.691069483757019,
+        "firstAudibleSample": 496,
+        "silent": false
+      }
+    },
+    {
+      "file": "typewriter/scene.zh.svg",
+      "sha256": "6d3e6bd7d3aea455fca7aac41f4e5fa73c221a9fd283cc9098d875b8a9d3bb36",
+      "duration": 37.76,
+      "samples": 1812480,
+      "events": 328,
+      "objects": 293,
+      "captionCount": 0,
+      "audio": {
+        "peak": 0.7359108924865723,
+        "firstAudibleSample": 16895,
+        "silent": false
+      }
+    },
+    {
+      "file": "typewriter/scene.en.svg",
+      "sha256": "aa082551405a845a61d689af15f4e832c97770628c0a6a7f057ef1cdb0a10bf7",
+      "duration": 37.76,
+      "samples": 1812480,
+      "events": 216,
+      "objects": 182,
+      "captionCount": 0,
+      "audio": {
+        "peak": 0.63612961769104,
+        "firstAudibleSample": 16970,
+        "silent": false
+      }
+    },
+    {
+      "file": "singing-postcard/scene.svg",
+      "sha256": "28f6b96e50031da502e607c19c50f26fbcaafed73ce22cf22d42f4252ed8bfd6",
+      "duration": 17.5,
+      "samples": 840000,
+      "events": 190,
+      "objects": 190,
+      "captionCount": 0,
+      "audio": {
+        "peak": 0.36565735936164856,
+        "firstAudibleSample": 3435,
+        "silent": false
+      }
+    }
+  ]
+}

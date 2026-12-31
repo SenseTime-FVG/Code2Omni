@@ -1,0 +1,9 @@
+Code2Omni — private project snapshot. No public redistribution license has
+been selected for the project. The project owner can choose terms before
+publication. No transfer of third-party rights is implied.
+
+Third-party components remain under their own terms. See skills/code2omni/licenses/mdct/
+for the original notices accompanying pinyin-pro.
+Optional dependencies and external encoders are installed separately.
+
+For Audio-CMN data and derived audio, see THIRD_PARTY.md (CC BY-SA 4.0).

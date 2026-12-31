@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:omni="urn:code2omni:1" viewBox="0 0 960 540">
+  <!-- 导演提纲 | 两片苇叶伸进夜色。左岸闪出短短长，等水面暗下来，右岸用低音回答。 -->
+  <title>萤火虫的暗号</title>
+  <desc>深蓝与松绿套色版画。两只萤火虫相向停在苇叶上，腹部的金光在水中碎成短线。</desc>
+  <metadata>
+    <omni:timeline dur="6s">
+      <omni:note id="ask1" instrument="rhodes" midi="76" begin=".5s" dur=".24s" gain=".58" pan="-.52"/>
+      <omni:note id="ask2" instrument="rhodes" midi="76" begin="ask1.begin+450ms" dur=".24s" gain=".52" pan="-.52"/>
+      <omni:note id="ask3" instrument="rhodes" midi="79" begin="ask2.begin+450ms" dur="1s" gain=".61" pan="-.52"/>
+      <omni:note id="say1" instrument="rhodes" midi="72" begin="ask3.end+1.1s" dur=".24s" gain=".59" pan=".52"/>
+      <omni:note id="say2" instrument="rhodes" midi="72" begin="say1.begin+450ms" dur=".24s" gain=".53" pan=".52"/>
+      <omni:note id="say3" instrument="rhodes" midi="67" begin="say2.begin+450ms" dur="1s" gain=".64" pan=".52"/>
+      <omni:caption begin="ask1.begin" dur="1.8s">左边闪了两短一长。</omni:caption>
+      <omni:caption begin="say1.begin" dur="1.8s">右边用更低的音回应。</omni:caption>
+    </omni:timeline>
+  </metadata>
+  <defs>
+    <linearGradient id="night" x2="0" y2="1">
+      <stop stop-color="#102041"/><stop offset="1" stop-color="#458f95"/>
+    </linearGradient>
+    <linearGradient id="pond" x2="0" y2="1">
+      <stop stop-color="#276371"/><stop offset="1" stop-color="#091935"/>
+    </linearGradient>
+    <path id="grass" d="M0 0Q-12 -180 38 -233Q-4 -147 7 0Q26 -129 110 -167Q35 -115 13 0Q50 -74 121 -80Q50 -61 17 0Z"/>
+    <g id="wing">
+      <path fill="#98d8c3" d="M0 0C-32 -73 -129 -119 -124 -76Q-120 -32 0 0Z"/>
+      <path fill="#4a9998" d="M-4 -4Q-106 -42 -123 -82Q-94 -52 -57 -41L-96 -77L-47 -39Z"/>
+      <path fill="#d6ecd1" d="M-123 -84Q-114 -113 -48 -57Q-105 -96 -123 -84Z"/>
+    </g>
+    <path id="lamp" d="M26 -19Q9 -29 -13 -20C-52 -3 -26 35 18 19L24 15Z"/>
+    <!-- 脚尖落在叶脊上，腹灯位于局部原点。 -->
+    <g id="bug">
+      <g stroke="#08182e" stroke-width="3.5" fill="none" stroke-linecap="round">
+        <path d="M80 2L56 15L39 35M87 3L78 18L79 28M92 4L112 9L119 23"/>
+        <path d="M102 -17Q123 -54 152 -43M104 -13Q141 -32 157 -13"/>
+      </g>
+      <circle cx="152" cy="-43" r="3.6" fill="#0b172e"/><circle cx="157" cy="-13" r="3.6" fill="#0b172e"/>
+      <path fill="#09172c" d="M-31 -5Q-24 -27 28 -35Q58 -41 91 -25Q114 -32 118 -12Q120 12 94 12L51 17Q-26 42 -31 -5Z"/>
+      <use href="#lamp" fill="#ab9e51"/>
+      <path fill="#ee7e4a" d="M72 -32Q87 -31 98 -22Q86 -7 97 10L76 15Q58 -9 72 -32Z"/>
+      <path fill="#365876" d="M-4 -26Q25 -39 64 -32Q54 -29 53 -8Q38 -25 -4 -26ZM29 -11L34 18L39 16Z"/>
+      <path fill="#93d9be" d="M10 -31Q38 -41 66 -32Q41 -35 10 -31Z"/>
+      <circle cx="106" cy="-11" r="5.8" fill="#b1dec0"/><circle cx="108" cy="-12" r="3.7" fill="#071325"/>
+    </g>
+    <g id="light">
+      <path opacity=".1" d="M-100 -4Q-92 -95 -6 -86Q78 -79 85 -15Q87 52 30 74Q-84 91 -100 -4Z"/>
+      <path opacity=".17" d="M-67 -5Q-59 -60 1 -54Q70 -53 51 14Q40 52 -13 51Q-63 43 -67 -5Z"/>
+      <path d="M-55 -44L-38 -35L-44 -44ZM-21 -68L-14 -40L-12 -59ZM15 -52L11 -33L21 -50ZM-75 -18L-45 -13L-60 -20Z"/>
+      <use href="#lamp"/><path fill="#fffde2" d="M-22 4Q-21 -17 12 -16Q-13 -11 -22 4Z"/>
+    </g>
+    <path id="glints" d="M-49 0H35L2 4ZM-27 13H73L-4 19ZM-80 29H21L-14 37ZM-39 56L38 51L13 59ZM-8 78L76 74L21 81Z"/>
+  </defs>
+  <rect width="960" height="360" fill="url(#night)"/>
+  <path fill="#afd5bd" d="M590 50A34 34 0 1 0 639 93A40 40 0 0 1 590 50ZM438 86l3 -8 2 8 6 2 -6 2 -2 7 -3 -7 -6 -2ZM778 77h4v4h-4ZM260 41h3v3h-3ZM511 154h4v4h-4ZM342 122h3v3h-3Z"/>
+  <path fill="#25576a" d="M0 288Q86 234 248 287T523 303Q650 249 802 273L960 215V356H0Z"/>
+  <path fill="#144157" d="M0 299Q62 259 185 315L280 327Q431 295 492 339Q558 338 660 314L746 320L960 248V362H0Z"/>
+  <rect y="350" width="960" height="190" fill="url(#pond)"/>
+  <path fill="#50928e" d="M0 350H960L614 354ZM370 373H809L632 376ZM95 393H415L202 396ZM492 413H724L523 416ZM564 392L715 389L649 394ZM27 465L452 459L327 464ZM405 496H764L480 500Z"/>
+  <path fill="#8bc3ac" d="M562 359h121l-52 5ZM608 370l77 -1 -56 4ZM545 382h88l-38 4ZM571 402h89l-56 4ZM501 431h150l-52 5Z"/>
+  <!-- 苇叶中脉经两虫脚下，尖端相向。 -->
+  <g fill="#0a263b">
+    <path d="M-20 475Q106 243 441 242Q317 251 230 305Q100 319 -20 520ZM990 496Q874 290 541 295Q636 304 731 351Q871 362 990 530Z"/>
+    <use href="#grass" transform="translate(7 434) rotate(-6) scale(1.66)"/>
+    <use href="#grass" transform="translate(955 416) scale(-1.44 1.54)"/>
+  </g>
+  <path fill="#54a898" d="M37 415Q176 250 441 242Q197 266 37 415ZM541 295Q763 289 901 405Q773 309 541 295Z"/>
+  <g transform="translate(240 230)">
+    <g transform="translate(77 -24)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" begin="indefinite" omni:begin="ask1.begin-320ms" dur="2.35s" values="0;14;8;16;0" fill="freeze"/>
+        <use href="#wing"/>
+      </g>
+    </g>
+    <use href="#bug"/>
+  </g>
+  <g transform="translate(728 276) scale(-.88 .88)">
+    <g transform="translate(77 -24)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" begin="indefinite" omni:begin="say1.begin-410ms" dur="2.45s" values="0;18;10;15;0" fill="freeze"/>
+        <use href="#wing"/>
+      </g>
+    </g>
+    <use href="#bug"/>
+  </g>
+  <!-- 腹灯和断开的水光共用同一层透明度，起点跟随各自的音符。 -->
+  <g id="ask" opacity="0" fill="#ffe36b">
+    <animate id="left1" attributeName="opacity" begin="indefinite" omni:begin="ask1.begin" dur=".24s" values="0;1;0" keyTimes="0;.2;1"/>
+    <animate id="left2" attributeName="opacity" begin="indefinite" omni:begin="ask2.begin" dur=".24s" values="0;1;0" keyTimes="0;.2;1"/>
+    <animate id="left3" attributeName="opacity" begin="indefinite" omni:begin="ask3.begin" dur="1s" values="0;1;.92;0" keyTimes="0;.06;.55;1"/>
+    <use href="#light" transform="translate(240 230)"/>
+    <use href="#glints" transform="translate(240 381)"/>
+  </g>
+  <g id="reply" opacity="0" fill="#dbf78a">
+    <animate id="right1" attributeName="opacity" begin="indefinite" omni:begin="say1.begin" dur=".24s" values="0;1;0" keyTimes="0;.2;1"/>
+    <animate id="right2" attributeName="opacity" begin="indefinite" omni:begin="say2.begin" dur=".24s" values="0;1;0" keyTimes="0;.2;1"/>
+    <animate id="right3" attributeName="opacity" begin="indefinite" omni:begin="say3.begin" dur="1s" values="0;1;.92;0" keyTimes="0;.06;.55;1"/>
+    <use href="#light" transform="translate(728 276) scale(-.88 .88)"/>
+    <use href="#glints" transform="translate(728 408) scale(-.88 .88)"/>
+  </g>
+  <g fill="#06172d">
+    <use href="#grass" transform="translate(48 614) rotate(22) scale(1.35)"/>
+    <use href="#grass" transform="translate(946 600) rotate(-8) scale(-1.05 1.4)"/>
+    <path d="M0 470Q97 469 257 540H0ZM621 540Q809 486 960 492V540Z"/>
+  </g>
+</svg>

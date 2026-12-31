@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <defs>
+    <linearGradient id="camera-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f87f48"/>
+      <stop offset="1" stop-color="#dd3528"/>
+    </linearGradient>
+  </defs>
+  <g id="camera" fill="#102f39">
+    <title>Camera</title>
+    <rect x="55" y="164" width="270" height="214" rx="28"/>
+    <path d="M134 165 157 128H241L265 165Z"/>
+    <rect x="266" y="179" width="33" height="13" rx="3" fill="#faf2ce"/>
+    <rect x="66" y="208" width="248" height="121" rx="4" fill="url(#camera-panel)"/>
+    <g id="lens" transform="translate(190 270)">
+      <circle r="78"/>
+      <circle r="62" fill="#faf2ce"/>
+      <circle r="49" fill="#103145"/>
+      <circle r="32" fill="#22545f"/>
+      <circle cx="14" cy="-15" r="11" fill="#fff1cd"/>
+    </g>
+  </g>
+  <g id="lifebuoy" transform="translate(469 254)">
+    <title>Life buoy</title>
+    <path fill="#ffca68" d="M0-128A128 128 0 0 1 128 0H53.5A53.5 53.5 0 0 0 0-53.5ZM0 128A128 128 0 0 1-128 0H-53.5A53.5 53.5 0 0 0 0 53.5Z"/>
+    <path fill="#ee5d36" d="M-128 0A128 128 0 0 1 0-128V-53.5A53.5 53.5 0 0 0-53.5 0ZM128 0A128 128 0 0 1 0 128V53.5A53.5 53.5 0 0 0 53.5 0Z"/>
+  </g>
+  <g id="vinyl-record" transform="translate(778 258)">
+    <title>Vinyl record</title>
+    <circle r="129" fill="#143445"/>
+    <g id="grooves" fill="none" stroke="#38736f" stroke-width="5">
+      <circle r="108"/>
+      <circle r="89"/>
+      <circle r="66"/>
+    </g>
+    <circle r="49" fill="#ef6f41"/>
+    <circle r="13" fill="#fff4cd"/>
+  </g>
+</svg>

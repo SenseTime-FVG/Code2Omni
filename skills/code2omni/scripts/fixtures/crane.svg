@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:omni="urn:code2omni:1" viewBox="0 0 1280 720">
+  <title>点水</title>
+  <desc>丹顶鹤在暮色中俯颈，喙尖触水时响起一个拨弦音，水纹渐渐展开。</desc>
+  <metadata>
+    <omni:timeline dur="4s">
+      <omni:note id="touch" begin="dip.end" dur="2s" instrument="pluck" midi="74" gain=".55"/>
+      <omni:caption begin="touch.begin" dur="1.9s">鹤喙一点，水纹就散开了。</omni:caption>
+    </omni:timeline>
+  </metadata>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#f4d6a9"/><stop offset="1" stop-color="#fff1cc"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#a1b6a0"/><stop offset=".48" stop-color="#528887"/><stop offset="1" stop-color="#164653"/>
+    </linearGradient>
+    <pattern id="carving" width="49" height="32" patternUnits="userSpaceOnUse">
+      <path d="M2 5l24 -3M29 21l14 -2M6 25l7 -1" fill="none" stroke="#FFF6D7" stroke-opacity=".19"/>
+    </pattern>
+    <path id="hill" d="M-5 173Q70 155 163 228T321 282L382 298Q481 309 592 367L696 389Q800 414 870 413Q980 391 1051 333C1128 262 1144 301 1199 235L1288 176V456H-5Z"/>
+    <path id="sedge" d="M0 0Q26 -119 -57 -193Q8 -127 -4 0ZM-2 0Q-41 -106 -95 -118Q-36 -119 3 0ZM-1 0Q-4 -91 47 -133Q14 -86 4 0Z"/>
+    <path id="plume" d="M0 0Q-13 -23 -6 -59L-3 -50L0 -77L3 -57L4 -64Q12 -32 0 0Z"/>
+    <path id="flying" d="M0 0Q19 -4 30 7Q41 -3 62 3Q44 2 30 12Q18 1 0 0"/>
+  </defs>
+  <!-- 大色面与留白。两岸的轮廓降低到喙的下方。 -->
+  <rect width="1280" height="460" fill="url(#paper)"/>
+  <circle cx="875" cy="225" r="183" fill="#ec643c"/>
+  <path fill="#fff1cc" d="M689 166h170l-180 6zm369 34H937l178 5zM982 294l222 3H920Z"/>
+  <g fill="#8c503c">
+    <use href="#flying" transform="translate(299 74) rotate(8) scale(.8)"/>
+    <use href="#flying" transform="translate(370 87) rotate(-14) scale(.54)"/>
+    <use href="#flying" transform="translate(339 117) scale(.38)"/>
+  </g>
+  <use href="#hill" fill="#b4bda1" transform="translate(0 -46)"/>
+  <use href="#hill" fill="#799891"/>
+  <use href="#hill" fill="url(#carving)"/>
+  <path fill="#356568" d="M0 247Q121 279 197 366L267 411 487 433H904Q1149 389 1280 314V447H0Z"/>
+  <path fill="#1d4b51" d="M1090 434l72 -26 24 -18 42 -6 52 -44v96Z"/>
+  <rect y="434" width="1280" height="286" fill="url(#water)"/>
+  <path fill="#f3dfb4" d="M0 434H1280L1136 438H0ZM457 450H1090L926 455H570ZM584 464H908L739 467ZM1015 478H1280V480ZM0 465H334L0 471Z"/>
+  <!-- 倒影用断开的水平刀痕，避开喙尖落水处。 -->
+  <path fill="#f29863" d="M715 437h335l-82 6H788ZM822 454h237l-110 4H754ZM773 465h226l-62 7H718ZM682 483h291l-103 9-71 -4ZM756 501h236l-159 5ZM716 514l150 1-84 5ZM679 538h172l-113 6ZM755 560h77l-150 7ZM769 588h221l-124 6ZM674 603l125 7H608ZM754 626h198l-80 6ZM830 654h116l-172 7Z"/>
+  <g fill="#9ebca9" opacity=".75">
+    <path d="M10 514h410l-328 5ZM338 552h283l-95 4ZM446 581H739l-186 4ZM120 620h424l-154 8ZM444 681H921L769 685ZM1050 510H1280V514Z"/>
+    <path d="M245 480L536 462l-122 12 138 4-286 6zm154 19 179 -5-43 6zm-49 13 129 -7 65 6zm-11 20h186L298 537Z"/>
+  </g>
+  <!-- 两条腿一前一后，水面截断与倒影错开。 -->
+  <path fill="#152f39" d="M293 333l-8 92q-7 9 -1 17l-17 127h8l22 -127q8 -9 0 -17l18 -87ZM415 308l-2 120q-9 12 2 20l19 151h9l-14 -153q9 -12 -2 -20l11 -112Z"/>
+  <path fill="#133b43" opacity=".74" d="M268 572l7 -1-9 36 6 8-10 44 5 -48-5 -3ZM435 604h9l-6 39 7 3-14 66 6 -62-8 -3Z"/>
+  <path d="M236 569q39 -5 77 0l-41 3-47 -1ZM369 600q73 -7 141 1l-74 2Z" fill="#e6d9ad"/>
+  <!-- 颈根在胸羽后方。静态角度与第一关键帧相等，触水时落到 (969,545)。 -->
+  <g id="neck" transform="rotate(-9 508 280)">
+    <animateTransform id="dip" attributeName="transform" type="rotate" begin=".42s" dur="1.08s"
+      values="-9 508 280;0 508 280" calcMode="spline" keySplines=".5 0 .78 .58" fill="freeze"/>
+    <animateTransform id="lift" attributeName="transform" type="rotate" begin="dip.end+380ms" dur="1.6s"
+      values="0 508 280;-7 508 280" calcMode="spline" keySplines=".23 0 .17 1" fill="freeze"/>
+    <path fill="#102d36" d="M442 245C563 252 588 80 703 100C798 116 765 268 847 305
+      Q887 322 889 377L863 394Q824 393 806 351C751 282 770 136 700 139
+      C623 141 606 338 505 349Z"/>
+    <path fill="#fff7dc" d="M497 233C565 197 627 65 713 101C802 133 779 270 853 306L866 330
+      C762 298 789 129 706 119C635 106 599 225 550 261Z"/>
+    <path fill="#39605e" d="M579 262Q610 191 650 163Q619 192 579 262Z"/>
+    <path fill="#a02623" d="M834 301C864 300 899 328 887 372Q872 332 830 316Z"/>
+    <path fill="#f38245" d="M845 306Q882 312 885 350Q880 320 845 306Z"/>
+    <path fill="#092933" d="M845 382L869 354L890 370L969 545Z"/>
+    <path fill="#d6a35b" d="M871 355L890 370L969 545L883 384Z"/>
+    <path fill="#ffefba" d="M882 370L889 370L946 495Z"/>
+    <path fill="#41605b" d="M858 378L883 402L945 514Z"/>
+    <circle cx="851" cy="348" r="10" fill="#f4b74b"/>
+    <circle cx="852" cy="349" r="6" fill="#0a202d"/>
+    <circle cx="854" cy="347" r="2.2" fill="#fff9da"/>
+  </g>
+  <!-- 白羽的体积由几块冷暖交叠的形状交代。飞羽末端用回折轮廓收尖。 -->
+  <g id="body">
+    <path fill="#17333c" d="M309 159Q105 134 -62 326Q2 281 73 272Q33 285 -6 338Q40 309 100 300L25 355Q79 342 178 292Q108 347 100 378L275 302Z"/>
+    <path fill="#ccd2bf" d="M80 239Q174 116 342 131C455 135 470 222 555 222Q578 306 533 349
+      Q490 392 439 389L441 415L394 394Q327 399 297 377L277 389L282 365Q173 340 135 284Z"/>
+    <path fill="#fff9df" d="M38 224C154 130 239 95 354 130C453 162 485 233 533 216
+      L550 197Q552 229 543 240L557 219C581 270 540 338 458 345Q397 355 339 330L358 348
+      Q249 339 185 288L208 316Q148 274 120 236L138 258Q82 228 38 224Z"/>
+    <path fill="#0d2832" d="M66 214Q153 159 270 196L348 270C290 268 269 254 237 251
+      Q220 307 94 363Q151 310 165 280Q94 345 5 358Q76 309 110 267Q41 306 -35 303
+      Q52 261 66 243L-34 264Q14 227 66 214Z"/>
+    <path fill="#42676a" d="M-4 286Q81 237 146 230Q71 249 -4 286ZM71 324Q115 300 161 256Q136 298 71 324ZM101 239Q172 204 228 247Q181 215 101 239Z"/>
+    <path fill="#ebe9ce" d="M70 210Q181 104 332 137Q455 161 477 291Q426 268 412 254L431 284
+      Q387 279 355 246L364 268Q312 250 267 221L285 244Q242 224 209 204Q137 194 70 210Z"/>
+    <path fill="#fff9df" d="M68 205Q211 91 343 132Q431 159 470 254L433 219L441 240
+      Q411 229 384 205L393 226Q350 207 326 191L337 206Q262 171 209 182L238 196Q147 183 68 205Z"/>
+    <path fill="#c9cfbb" d="M135 174Q238 132 312 168Q224 141 135 174ZM330 154Q397 167 414 210Q390 171 330 154ZM333 298Q397 335 457 319Q400 342 333 298ZM430 303Q492 311 528 266Q498 319 430 303Z"/>
+  </g>
+  <g id="ripples" transform="translate(969 545)" fill="none" stroke="#fff2c8">
+    <ellipse id="outer" rx="0" ry="0" stroke-width="3" opacity="0">
+      <animate attributeName="rx" begin="dip.end" dur="2.3s" values="0;129;213" fill="freeze"/>
+      <animate attributeName="ry" begin="dip.end" dur="2.3s" values="0;15;24" fill="freeze"/>
+      <animate id="wake" attributeName="opacity" begin="dip.end" dur="2.3s" values="1;.8;0" fill="freeze"/>
+    </ellipse>
+    <ellipse rx="0" ry="0" stroke-width="2" opacity="0">
+      <animate attributeName="rx" begin="lift.begin" dur="2s" values="0;93;158" fill="freeze"/>
+      <animate attributeName="ry" begin="lift.begin" dur="2s" values="0;11;18" fill="freeze"/>
+      <animate attributeName="opacity" begin="lift.begin" dur="2s" values="1;.87;0" fill="freeze"/>
+    </ellipse>
+  </g>
+  <g id="reeds" fill="#0e333e">
+    <use href="#sedge" transform="translate(62 779) scale(1.96) rotate(9)"/>
+    <use href="#sedge" transform="translate(76 778) rotate(24) scale(1.54)"/>
+    <use href="#sedge" transform="translate(1221 792) rotate(-13) scale(-1.65 1.65)"/>
+    <use href="#sedge" transform="translate(1172 826) rotate(-22) scale(1.28)"/>
+    <path d="M1148 720Q1120 582 1149 473L1151 473Q1125 582 1154 720ZM1168 720Q1168 610 1110 539L1113 539Q1174 614 1173 720Z"/>
+    <use href="#plume" transform="translate(1149 482) rotate(12) scale(1.25 1.12)"/>
+    <use href="#plume" transform="translate(1114 546) rotate(-35) scale(.82)"/>
+    <path d="M-12 722Q42 666 180 658L102 684Q194 652 262 677Q157 684 121 730ZM1282 721H943Q1083 667 1155 687L1114 663Q1206 669 1282 721Z"/>
+  </g>
+</svg>

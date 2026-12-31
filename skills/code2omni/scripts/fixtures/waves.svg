@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:omni="urn:code2omni:1" viewBox="0 0 1280 720">
+<title>星尘的琴弦</title>
+<metadata><omni:timeline dur="4s">
+<omni:canvas id="dust" type="dust" radius="780" count="450" color="#6dcef4" dur="4s"/>
+<omni:canvas id="wave" type="ribbon" radius="710" count="28" color="#43aeda" dur="4s"/>
+<omni:canvas id="copper" type="ribbon" seed="364" radius="710" count="12" color="#ff982e" dur="4s"/>
+<omni:canvas id="flash" type="burst" begin="tone.begin" dur="1.6s" count="140" radius="370"/>
+<omni:canvas id="after" type="ripple" begin="tone.begin" dur="2.4s" y="383" radius="400" color="#ffae6a"/>
+<omni:sound id="tone" hz="440" type="bell" begin=".8s" dur="3s" gain=".35"/>
+<omni:caption begin="tone.begin" dur="2.7s">拨动一根星光。</omni:caption>
+</omni:timeline></metadata>
+</svg>

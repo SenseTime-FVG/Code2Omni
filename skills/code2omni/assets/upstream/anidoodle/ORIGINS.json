@@ -1,0 +1,26 @@
+{
+  "origin": "https://github.com/alexgreensh/anidoodle",
+  "ref": "v0.10.2",
+  "license": "Apache-2.0",
+  "files": [
+    {
+      "file": "LICENSE",
+      "path": "LICENSE",
+      "gitBlob": "9fb19f714da74472d435279eebc1a8e51c45e16e",
+      "sha256": "aa7ba36133bb07559b8f2f96eb4d7e2e95003432238973b31b6727517bd6c0a0"
+    },
+    {
+      "file": "NOTICE",
+      "path": "NOTICE",
+      "gitBlob": "f4a3b95fed8ce0fc61d16daf6f62555f7c71a4ea",
+      "sha256": "a64251fc9012656f4d335dadf3c7182794981235d11f4a5c77161830b1ac7a2e"
+    }
+  ],
+  "bundle": {
+    "file": "halftone.js",
+    "sha256": "0f99ba1d059dcf63961aac35985d7765bc3fc2c70fb8eefb96a6bebca21f80b1",
+    "compiler": "esbuild@0.25.12",
+    "entry": "experiments/art/scripts/art/anidoodle-original.mjs",
+    "entrySha256": "ec2af9da3594535118495f5b7fa626a15881975ee6faba68e1a272b4423051f5"
+  }
+}

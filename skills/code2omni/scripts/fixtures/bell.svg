@@ -1,0 +1,304 @@
+<svg xmlns:omni="urn:code2omni:1" xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>暮山钟声</title>
+  <desc>山间日暮，悬木撞响一口青铜大钟，钟身轻摆，金色声波漾入群山。</desc>
+  <metadata>
+    <omni:timeline dur="5s">
+      <omni:sound id="ring" type="bell" begin="swing.end" dur="3.8s" hz="156" gain="1" pan="-0.11"/>
+      <omni:caption begin="ring.begin" dur="2.8s">钟声在山谷里回荡。</omni:caption>
+    </omni:timeline>
+  </metadata>
+  <defs>
+    <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8f4d67"/><stop offset=".26" stop-color="#ed8060"/><stop offset=".54" stop-color="#ffc477"/><stop offset="1" stop-color="#b36366"/>
+    </linearGradient>
+    <radialGradient id="aureole">
+      <stop stop-color="#fff4a9"/><stop offset=".56" stop-color="#ffce6e" stop-opacity=".52"/><stop offset="1" stop-color="#ffb664" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fffdda"/><stop offset="1" stop-color="#ffdf8f"/>
+    </linearGradient>
+    <linearGradient id="hills" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#85485a"/><stop offset="1" stop-color="#f9a771"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#493551"/><stop offset="1" stop-color="#cd7c72"/>
+    </linearGradient>
+    <linearGradient id="pine" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1b223b"/><stop offset="1" stop-color="#5d435d"/>
+    </linearGradient>
+    <linearGradient id="bronze">
+      <stop stop-color="#101b2b"/><stop offset=".12" stop-color="#203e44"/><stop offset=".3" stop-color="#4e786a"/>
+      <stop offset=".42" stop-color="#355b55"/><stop offset=".64" stop-color="#253839"/><stop offset=".83" stop-color="#473831"/><stop offset=".96" stop-color="#96552b"/><stop offset="1" stop-color="#ffc269"/>
+    </linearGradient>
+    <linearGradient id="brass">
+      <stop stop-color="#65402e"/><stop offset=".16" stop-color="#c08441"/><stop offset=".32" stop-color="#f6d28b"/><stop offset=".46" stop-color="#c79149"/>
+      <stop offset=".65" stop-color="#855233"/><stop offset=".78" stop-color="#dc9341"/><stop offset=".95" stop-color="#ffe2a0"/><stop offset="1" stop-color="#ffaf49"/>
+    </linearGradient>
+    <radialGradient id="stud" cx=".7" cy=".24" r=".8">
+      <stop stop-color="#fff2b5"/><stop offset=".18" stop-color="#f3bc65"/><stop offset=".66" stop-color="#986034"/><stop offset="1" stop-color="#3b292c"/>
+    </radialGradient>
+    <linearGradient id="timber" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffc264"/><stop offset=".1" stop-color="#b9592d"/><stop offset=".27" stop-color="#9c3a1d"/><stop offset=".62" stop-color="#572028"/><stop offset="1" stop-color="#28182a"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff4bf"/><stop offset=".12" stop-color="#f6ba57"/><stop offset=".44" stop-color="#91502e"/><stop offset=".75" stop-color="#503230"/><stop offset="1" stop-color="#b86e37"/>
+    </linearGradient>
+    <radialGradient id="flare">
+      <stop stop-color="#ffffec"/><stop offset=".19" stop-color="#fff9b3" stop-opacity=".9"/><stop offset="1" stop-color="#ffbd36" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- 山色、落日与云 -->
+  <rect width="1280" height="720" fill="url(#dusk)"/>
+  <circle cx="887" cy="260" r="352" fill="url(#aureole)"/>
+  <circle cx="887" cy="260" r="123" fill="url(#sun)"/>
+  <g fill="#ffe7a6" opacity=".53">
+    <path d="M0 217h61q8-12 45-11 28-38 83-10 38-4 56 9l92 4-48 9H78l-78 5Z"/>
+    <path d="M559 298h83q9-8 28-8 36-28 78-3 50-2 67 8l84 4-117 4H619Z"/>
+    <path d="M920 214l68-4q35-23 74-15 47-34 95-6 34-5 47 7h76v17l-136 6Z"/>
+  </g>
+  <path d="M0 235h174m28-8h78m418 88h70m-5-5h104m193-81h127M25 159h73m857 22h97" stroke="#ffdf90" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+  <g fill="#653444">
+    <path d="M830 211q11-3 22 5 8-12 25-10-16 3-24 16-9-9-23-11Z"/>
+    <path d="M894 192q9-2 15 3 6-8 19-7-13 3-18 12-9-7-16-8Z"/>
+    <path d="M893 230q6-1 14 5 5-6 14-7-10 5-14 11-4-5-14-9Z"/>
+  </g>
+  <path fill="#c97262" opacity=".69" d="M0 347 65 285 109 299 138 285 209 332 242 321 305 358 362 345 511 357 632 291 657 294 760 352 833 321 881 338 937 295 971 306 1025 279 1088 306 1145 279 1205 308 1280 289V518H0Z"/>
+  <path fill="url(#hills)" d="M0 321 38 322 69 340 124 350 194 380 301 358 368 411 510 366 678 379 701 362 730 373 753 360 835 388 894 373 979 349 1016 358 1064 328 1127 292 1156 304 1237 258 1280 247V588H0Z"/>
+  <path fill="url(#ridge)" d="M0 351 44 374 86 399 139 410 228 438 308 432 379 496 564 423 645 455 706 434 794 471 923 427 953 432 1010 387 1041 392 1110 367 1178 371 1280 322V683H0Z"/>
+  <!-- 远寺 -->
+  <g fill="#533348">
+    <path d="M127 420h54v-19h-5v-26h-6v-24h-5v-20h-9v-14h-4v14h-10v20h-5v24h-6v26h-4Z"/>
+    <path d="M154 295l3 26q14 18 31 13l-10 9h-48l-10-9q18 5 31-13ZM136 352q-8 10-23 9l13 7h56l13-7q-14 2-23-9ZM131 377q-12 10-25 9l14 7h68l14-7q-15 2-25-9Z"/>
+    <path d="M0 372 67 391 105 393 132 406 198 409 260 454 307 469V526H0Z"/>
+    <path d="M141 400h5v7h-5Zm10 0h6v7h-6Zm12 0h5v7h-5Zm-19-27h4v6h-4Zm15 0h4v6h-4Zm-8-25h5v6h-5Z" fill="#ffba69"/>
+  </g>
+  <path fill="url(#pine)" d="M0 401 67 436 138 464 189 507 273 515 324 556 395 569 453 558 532 582 617 565 708 546 776 550 862 536 981 491 1034 500 1105 467 1186 439 1280 427V720H0Z"/>
+  <path fill="#2b253d" d="M0 531 47 526 112 564 193 568 260 591 322 619 438 646 543 629 602 633 701 609 770 615 839 589 933 588 1044 555 1138 570 1280 528V720H0Z"/>
+  <path fill="#171c30" d="M0 555Q100 551 198 607L256 620 358 671 426 684Q588 706 698 675L775 663 807 638 878 625 926 613 995 604 1049 577 1144 575 1195 552 1280 544V720H0Z"/>
+  <!-- 钟纽、钟身与钟裙 -->
+  <g id="bell">
+    <animateTransform attributeName="transform" type="rotate" begin="swing.end" dur="3.8s" values="0 462 97;4 462 97;0 462 97;-2.8 462 97;0 462 97;1.9 462 97;0 462 97;-1.25 462 97;0 462 97;.65 462 97;0 462 97;-.3 462 97;0 462 97" keyTimes="0;.08;.16;.24;.32;.4;.48;.56;.64;.72;.8;.9;1" fill="freeze"/>
+    <g stroke="#251f28" stroke-linejoin="round">
+      <path d="M404 171q-15-31-5-51 12-19 36-6l11-21q18-13 32 0l11 21q25-13 36 6 11 20-5 51l-20-3q27-40 5-38l-23 9-11-25h-18l-11 25-23-9q-22-2 5 38Z" fill="url(#brass)" stroke-width="5"/>
+      <path d="M423 158q11-39 39-28 28-11 39 28v12h-78Z" fill="url(#bronze)" stroke-width="4"/>
+      <path d="M326 201Q354 148 462 146T598 201Q615 210 621 235L641 385 656 425 675 474 692 530Q462 605 232 530L249 474 268 425 283 385 303 235Q309 210 326 201Z" fill="url(#bronze)" stroke-width="6"/>
+    </g>
+    <path d="M290 377l26-145q10-50 86-70-68 42-67 98l-12 124-49 147-26-6Z" fill="#121f29" opacity=".33"/>
+    <path d="M494 161q62 35 63 92l9 110 26 179 66-10-46-158-16-122q-4-71-102-91Z" fill="#1f2528" opacity=".27"/>
+    <path d="M332 205Q362 163 462 161T592 205M319 218Q350 172 462 172T605 218" fill="none" stroke="url(#brass)" stroke-width="4"/>
+    <path d="M349 199q24-13 54-16l17 12 13-16q29-4 58 0l13 16 17-12q30 3 54 16-49-7-113-7t-113 7Z" fill="url(#brass)" opacity=".74"/>
+    <path d="M299 235Q462 192 625 235L624 222Q462 180 300 222Z" fill="url(#brass)" stroke="#3e2a2a" stroke-width="3"/>
+    <path d="M296 248Q462 211 628 248M289 316Q462 285 635 316M287 330Q462 299 637 330M281 360Q462 338 643 360" stroke="url(#brass)" stroke-width="5" fill="none"/>
+    <path d="M300 249Q462 212 624 249L634 314Q462 284 290 314Z" fill="#111c25" opacity=".27"/>
+    <!-- 铸钉 -->
+    <g fill="url(#stud)" stroke="#30282a" stroke-width="2">
+      <circle cx="314.0" cy="261.0" r="10"/><circle cx="314.0" cy="291.0" r="8"/>
+      <circle cx="338.7" cy="256.7" r="8"/><circle cx="338.7" cy="286.7" r="10"/>
+      <circle cx="363.3" cy="253.2" r="10"/><circle cx="363.3" cy="283.2" r="8"/>
+      <circle cx="388.0" cy="250.5" r="8"/><circle cx="388.0" cy="280.5" r="10"/>
+      <circle cx="412.7" cy="248.6" r="10"/><circle cx="412.7" cy="278.6" r="8"/>
+      <circle cx="437.4" cy="247.4" r="8"/><circle cx="437.4" cy="277.4" r="10"/>
+      <circle cx="462.0" cy="247.0" r="10"/><circle cx="462.0" cy="277.0" r="8"/>
+      <circle cx="486.7" cy="247.4" r="8"/><circle cx="486.7" cy="277.4" r="10"/>
+      <circle cx="511.4" cy="248.6" r="10"/><circle cx="511.4" cy="278.6" r="8"/>
+      <circle cx="536.0" cy="250.5" r="8"/><circle cx="536.0" cy="280.5" r="10"/>
+      <circle cx="560.7" cy="253.2" r="10"/><circle cx="560.7" cy="283.2" r="8"/>
+      <circle cx="585.4" cy="256.7" r="8"/><circle cx="585.4" cy="286.7" r="10"/>
+      <circle cx="610.0" cy="261.0" r="10"/><circle cx="610.0" cy="291.0" r="8"/>
+    </g>
+    <path d="M290 344Q462 313 634 344" fill="none" stroke="#dfad60" stroke-width="8" stroke-dasharray="3 10" opacity=".8"/>
+    <path d="M272 414Q462 399 652 414M264 434Q462 429 660 434" fill="none" stroke="url(#brass)" stroke-width="4"/>
+    <g fill="none" stroke="url(#brass)" stroke-width="4">
+      <path d="M298 404q-19-26 12-34 24-4 27 15 1 14-14 13-8-3-3-11m22-5q35-34 56-10l-15 21-36 3q30-11 19-17Z" />
+      <path d="M626 404q19-26-12-34-24-4-27 15-1 14 14 13 8-3 3-11m-22-5q-35-34-56-10l15 21 36 3q-30-11-19-17Z"/>
+      <path d="M276 452q31 22 53-1 28 34 63 6m256-5q-31 22-53-1-28 34-63 6"/>
+    </g>
+    <g stroke="#1f2025" stroke-width="4">
+      <circle cx="462" cy="417" r="78" fill="url(#brass)"/>
+      <circle cx="462" cy="417" r="69" fill="url(#bronze)"/>
+    </g>
+    <circle cx="462" cy="417" r="63" fill="none" stroke="#e3b064" stroke-width="3" stroke-dasharray="2 6"/>
+    <g fill="#b78749" stroke="#ffcf77" stroke-width="1.4">
+      <path transform="rotate(0 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(30 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(60 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(90 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(120 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(150 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(180 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(210 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(240 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(270 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(300 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+      <path transform="rotate(330 462 417)" d="M462 362q-22 20 0 31 22-11 0-31Z"/>
+    </g>
+    <circle cx="462" cy="417" r="30" fill="url(#brass)" stroke="#402d2c" stroke-width="4"/>
+    <circle cx="462" cy="417" r="23" fill="url(#stud)" stroke="#603b29" stroke-width="3"/>
+    <ellipse cx="649" cy="425" rx="10" ry="35" fill="url(#stud)" stroke="#392126" stroke-width="3"/>
+    <path d="M243 481Q462 539 681 481M239 496Q462 560 685 496" stroke="url(#brass)" stroke-width="5" fill="none"/>
+    <path d="M243 505Q462 567 681 505" stroke="#cca360" stroke-width="10" stroke-dasharray="5 8" fill="none"/>
+    <path d="M230 533Q462 596 694 533Q683 582 462 585T230 533Z" fill="#171826" stroke="#2d2029" stroke-width="5"/>
+    <path d="M235 515Q462 587 689 515L696 535Q462 617 228 535Z" fill="url(#brass)" stroke="#281d27" stroke-width="4"/>
+    <path d="M235 532Q462 607 689 532" stroke="#794b34" stroke-width="5" fill="none"/>
+  </g>
+  <!-- 横木与两条吊绳，共用摆角采样 -->
+  <g id="striker" transform="translate(141.8 -28.9)">
+    <animateTransform id="swing" attributeName="transform" type="translate" begin="0.4s" dur="0.8s" values="141.8 -28.9;134.8 -26;115.8 -19;85.4 -10.2;45.5 -2.9;0 0" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="3.8s" values="0 0;37.9 -2;63 -5.5;75.5 -7.9;63 -5.5;37.9 -2;19 -0.5;12.7 -0.2;16.5 -0.4;25.3 -0.9;34.2 -1.6;37.9 -2;36.7 -1.9;31.6 -1.4;28.5 -1.1;28.5 -1.1" fill="freeze"/>
+    <path d="M669 393H1158A15 32 0 0 1 1158 457H669Z" fill="url(#timber)" stroke="#331e26" stroke-width="4"/>
+    <g fill="none" stroke-width="2" stroke-linecap="round">
+      <path d="M682 402q76 5 130 0t160 1 139-1l44 2M702 412q126 4 208-1t102 1q15 2 23-1h80" stroke="#ffb759" opacity=".53"/>
+      <path d="M705 422q109-7 191 0t157-2h47M723 441q100-6 172 1t216 1M727 448q160-5 206 1t191-1M827 434q57-10 124-3-42 10-124 3Z" stroke="#311b25" opacity=".59"/>
+    </g>
+    <ellipse cx="671" cy="425" rx="11" ry="32" fill="#ba6035" stroke="#372027" stroke-width="3"/>
+    <ellipse cx="671" cy="425" rx="6" ry="23" fill="none" stroke="#6c3324" stroke-width="3"/>
+    <path d="M696 391a11 34 0 0 1 0 68h17a11 34 0 0 0 0-68ZM1114 391a11 34 0 0 1 0 68h17a11 34 0 0 0 0-68Z" fill="url(#band)" stroke="#44232b" stroke-width="3"/>
+    <path d="M689 394a11 31 0 0 1 0 62M1139 394a11 31 0 0 1 0 62" stroke="#f4bc66" stroke-width="3" fill="none"/>
+    <g transform="translate(763 0)">
+      <path d="M-19 391a12 34 0 0 1 0 68H19a12 34 0 0 0 0-68Z" fill="#442328" stroke="#271d28" stroke-width="3"/>
+      <path d="M-13 390a12 35 0 0 1 0 70m8-70a12 35 0 0 1 0 70m8-70a12 35 0 0 1 0 70m8-70a12 35 0 0 1 0 70" stroke="url(#band)" stroke-width="5" fill="none"/>
+    </g>
+    <g transform="translate(1057 0)">
+      <path d="M-19 391a12 34 0 0 1 0 68H19a12 34 0 0 0 0-68Z" fill="#442328" stroke="#271d28" stroke-width="3"/>
+      <path d="M-13 390a12 35 0 0 1 0 70m8-70a12 35 0 0 1 0 70m8-70a12 35 0 0 1 0 70m8-70a12 35 0 0 1 0 70" stroke="url(#band)" stroke-width="5" fill="none"/>
+    </g>
+  </g>
+  <g transform="rotate(-23 770 62)">
+    <animateTransform attributeName="transform" type="rotate" begin="0.4s" dur="0.8s" values="-23 770 62;-21.8 770 62;-18.6 770 62;-13.6 770 62;-7.2 770 62;0 770 62" fill="freeze"/>
+    <animateTransform attributeName="transform" type="rotate" begin="swing.end" dur="3.8s" values="0 770 62;-6 770 62;-10 770 62;-12 770 62;-10 770 62;-6 770 62;-3 770 62;-2 770 62;-2.6 770 62;-4 770 62;-5.4 770 62;-6 770 62;-5.8 770 62;-5 770 62;-4.5 770 62;-4.5 770 62" fill="freeze"/>
+    <path d="M770 60V391" stroke="#311e2b" stroke-width="11"/>
+    <path d="M768 60V391" stroke="#c17b44" stroke-width="4"/>
+    <path d="M770 60V391" stroke="#542932" stroke-width="8" stroke-dasharray="2 8"/>
+    <path d="M770 368v26" stroke="#3e2228" stroke-width="18"/>
+    <path d="M770 368v26" stroke="#c68e48" stroke-width="15" stroke-dasharray="4 3"/>
+  </g>
+  <g transform="rotate(-23 1064 62)">
+    <animateTransform attributeName="transform" type="rotate" begin="0.4s" dur="0.8s" values="-23 1064 62;-21.8 1064 62;-18.6 1064 62;-13.6 1064 62;-7.2 1064 62;0 1064 62" fill="freeze"/>
+    <animateTransform attributeName="transform" type="rotate" begin="swing.end" dur="3.8s" values="0 1064 62;-6 1064 62;-10 1064 62;-12 1064 62;-10 1064 62;-6 1064 62;-3 1064 62;-2 1064 62;-2.6 1064 62;-4 1064 62;-5.4 1064 62;-6 1064 62;-5.8 1064 62;-5 1064 62;-4.5 1064 62;-4.5 1064 62" fill="freeze"/>
+    <path d="M1064 60V391" stroke="#311e2b" stroke-width="11"/>
+    <path d="M1062 60V391" stroke="#c17b44" stroke-width="4"/>
+    <path d="M1064 60V391" stroke="#542932" stroke-width="8" stroke-dasharray="2 8"/>
+    <path d="M1064 368v26" stroke="#3e2228" stroke-width="18"/>
+    <path d="M1064 368v26" stroke="#c68e48" stroke-width="15" stroke-dasharray="4 3"/>
+  </g>
+  <!-- 檐下木梁 -->
+  <path d="M0 0H1280V78H0Z" fill="#211a2c"/>
+  <path d="M0 12H1280V58H0Z" fill="url(#timber)"/>
+  <path d="M0 18H1280M0 61H1280" stroke="#ae6642" stroke-width="5"/>
+  <path d="M0 31H1280M0 52H1280" stroke="#562b32" stroke-width="4"/>
+  <path d="M462 0V96" stroke="#1a1b28" stroke-width="59"/>
+  <path d="M445 0V94M479 0V94" stroke="#b08752" stroke-width="5"/>
+  <path d="M429 74H495L477 114H447Z" fill="url(#brass)" stroke="#30202b" stroke-width="4"/>
+  <circle cx="462" cy="92" r="10" fill="url(#stud)" stroke="#40202b" stroke-width="3"/>
+  <g transform="translate(114 0)">
+    <path d="M-24 0H24V68L9 90H-9L-24 68Z" fill="#281e2b" stroke="#211b2b" stroke-width="3"/>
+    <path d="M-15 0V66L0 81 15 66V0" stroke="#bd7c46" stroke-width="3" fill="none"/>
+    <circle cy="41" r="9" fill="url(#stud)"/>
+  </g>
+  <g transform="translate(763 0)">
+    <path d="M-24 0H24V68L9 90H-9L-24 68Z" fill="#281e2b" stroke="#211b2b" stroke-width="3"/>
+    <path d="M-15 0V66L0 81 15 66V0" stroke="#bd7c46" stroke-width="3" fill="none"/>
+    <circle cy="41" r="9" fill="url(#stud)"/>
+  </g>
+  <g transform="translate(1057 0)">
+    <path d="M-24 0H24V68L9 90H-9L-24 68Z" fill="#281e2b" stroke="#211b2b" stroke-width="3"/>
+    <path d="M-15 0V66L0 81 15 66V0" stroke="#bd7c46" stroke-width="3" fill="none"/>
+    <circle cy="41" r="9" fill="url(#stud)"/>
+  </g>
+  <!-- 左侧流苏 -->
+  <path d="M114 80v46" stroke="#442134" stroke-width="4"/>
+  <path d="M114 112l14 21-14 19-14-19Z" fill="#a13427" stroke="#632b2b" stroke-width="3"/>
+  <path d="M114 145q-8 10-9 45 9 12 18 0-1-35-9-45Z" fill="#b33024"/>
+  <path d="M114 160v31m5-22v19m-11-19v19" stroke="#ef6835" stroke-width="2"/>
+  <circle cx="114" cy="152" r="6" fill="url(#stud)"/>
+  <circle cx="114" cy="132" r="5" fill="url(#stud)"/>
+  <!-- 前景松枝 -->
+  <g fill="#171c30">
+    <path d="M0 644V505l52 17 45-10 21-26 12-9-18 29 49-4 32 10-33-4-58 9-14 16 54 41-45-19-50-18Z"/>
+    <path d="M58 517q-3-15 16-13-5-13 17-10 6-14 27-8 7-14 29-4 20-4 23 8 18-4 22 8l-67 2-29 15Zm52 35q1-11 20-9 4-15 24-10 19-21 37-5 15-7 28 5 23-2 30 11l-55 1-41 12Z"/>
+    <path d="M1280 500q-65 36-104 27l-51-23 42 31-52 8-44-7 43 19 91-11 75 40Z"/>
+    <path d="M1003 537q12-18 38-15 13-17 35-6 19-14 38 3 23-1 28 15Zm94-39q6-11 27-13 17-14 33-1 19-6 32 7 15-4 29 9l-61 4Z"/>
+  </g>
+  <!-- 撞点与涟漪 -->
+  <g id="resonance" fill="none" stroke="#fff4bc">
+    <circle cx="660" cy="425" r="9" stroke-width="5" opacity="0">
+      <animate attributeName="r" begin="swing.end" dur="2.8s" values="9;152;302;432;551" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="2.8s" values=".96;.7;.46;.19;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="9" stroke-width="4" opacity="0">
+      <animate attributeName="r" begin="swing.end+0.2s" dur="2.8s" values="9;152;302;432;551" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end+0.2s" dur="2.8s" values=".96;.7;.46;.19;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="9" stroke-width="3" opacity="0">
+      <animate attributeName="r" begin="swing.end+0.4s" dur="2.8s" values="9;152;302;432;551" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end+0.4s" dur="2.8s" values=".96;.7;.46;.19;0" fill="freeze"/>
+    </circle>
+  </g>
+  <g opacity="0" id="contact">
+    <animate attributeName="opacity" begin="swing.end" dur="0.65s" values="1;.86;.3;.08;0" fill="freeze"/>
+    <circle cx="660" cy="425" r="113" fill="url(#flare)"/>
+    <path d="M660 346l6 64 35-28-25 35 68 8-68 8 29 41-39-31-6 65-6-65-37 24 27-34-65-8 65-8-26-36 36 29Z" fill="#fffbd6"/>
+  </g>
+  <g fill="#ffe0a2">
+    <circle cx="660" cy="425" r="2" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="0.72s" values="0 0;110 23" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="3" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="0.98s" values="0 0;110 80" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="4" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="1.24s" values="0 0;80 139" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="2" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="0.72s" values="0 0;19 183" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="3" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="0.98s" values="0 0;-64 198" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="4" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="1.24s" values="0 0;-155 172" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="2" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="0.72s" values="0 0;-234 104" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="3" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="0.98s" values="0 0;-280 0" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="4" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="1.24s" values="0 0;-120 -53" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="2" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="0.72s" values="0 0;-104 -115" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="3" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="0.98s" values="0 0;-55 -170" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="4" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="1.24s" values="0 0;21 -202" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="2" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="0.72s" values="0 0;114 -197" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="3" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="0.98s" values="0 0;203 -148" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+    <circle cx="660" cy="425" r="4" opacity="0">
+      <animateTransform attributeName="transform" type="translate" begin="swing.end" dur="1.24s" values="0 0;269 -57" fill="freeze"/>
+      <animate attributeName="opacity" begin="swing.end" dur="0.9s" values="1;1;.7;0" fill="freeze"/>
+    </circle>
+  </g>
+</svg>

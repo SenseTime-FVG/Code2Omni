@@ -1,0 +1,6 @@
+贝多芬第九交响曲《欢乐颂》主题 · C 大调教学编配。Code2Omni 1.1 Directed，3D Cinema 定制模型。Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.
+https://github.com/hugolpz/audio-cmn/  ·  https://creativecommons.org/licenses/by-sa/4.0/
+原录音 zh_syllabs，© 2013 Wang Chen, Lopez Hugo, Vion Nicolas。原 MP3 内标 CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/
+本次改编采用 CC BY-SA 4.0。保留同一说话人的录音，做单声道 16 kHz 重采样、边缘修剪与淡化、必要的峰值衰减、声韵分界估计、基频分析及 MDCT Q9 量化。
+本片取声母、韵母的频谱参考重新设计衔接、字长、强度和声调。改编普通话旁白遵循 CC BY-SA 4.0。
+沿用用户提供的 Q9 谱和全部字位。用 Code2Omni 1.3.0-dev.7 为中文旁白增加句内连读及克制换气，沿用 CC BY-SA 4.0。
