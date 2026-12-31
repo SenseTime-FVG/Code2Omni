@@ -132,8 +132,8 @@ Run `node skills/code2omni/scripts/regression.mjs` from the repository root to v
       <a href="https://github.com/Lucy-0207">Lucy-0207</a>
     </td>
     <td align="center" width="140">
-      <a href="https://github.com/JeffLu123456"><img src="https://avatars.githubusercontent.com/u/91300594?v=4&amp;s=192" width="96" height="96" alt="Lu Jiefan"/></a><br/>
-      <a href="https://github.com/JeffLu123456">JeffLu123456</a>
+      <a href="https://github.com/JeffLu123456"><img src="https://avatars.githubusercontent.com/u/91300594?v=4&amp;s=192" width="96" height="96" alt="JeffLu123456"/></a><br/>
+      <a href="https://github.com/JeffLu123456">Lu Jiefan</a>
     </td>
     <td align="center" width="140">
       <a href="https://github.com/guohewei"><img src="https://avatars.githubusercontent.com/u/76649774?v=4&amp;s=192" width="96" height="96" alt="guohewei"/></a><br/>
